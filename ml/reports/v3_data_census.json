@@ -1,0 +1,38 @@
+{
+  "raw_rows": {
+    "phiusiil": 235795,
+    "phishtank": 75055,
+    "tranco": 100000
+  },
+  "invalid_rows": {
+    "phishtank_phishing": 40,
+    "tranco_benign_proxy": 2
+  },
+  "source_role": "DEVELOPMENT TRAINING / VALIDATION DATA",
+  "tranco_label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign; already observed DEVELOPMENT TRAINING / VALIDATION DATA; top100000 existing snapshot only",
+  "label_mapping": {
+    "PhiUSIIL 0": 1,
+    "PhiUSIIL 1": 0
+  },
+  "source_sha256": {
+    "phiusiil": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+    "phishtank": "6f147d8fa5c45849442b11c6a459861c0d23e3bc85173b49d21b63851a33ed59",
+    "tranco": "ce1b6ebf87676d9fa65bcc3fa45eaa47d83dcdf877834fb2fc88d258eeab4733"
+  },
+  "tranco_rank_limit": 100000,
+  "phishtank_verified_online_rows": 75055,
+  "tranco_phishing_domain_collisions_removed": 1018,
+  "cross_source_duplicates_removed": 2103,
+  "within_source_duplicates_removed": 1512,
+  "conflicting_urls_removed": 4,
+  "conflicting_rows_removed": 8,
+  "unique_rows": 406167,
+  "unique_domains": 308676,
+  "retained_source_memberships": {
+    "phiusiil_phishing": 99838,
+    "phiusiil_benign": 134846,
+    "phishtank_phishing": 74606,
+    "tranco_benign_proxy": 98980
+  },
+  "provenance_counting": "Per-source counts include each canonical row belonging to that source; pooled counts count each row once."
+}

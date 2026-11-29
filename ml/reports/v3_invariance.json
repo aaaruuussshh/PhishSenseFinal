@@ -1,0 +1,8 @@
+{
+  "domains": 1000,
+  "fixture_count": 4000,
+  "disagreements": {},
+  "maximum_probability_delta": 0.0,
+  "pass": true,
+  "fixtures_unlabelled_never_used_for_fitting": true
+}

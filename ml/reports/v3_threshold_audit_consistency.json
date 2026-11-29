@@ -1,0 +1,11 @@
+{
+  "direct_mask_checked_boundaries_and_safe_decimals": 22,
+  "frontier_unique_operating_points": 21366,
+  "feasible_medium_count": 0,
+  "independent_order_statistic_recall_upper_inclusive": 0.16307211904929017,
+  "independent_order_statistic_alarm_lower_exclusive": 0.1641892794789629,
+  "maximum_allowed_proxy_escalations": 1498,
+  "proxy_escalations_at_95_phishtank_recall": 1512,
+  "all_protected_hashes_unchanged": true,
+  "test_set_touched": false
+}

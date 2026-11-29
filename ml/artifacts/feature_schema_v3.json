@@ -1,0 +1,285 @@
+{
+  "schema_version": "url-v3",
+  "feature_count": 37,
+  "input_dtype": "float32",
+  "length_unit": "Unicode code points, not UTF-16 length",
+  "feature_order": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "dot_count",
+    "hyphen_count",
+    "underscore_count",
+    "path_slash_count",
+    "digit_count",
+    "at_count",
+    "question_count",
+    "equals_count",
+    "ampersand_count",
+    "percent_count",
+    "digit_ratio",
+    "special_char_ratio",
+    "hostname_dot_count",
+    "hostname_hyphen_count",
+    "hostname_digit_count",
+    "subdomain_depth",
+    "path_depth",
+    "query_parameter_count",
+    "url_entropy",
+    "hostname_entropy",
+    "max_token_length",
+    "average_token_length",
+    "has_ip_hostname",
+    "has_punycode",
+    "uses_http_not_https",
+    "has_explicit_port",
+    "suspicious_token_count",
+    "suspicious_token_ratio",
+    "repeated_character_run_max",
+    "encoded_character_count",
+    "hostname_to_url_length_ratio",
+    "path_to_url_length_ratio",
+    "query_to_url_length_ratio"
+  ],
+  "features": [
+    {
+      "index": 0,
+      "name": "url_length",
+      "definition": "Unicode code points in canonical URL including scheme and authority."
+    },
+    {
+      "index": 1,
+      "name": "hostname_length",
+      "definition": "Code points in canonical ASCII hostname excluding IPv6 brackets, userinfo, and port."
+    },
+    {
+      "index": 2,
+      "name": "path_length",
+      "definition": "Unicode code points in canonical path; equivalent roots have empty path and length 0."
+    },
+    {
+      "index": 3,
+      "name": "query_length",
+      "definition": "Code points in raw preserved query, excluding the leading ?."
+    },
+    {
+      "index": 4,
+      "name": "dot_count",
+      "definition": "Occurrences of literal '.' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 5,
+      "name": "hyphen_count",
+      "definition": "Occurrences of literal '-' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 6,
+      "name": "underscore_count",
+      "definition": "Occurrences of literal '_' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 7,
+      "name": "path_slash_count",
+      "definition": "Literal slashes in parsed canonical path ONLY; scheme syntax excluded; equivalent root paths are empty so count 0."
+    },
+    {
+      "index": 8,
+      "name": "digit_count",
+      "definition": "ASCII digits 0-9 in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 9,
+      "name": "at_count",
+      "definition": "Occurrences of literal '@' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 10,
+      "name": "question_count",
+      "definition": "Occurrences of literal '?' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 11,
+      "name": "equals_count",
+      "definition": "Occurrences of literal '=' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 12,
+      "name": "ampersand_count",
+      "definition": "Occurrences of literal '&' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 13,
+      "name": "percent_count",
+      "definition": "Occurrences of literal '%' in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 14,
+      "name": "digit_ratio",
+      "definition": "ASCII digits in authority + canonical path + optional ?query, excluding scheme and :// syntax / its code-point length."
+    },
+    {
+      "index": 15,
+      "name": "special_char_ratio",
+      "definition": "Non-ASCII-alphanumeric code points in authority + canonical path + optional ?query, excluding scheme and :// syntax / its code-point length."
+    },
+    {
+      "index": 16,
+      "name": "hostname_dot_count",
+      "definition": "Literal dots in canonical hostname."
+    },
+    {
+      "index": 17,
+      "name": "hostname_hyphen_count",
+      "definition": "Literal hyphens in canonical hostname."
+    },
+    {
+      "index": 18,
+      "name": "hostname_digit_count",
+      "definition": "ASCII digits in canonical hostname."
+    },
+    {
+      "index": 19,
+      "name": "subdomain_depth",
+      "definition": "Lexical max(host label count - 2, 0); 0 for IP hosts. Not PSL-derived."
+    },
+    {
+      "index": 20,
+      "name": "path_depth",
+      "definition": "Nonempty slash-delimited raw path segments."
+    },
+    {
+      "index": 21,
+      "name": "query_parameter_count",
+      "definition": "Nonempty ampersand-delimited raw query segments (duplicates counted)."
+    },
+    {
+      "index": 22,
+      "name": "url_entropy",
+      "definition": "Shannon entropy in bits over authority + canonical path + optional ?query, excluding scheme and :// syntax, case sensitive."
+    },
+    {
+      "index": 23,
+      "name": "hostname_entropy",
+      "definition": "Shannon entropy in bits over canonical hostname code points."
+    },
+    {
+      "index": 24,
+      "name": "max_token_length",
+      "definition": "Maximum token length in authority + canonical path + optional ?query, excluding scheme and :// syntax, tokenized [A-Za-z0-9]+; scheme excluded."
+    },
+    {
+      "index": 25,
+      "name": "average_token_length",
+      "definition": "Mean token length in authority + canonical path + optional ?query, excluding scheme and :// syntax, tokenized [A-Za-z0-9]+; scheme excluded."
+    },
+    {
+      "index": 26,
+      "name": "has_ip_hostname",
+      "definition": "1 if hostname is valid IPv4 or IPv6, otherwise 0."
+    },
+    {
+      "index": 27,
+      "name": "has_punycode",
+      "definition": "1 if any hostname label begins with xn--, otherwise 0."
+    },
+    {
+      "index": 28,
+      "name": "uses_http_not_https",
+      "definition": "1 for canonical http scheme; 0 for https."
+    },
+    {
+      "index": 29,
+      "name": "has_explicit_port",
+      "definition": "1 for a retained non-default explicit port; default HTTP 80/HTTPS 443 ports normalize away."
+    },
+    {
+      "index": 30,
+      "name": "suspicious_token_count",
+      "definition": "Occurrences of complete lowercased ASCII tokens in authority/path/query only using frozen 26-token vocabulary; repetitions counted."
+    },
+    {
+      "index": 31,
+      "name": "suspicious_token_ratio",
+      "definition": "Suspicious token occurrences / authority-path-query token count; scheme excluded."
+    },
+    {
+      "index": 32,
+      "name": "repeated_character_run_max",
+      "definition": "Longest case-sensitive consecutive identical-code-point run in authority + canonical path + optional ?query, excluding scheme and :// syntax."
+    },
+    {
+      "index": 33,
+      "name": "encoded_character_count",
+      "definition": "Count of literal percent-hex-hex escapes in authority/path/query; no decoding."
+    },
+    {
+      "index": 34,
+      "name": "hostname_to_url_length_ratio",
+      "definition": "Canonical hostname length / canonical URL length."
+    },
+    {
+      "index": 35,
+      "name": "path_to_url_length_ratio",
+      "definition": "Canonical meaningful path length / canonical URL length; roots have 0."
+    },
+    {
+      "index": 36,
+      "name": "query_to_url_length_ratio",
+      "definition": "Preserved raw query length / canonical URL length."
+    }
+  ],
+  "normalization_rules": [
+    "Use frozen V1 validation: HTTP(S), trimmed whitespace, IDNA2003, lowercase host, compressed IP, no network.",
+    "Remove fragment and empty query marker; retain meaningful path/query and percent-escape spelling without decoding.",
+    "Root path empty and / normalize to the EMPTY path, including roots with a query.",
+    "Remove HTTPS port 443 and HTTP port 80; preserve numeric non-default ports and userinfo.",
+    "HTTP and HTTPS remain distinct; no path case folding, slash collapsing, dot-segment rewriting or percent decoding.",
+    "Reject malformed inputs using the frozen 65536 Unicode-code-point V1 validation limit."
+  ],
+  "canonical_root_path": "empty",
+  "suspicious_token_vocabulary": [
+    "login",
+    "signin",
+    "verify",
+    "verification",
+    "secure",
+    "account",
+    "update",
+    "confirm",
+    "password",
+    "credential",
+    "billing",
+    "wallet",
+    "recover",
+    "authentication",
+    "auth",
+    "support",
+    "bank",
+    "payment",
+    "unlock",
+    "suspended",
+    "limited",
+    "security",
+    "webscr",
+    "bonus",
+    "gift",
+    "prize"
+  ],
+  "tokenization": "[A-Za-z0-9]+ on scheme-excluded authority/path/query; lowercased for vocabulary matching; no percent decoding",
+  "removed_v1_features": [
+    "slash_count",
+    "colon_count"
+  ],
+  "added_v2_features": [
+    "path_slash_count"
+  ],
+  "scheme_syntax_policy": ":// excluded from counts, punctuation ratio, entropy and tokens; scheme is separately represented by uses_http_not_https",
+  "domain_grouping": "Frozen offline PSL via tldextract 5.1.2 including PRIVATE, used only for splits/exclusions",
+  "provenance": {
+    "parent": "url-v2",
+    "experiment": "multi-source training",
+    "feature_definitions_changed": false,
+    "implementation": "frozen features_v2.extract_features"
+  }
+}

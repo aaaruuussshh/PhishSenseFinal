@@ -1,0 +1,77 @@
+{
+  "scored_utc": "2026-11-27T15:12:41.333847+00:00",
+  "plan_sha256": "c2ff3d76a0f5ea930ee03448f80bb5899a215838c06300d79038abfee8643fc5",
+  "source_revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+  "device": "cuda",
+  "candidate": "cnn_30@10",
+  "checkpoint": "v5_cnn_ranking.pt",
+  "threshold": 0.5187810439011021,
+  "cnn_weight": 0.3,
+  "preflight_development_match": true,
+  "source_and_filtering": {
+    "locked_plan_sha256": "c2ff3d76a0f5ea930ee03448f80bb5899a215838c06300d79038abfee8643fc5",
+    "input_sha256": "90189851c9b155cde46e13f2e40ff2a929ff36299a64cb46ace6fbb5634ade71",
+    "publisher_shards": [
+      "data/test-000.parquet",
+      "data/test-001.parquet",
+      "data/test-002.parquet",
+      "data/test-003.parquet",
+      "data/test-004.parquet",
+      "data/test-005.parquet",
+      "data/test-006.parquet",
+      "data/test-007.parquet",
+      "data/test-008.parquet",
+      "data/test-009.parquet",
+      "data/test-010.parquet",
+      "data/test-011.parquet",
+      "data/test-012.parquet",
+      "data/test-013.parquet",
+      "data/test-014.parquet",
+      "data/test-015.parquet",
+      "data/test-016.parquet",
+      "data/test-017.parquet",
+      "data/test-018.parquet",
+      "data/test-019.parquet",
+      "data/test-020.parquet"
+    ],
+    "bytes_transferred": 6524164,
+    "publisher_class_counts": {
+      "benign": 91260,
+      "phish": 76800
+    },
+    "excluded_counts_in_order": {
+      "invalid_or_unsupported": 179,
+      "v5_development_domain": 2282,
+      "prior_project_domain": 3813,
+      "duplicate_normalized_url": 1444
+    },
+    "v5_development_domains": 178702,
+    "prior_project_domains": 309717,
+    "eligible_urls": 69082,
+    "eligible_domains": 50768
+  },
+  "primary_one_per_domain": {
+    "phishing_urls": 50768,
+    "caught": 34996,
+    "missed": 15772,
+    "recall": 0.6893318625906083
+  },
+  "secondary_all_urls": {
+    "phishing_urls": 69082,
+    "caught": 49609,
+    "missed": 19473,
+    "recall": 0.7181175993746562
+  },
+  "representative_roots": {
+    "phishing_urls": 29034,
+    "caught": 22614,
+    "missed": 6420,
+    "recall": 0.7788799338706345
+  },
+  "representative_deep_links": {
+    "phishing_urls": 21734,
+    "caught": 12382,
+    "missed": 9352,
+    "recall": 0.5697064507223705
+  }
+}

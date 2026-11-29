@@ -1,0 +1,52 @@
+{
+  "baseline_source_classifiers": {
+    "phishing": {
+      "roc_auc": 0.7524740255609035,
+      "accuracy": 0.6837695430595145,
+      "macro_f1": 0.6682496781994098,
+      "fit_count": 13437,
+      "decision_count": 11577,
+      "fit_source_counts": [
+        6823,
+        6614
+      ],
+      "decision_source_counts": [
+        7809,
+        3768
+      ],
+      "ambiguous_rows_excluded": 325,
+      "domain_overlap": 0,
+      "target": "source_b_not_phishing"
+    },
+    "benign": {
+      "roc_auc": 0.9999033876432796,
+      "accuracy": 0.9987071751777634,
+      "macro_f1": 0.998674192999619,
+      "fit_count": 16785,
+      "decision_count": 18564,
+      "fit_source_counts": [
+        9629,
+        7156
+      ],
+      "decision_source_counts": [
+        10734,
+        7830
+      ],
+      "ambiguous_rows_excluded": 0,
+      "domain_overlap": 0,
+      "target": "source_b_not_phishing"
+    }
+  },
+  "top8_pair_candidates": [
+    "subdomain_depth",
+    "hostname_dot_count",
+    "dot_count",
+    "hostname_to_url_length_ratio",
+    "repeated_character_run_max",
+    "hostname_length",
+    "special_char_ratio",
+    "url_length"
+  ],
+  "training_weight_sha256": "78e9988bc752d0d57e6e2d56b53da3b7c6784514fee8e3cc996a9cead0ffa6ac",
+  "validation_subroles_reused": true
+}

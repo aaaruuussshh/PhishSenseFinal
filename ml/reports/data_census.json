@@ -1,0 +1,36 @@
+{
+  "dataset_available": true,
+  "dataset_files": [
+    "C:\\Users\\Aarus\\OneDrive\\Documents\\ChatGPT\\EL sem3\\ml\\data\\raw\\PhiUSIIL_Phishing_URL_Dataset.csv"
+  ],
+  "raw_rows": 235795,
+  "valid_rows_before_dedup": 235795,
+  "invalid_urls": 0,
+  "invalid_labels": 0,
+  "invalid_timestamps": 0,
+  "duplicates_removed": 643,
+  "conflicting_urls_removed": 0,
+  "conflicting_rows_removed": 0,
+  "dataset_format": "phiusiil",
+  "source_label_counts": {
+    "0": 100945,
+    "1": 134850
+  },
+  "label_mapping": {
+    "0": 1,
+    "1": 0
+  },
+  "label_mapping_source": "https://archive.ics.uci.edu/dataset/967/phiusil-phishing-url-dataset",
+  "label_mapping_verified": true,
+  "used_columns": [
+    "URL",
+    "label"
+  ],
+  "source_internal_phishing_count": 100945,
+  "source_internal_benign_count": 134850,
+  "deduplicated_rows": 235152,
+  "phishing_count": 100302,
+  "benign_count": 134850,
+  "registered_domain_count": 196046,
+  "dataset_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6"
+}

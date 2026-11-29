@@ -1,0 +1,278 @@
+{
+  "schema_version": "url-v1",
+  "feature_count": 38,
+  "input_dtype": "float32",
+  "length_unit": "Unicode code points (Kotlin codePointCount; not UTF-16 length)",
+  "feature_order": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "dot_count",
+    "hyphen_count",
+    "underscore_count",
+    "slash_count",
+    "digit_count",
+    "at_count",
+    "question_count",
+    "equals_count",
+    "ampersand_count",
+    "percent_count",
+    "colon_count",
+    "digit_ratio",
+    "special_char_ratio",
+    "hostname_dot_count",
+    "hostname_hyphen_count",
+    "hostname_digit_count",
+    "subdomain_depth",
+    "path_depth",
+    "query_parameter_count",
+    "url_entropy",
+    "hostname_entropy",
+    "max_token_length",
+    "average_token_length",
+    "has_ip_hostname",
+    "has_punycode",
+    "uses_http_not_https",
+    "has_explicit_port",
+    "suspicious_token_count",
+    "suspicious_token_ratio",
+    "repeated_character_run_max",
+    "encoded_character_count",
+    "hostname_to_url_length_ratio",
+    "path_to_url_length_ratio",
+    "query_to_url_length_ratio"
+  ],
+  "features": [
+    {
+      "index": 0,
+      "name": "url_length",
+      "definition": "Unicode code points in canonical URL including scheme and authority."
+    },
+    {
+      "index": 1,
+      "name": "hostname_length",
+      "definition": "Code points in canonical ASCII hostname excluding IPv6 brackets, userinfo, and port."
+    },
+    {
+      "index": 2,
+      "name": "path_length",
+      "definition": "Code points in raw preserved path, including slashes and percent escapes."
+    },
+    {
+      "index": 3,
+      "name": "query_length",
+      "definition": "Code points in raw preserved query, excluding the leading ?."
+    },
+    {
+      "index": 4,
+      "name": "dot_count",
+      "definition": "Occurrences of literal '.' in the canonical URL."
+    },
+    {
+      "index": 5,
+      "name": "hyphen_count",
+      "definition": "Occurrences of literal '-' in the canonical URL."
+    },
+    {
+      "index": 6,
+      "name": "underscore_count",
+      "definition": "Occurrences of literal '_' in the canonical URL."
+    },
+    {
+      "index": 7,
+      "name": "slash_count",
+      "definition": "Occurrences of literal '/' in the canonical URL."
+    },
+    {
+      "index": 8,
+      "name": "digit_count",
+      "definition": "ASCII digits 0-9 in the canonical URL."
+    },
+    {
+      "index": 9,
+      "name": "at_count",
+      "definition": "Occurrences of literal '@' in the canonical URL."
+    },
+    {
+      "index": 10,
+      "name": "question_count",
+      "definition": "Occurrences of literal '?' in the canonical URL."
+    },
+    {
+      "index": 11,
+      "name": "equals_count",
+      "definition": "Occurrences of literal '=' in the canonical URL."
+    },
+    {
+      "index": 12,
+      "name": "ampersand_count",
+      "definition": "Occurrences of literal '&' in the canonical URL."
+    },
+    {
+      "index": 13,
+      "name": "percent_count",
+      "definition": "Occurrences of literal '%' in the canonical URL."
+    },
+    {
+      "index": 14,
+      "name": "colon_count",
+      "definition": "Occurrences of literal ':' in the canonical URL."
+    },
+    {
+      "index": 15,
+      "name": "digit_ratio",
+      "definition": "ASCII digit count / canonical URL length."
+    },
+    {
+      "index": 16,
+      "name": "special_char_ratio",
+      "definition": "Count of non-ASCII-alphanumeric code points / canonical URL length."
+    },
+    {
+      "index": 17,
+      "name": "hostname_dot_count",
+      "definition": "Literal dots in canonical hostname."
+    },
+    {
+      "index": 18,
+      "name": "hostname_hyphen_count",
+      "definition": "Literal hyphens in canonical hostname."
+    },
+    {
+      "index": 19,
+      "name": "hostname_digit_count",
+      "definition": "ASCII digits in canonical hostname."
+    },
+    {
+      "index": 20,
+      "name": "subdomain_depth",
+      "definition": "Lexical max(host label count - 2, 0); 0 for IP hosts. Not PSL-derived."
+    },
+    {
+      "index": 21,
+      "name": "path_depth",
+      "definition": "Nonempty slash-delimited raw path segments."
+    },
+    {
+      "index": 22,
+      "name": "query_parameter_count",
+      "definition": "Nonempty ampersand-delimited raw query segments (duplicates counted)."
+    },
+    {
+      "index": 23,
+      "name": "url_entropy",
+      "definition": "Shannon entropy in bits over canonical URL code points; 0 for empty."
+    },
+    {
+      "index": 24,
+      "name": "hostname_entropy",
+      "definition": "Shannon entropy in bits over canonical hostname code points."
+    },
+    {
+      "index": 25,
+      "name": "max_token_length",
+      "definition": "Maximum length of tokens split on non-ASCII-alphanumeric characters; 0 if none."
+    },
+    {
+      "index": 26,
+      "name": "average_token_length",
+      "definition": "Mean token length under the same tokenization; 0 if none."
+    },
+    {
+      "index": 27,
+      "name": "has_ip_hostname",
+      "definition": "1 if hostname is valid IPv4 or IPv6, otherwise 0."
+    },
+    {
+      "index": 28,
+      "name": "has_punycode",
+      "definition": "1 if any hostname label begins with xn--, otherwise 0."
+    },
+    {
+      "index": 29,
+      "name": "uses_http_not_https",
+      "definition": "1 for canonical http scheme; 0 for https."
+    },
+    {
+      "index": 30,
+      "name": "has_explicit_port",
+      "definition": "1 if an explicit numeric port was preserved, including default ports."
+    },
+    {
+      "index": 31,
+      "name": "suspicious_token_count",
+      "definition": "Occurrences of complete lowercased ASCII tokens in the fixed vocabulary. Repetitions count."
+    },
+    {
+      "index": 32,
+      "name": "suspicious_token_ratio",
+      "definition": "Suspicious token occurrences / total tokens, including scheme tokens."
+    },
+    {
+      "index": 33,
+      "name": "repeated_character_run_max",
+      "definition": "Longest case-sensitive consecutive identical-code-point run in canonical URL."
+    },
+    {
+      "index": 34,
+      "name": "encoded_character_count",
+      "definition": "Number of literal percent-hex-hex sequences; no decoding is performed."
+    },
+    {
+      "index": 35,
+      "name": "hostname_to_url_length_ratio",
+      "definition": "Canonical hostname length / canonical URL length."
+    },
+    {
+      "index": 36,
+      "name": "path_to_url_length_ratio",
+      "definition": "Preserved raw path length / canonical URL length."
+    },
+    {
+      "index": 37,
+      "name": "query_to_url_length_ratio",
+      "definition": "Preserved raw query length / canonical URL length."
+    }
+  ],
+  "suspicious_token_vocabulary": [
+    "login",
+    "signin",
+    "verify",
+    "verification",
+    "secure",
+    "account",
+    "update",
+    "confirm",
+    "password",
+    "credential",
+    "billing",
+    "wallet",
+    "recover",
+    "authentication",
+    "auth",
+    "support",
+    "bank",
+    "payment",
+    "unlock",
+    "suspended",
+    "limited",
+    "security",
+    "webscr",
+    "bonus",
+    "gift",
+    "prize"
+  ],
+  "normalization_rules": [
+    "Trim leading/trailing whitespace; reject remaining whitespace, control characters, and isolated Unicode surrogates.",
+    "Accept HTTP/HTTPS only. Add https:// to a schemeless hostname; https: to //host.",
+    "Lowercase scheme and hostname; strip one trailing hostname dot; encode Unicode host using Python IDNA (IDNA2003).",
+    "IPv4 is normalized using ipaddress; IPv6 is compressed and enclosed in brackets.",
+    "Preserve userinfo, path, query, case, percent-escape spelling, and explicit ports; strip fragment.",
+    "Canonicalize an empty query marker away; do not collapse paths or remove explicit default ports.",
+    "Reject missing hosts, invalid labels/ports, malformed percent escapes, backslashes, and URLs over 65536 Unicode code points.",
+    "Do not resolve hosts, fetch pages, or follow redirects."
+  ],
+  "tokenization": "[A-Za-z0-9]+; lowercased for vocabulary matching; no percent decoding",
+  "domain_grouping": "Offline bundled PSL via pinned tldextract, including PRIVATE section; used only for splits."
+}

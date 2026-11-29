@@ -1,0 +1,26 @@
+{
+  "frozen_at_utc": "2026-10-03T12:16:54.953219+00:00",
+  "before": {
+    "artifacts/phishsense_url_v1.onnx": "c890ec2b5b325034c9d02b26e5fdf0e8e95887a886145d0172a20aa7f4554d6e",
+    "artifacts/feature_schema.json": "2173a592a8eae96e47e4f1ba8bfbbbb0a1735276c1b53fd433c81dcdb614796c",
+    "artifacts/model_metadata.json": "7ba89f4fd843e5f711e6b3a9f22fca42d1029ab6ce4dded30d1b838dd51b9899",
+    "artifacts/phishsense_url_v1.joblib": "4b3cc14184962937c87ec9da3c1e13baccc2a4b40f4c378cb4205588cf8382d6",
+    "reports/URL_ML_V1_REPORT.md": "1177cefe7f869aa0a7875daf702f7b9f4d82895b2eb3ceebf086e9e0e8b99bff",
+    "reports/THRESHOLD_AUDIT_V1.md": "cd4141b6690c6b206a40f09456e88f116b9e1adfbf81cb0e16475938a34c419b",
+    "reports/EXTERNAL_GENERALIZATION_V1.md": "ef26bbc123cd359834da438618315ea69c9b2294982bd1bdf675ef46adbf45db",
+    "reports/final_test_metrics.json": "3a9c071c09c2568a3014e720723e9297cc3985f08c7d7f7169fd80b4b91f3487",
+    "reports/test_lock.json": "9e39b1983f7c4b8ffed7b5365e13b83f346e7a676a08334e40162ab5e2782510"
+  },
+  "after": {
+    "artifacts/phishsense_url_v1.onnx": "c890ec2b5b325034c9d02b26e5fdf0e8e95887a886145d0172a20aa7f4554d6e",
+    "artifacts/feature_schema.json": "2173a592a8eae96e47e4f1ba8bfbbbb0a1735276c1b53fd433c81dcdb614796c",
+    "artifacts/model_metadata.json": "7ba89f4fd843e5f711e6b3a9f22fca42d1029ab6ce4dded30d1b838dd51b9899",
+    "artifacts/phishsense_url_v1.joblib": "4b3cc14184962937c87ec9da3c1e13baccc2a4b40f4c378cb4205588cf8382d6",
+    "reports/URL_ML_V1_REPORT.md": "1177cefe7f869aa0a7875daf702f7b9f4d82895b2eb3ceebf086e9e0e8b99bff",
+    "reports/THRESHOLD_AUDIT_V1.md": "cd4141b6690c6b206a40f09456e88f116b9e1adfbf81cb0e16475938a34c419b",
+    "reports/EXTERNAL_GENERALIZATION_V1.md": "ef26bbc123cd359834da438618315ea69c9b2294982bd1bdf675ef46adbf45db",
+    "reports/final_test_metrics.json": "3a9c071c09c2568a3014e720723e9297cc3985f08c7d7f7169fd80b4b91f3487",
+    "reports/test_lock.json": "9e39b1983f7c4b8ffed7b5365e13b83f346e7a676a08334e40162ab5e2782510"
+  },
+  "all_preserved": true
+}

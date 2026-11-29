@@ -1,0 +1,41 @@
+{
+  "UNIFORM_ROWS": {
+    "total_weight": 285131.0,
+    "class_totals": {
+      "0": 163621.0,
+      "1": 121510.0
+    },
+    "fractional_source_totals": {
+      "phiusiil_phishing": 69835.0,
+      "phiusiil_benign": 94364.0,
+      "phishtank_phishing": 51675.0,
+      "tranco_benign_proxy": 69257.0
+    }
+  },
+  "CLASS_BALANCED": {
+    "total_weight": 285131.0000000001,
+    "class_totals": {
+      "0": 142565.50000000003,
+      "1": 142565.50000000006
+    },
+    "fractional_source_totals": {
+      "phiusiil_phishing": 81936.15087230876,
+      "phiusiil_benign": 82220.80809914596,
+      "phishtank_phishing": 60629.349127560345,
+      "tranco_benign_proxy": 60344.691900826714
+    }
+  },
+  "SOURCE_STRATUM_BALANCED": {
+    "total_weight": 285131.0,
+    "class_totals": {
+      "0": 142565.5,
+      "1": 142565.49999999997
+    },
+    "fractional_source_totals": {
+      "phiusiil_phishing": 71418.7020865515,
+      "phiusiil_benign": 71283.16077173382,
+      "phishtank_phishing": 71146.79791345824,
+      "tranco_benign_proxy": 71282.33922833126
+    }
+  }
+}

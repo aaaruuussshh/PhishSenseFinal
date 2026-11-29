@@ -1,0 +1,40 @@
+{
+  "domain_count": 1000,
+  "results": {
+    "ROOT_TRAILING_SLASH_INVARIANCE": {
+      "domain_count": 1000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "pass": true
+    },
+    "HOST_CASE_INVARIANCE": {
+      "domain_count": 1000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "pass": true
+    },
+    "FRAGMENT_INVARIANCE": {
+      "domain_count": 1000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "pass": true
+    },
+    "DEFAULT_PORT_INVARIANCE": {
+      "domain_count": 1000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "pass": true
+    }
+  },
+  "routing_disagreements": 0,
+  "all_pass": true,
+  "fixtures_have_no_training_labels": true
+}

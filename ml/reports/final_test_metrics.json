@@ -1,0 +1,69 @@
+{
+  "binary_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.9992647058823529,
+    "recall": 0.9885597143235022,
+    "f1": 0.9938833854132039,
+    "roc_auc": 0.997944431322553,
+    "pr_auc": 0.9984699017422396,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.000546014097091234,
+    "false_negative_rate": 0.011440285676497818,
+    "confusion_matrix": [
+      [
+        20135,
+        11
+      ],
+      [
+        173,
+        14949
+      ]
+    ],
+    "brier_score": 0.004131807923246183
+  },
+  "evaluation_count": 1,
+  "medium_operating_point": {
+    "threshold": 0.9999901801775714,
+    "precision": 1.0,
+    "recall": 0.9508662875281048,
+    "f1": 0.9748144130707433,
+    "roc_auc": 0.997944431322553,
+    "pr_auc": 0.9984699017422396,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.049133712471895255,
+    "confusion_matrix": [
+      [
+        20146,
+        0
+      ],
+      [
+        743,
+        14379
+      ]
+    ],
+    "brier_score": 0.004131807923246183
+  },
+  "high_operating_point": {
+    "threshold": 0.9999902395417303,
+    "precision": 1.0,
+    "recall": 0.9507340298902262,
+    "f1": 0.9747449066070036,
+    "roc_auc": 0.997944431322553,
+    "pr_auc": 0.9984699017422396,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.04926597010977384,
+    "confusion_matrix": [
+      [
+        20146,
+        0
+      ],
+      [
+        745,
+        14377
+      ]
+    ],
+    "brier_score": 0.004131807923246183
+  }
+}

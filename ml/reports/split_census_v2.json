@@ -1,0 +1,35 @@
+{
+  "method": "exact inherited V1 registered-domain allocation",
+  "seed": 42,
+  "held_out_role": "INTERNAL_REFERENCE_TEST",
+  "overlap_checks": {
+    "train_validation_registered_domain_overlap": 0,
+    "train_test_registered_domain_overlap": 0,
+    "validation_test_registered_domain_overlap": 0
+  },
+  "splits": {
+    "train": {
+      "count": 164293,
+      "domains": 137775,
+      "phishing": 69637,
+      "benign": 94656,
+      "row_count_change_from_v1": -314
+    },
+    "validation": {
+      "count": 35205,
+      "domains": 29063,
+      "phishing": 15158,
+      "benign": 20047,
+      "row_count_change_from_v1": -72
+    },
+    "test": {
+      "count": 35189,
+      "domains": 29207,
+      "phishing": 15043,
+      "benign": 20146,
+      "row_count_change_from_v1": -79
+    }
+  },
+  "domains_reallocated": 0,
+  "membership_change_reason": "V2 canonicalization merges equivalent URLs before deduplication; domains retain their V1 split"
+}

@@ -1,0 +1,15 @@
+{
+  "tests_run": 9,
+  "failures": 0,
+  "errors": 0,
+  "schema_contract_equality": {
+    "feature_count": true,
+    "feature_order": true,
+    "features": true,
+    "suspicious_token_vocabulary": true,
+    "normalization_rules": true,
+    "tokenization": true,
+    "scheme_syntax_policy": true
+  },
+  "pass": true
+}

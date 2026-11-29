@@ -1,0 +1,37 @@
+{
+  "declared_at_utc": "2026-10-03T12:52:52.321262+00:00",
+  "seed": 42,
+  "C_grid": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "weighting_schemes": [
+    "UNIFORM_ROWS",
+    "CLASS_BALANCED",
+    "SOURCE_STRATUM_BALANCED"
+  ],
+  "train_fit_only": true,
+  "scaler": "Unweighted TRAIN StandardScaler shared across schemes to isolate estimator weighting; TRAIN estimator sample_weight only.",
+  "multi_provenance_weight": "Fractional attribution 1/k to each of k source strata; inverse fractional stratum totals, mean row weight 1. Approximately equal attributed weight; actual totals reported.",
+  "split": "Best of 128 seeded global domain permutations by squared row/source allocation deviation; no model predictions used. 70/15/15.",
+  "validation": "Domain-disjoint 50/50 calibration-fit and decision subsets. All selection on decision; full validation gate confirmation also required.",
+  "medium": "Highest unique decision score with recall >=.95 on EACH phishing source. This minimizes benign escalation among recall-qualified points. Require EACH benign/proxy escalation <=.10. Prefer proxy<=.05. Midpoint below that boundary preserving decisions. No forced deployment threshold.",
+  "high": "Lowest decision boundary with pooled empirical precision>=.99 and gap>=.01, nonempty HIGH; midpoint when legal. Full validation precision>=.99 required.",
+  "calibration": "Positive-slope sigmoid on logit fitted only on calibration-fit. Adopt only if decision Brier improves >=.0001 and >=1% relative, ECE does not worsen, saturation increase<=.01, each source Brier increase<=.001, and no source escalation rate worsens >.001 at its recall-qualified frontier.",
+  "selection": "Gate-qualified candidates first; prefer proxy<=.05; minimize max benign/proxy frontier escalation, then pooled Brier, then descending PR-AUC, then saturation, smaller C, scheme order. If none qualify retain best research candidate by same order with null deployment thresholds.",
+  "acceptance": {
+    "phishing_source_recall_min": 0.95,
+    "benign_source_escalation_max": 0.1,
+    "preferred_proxy_escalation_max": 0.05,
+    "domain_overlap": 0,
+    "invariance_disagreements": 0,
+    "high_precision_min": 0.99,
+    "gap_min": 0.01
+  },
+  "reference": "Exactly one inference after model/configuration/diagnostic and deployment thresholds frozen. No post-reference tuning.",
+  "tranco_role": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign; already observed DEVELOPMENT TRAINING / VALIDATION DATA; top100000 existing snapshot only",
+  "no_network": true
+}

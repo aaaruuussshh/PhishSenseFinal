@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-03T16:05:40.757306+00:00",
+  "medium": 0.1629,
+  "high": 0.6888,
+  "openphish_recall_min": 0.95,
+  "iscx_escalation_max": 0.1,
+  "iscx_stronger_target": 0.05,
+  "iscx_high_concern_above": 0.01,
+  "openphish_min_rows": 500,
+  "openphish_min_domains": 300,
+  "global_development": "Union of all processed V1/V2/V3 TRAIN, VALIDATION and TEST/INTERNAL_REFERENCE_TEST rows; V4 reuses V3. Frozen V4 canonicalization applied to prior canonical URLs.",
+  "source_shift_rule": "SEVERE_SHIFT if two-sample KS>=.5 or absolute escalation-rate difference>=.20; MODERATE_SHIFT if KS>=.2 or rate difference>=.05; otherwise NO_MAJOR_SHIFT. Descriptive, never tuning.",
+  "network": "Only source downloader requests official dataset endpoints. Evaluation module has no network client. Offline bundled PSL; no evaluated URL requests.",
+  "onnx": "Only after complete fresh PASS. No metadata/schema modification on FAIL or incomplete evaluation."
+}

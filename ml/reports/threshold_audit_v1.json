@@ -1,0 +1,806 @@
+{
+  "scope": "Entire existing VALIDATION only; descriptive and threshold selection",
+  "executed_at_utc": "2026-10-03T11:32:36.487829+00:00",
+  "validation_count": 35277,
+  "phishing_count": 15229,
+  "benign_count": 20048,
+  "validation_sha256": "7f9a37b25f1ed1da6eb6aef073a789e6476ef086f9e26aad802c3537c58226b4",
+  "frozen_artifact_hashes": {
+    "artifacts\\phishsense_url_v1.joblib": "4b3cc14184962937c87ec9da3c1e13baccc2a4b40f4c378cb4205588cf8382d6",
+    "artifacts\\phishsense_url_v1.onnx": "c890ec2b5b325034c9d02b26e5fdf0e8e95887a886145d0172a20aa7f4554d6e",
+    "artifacts\\feature_schema.json": "2173a592a8eae96e47e4f1ba8bfbbbb0a1735276c1b53fd433c81dcdb614796c",
+    "src\\features.py": "af929cb22f090d2046eeede35b832abc59cf4c21707fcfa134532bdc05b51871"
+  },
+  "distributions": {
+    "PHISHING": {
+      "min": 0.001132597872845857,
+      "p01": 0.508282261734171,
+      "p05": 0.9999907151179502,
+      "p10": 0.9999929708088279,
+      "p25": 0.9999969396392037,
+      "p50": 0.99999999636874,
+      "p75": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 1.0
+    },
+    "BENIGN": {
+      "min": 0.0003294718272476348,
+      "p01": 0.0011518408661432107,
+      "p05": 0.0020172769266965014,
+      "p10": 0.002682016247483985,
+      "p25": 0.0035860943187886983,
+      "p50": 0.004693574925294307,
+      "p75": 0.006311674144564679,
+      "p90": 0.009660861393441595,
+      "p95": 0.016040672138054216,
+      "p99": 0.0725450768378255,
+      "max": 0.9106333306312488
+    }
+  },
+  "histogram_edges": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.99,
+    0.999,
+    0.9999,
+    1.0
+  ],
+  "histograms": {
+    "PHISHING": [
+      87,
+      26,
+      38,
+      41,
+      22,
+      4,
+      13,
+      18,
+      12,
+      14968
+    ],
+    "BENIGN": [
+      19908,
+      96,
+      34,
+      5,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "medium_candidates": [
+    {
+      "target": 0.99,
+      "threshold": 0.5078806696759953,
+      "recall": 0.9900190426160614,
+      "precision": 0.999337177702658,
+      "FPR": 0.0004988028731045491,
+      "FNR": 0.009980957383938538,
+      "benign_escalation_count": 10,
+      "phishing_missed_count": 152,
+      "classified_count": 15087,
+      "escalated_percentage": 42.767242112424526,
+      "recall_wilson_lower_95": 0.9883120628229134,
+      "precision_wilson_lower_95": 0.9987802197477272
+    },
+    {
+      "target": 0.995,
+      "threshold": 0.06101721132088891,
+      "recall": 0.9950095213080308,
+      "precision": 0.984344549824607,
+      "FPR": 0.012021149241819632,
+      "FNR": 0.004990478691969269,
+      "benign_escalation_count": 241,
+      "phishing_missed_count": 76,
+      "classified_count": 15394,
+      "escalated_percentage": 43.63749751963035,
+      "recall_wilson_lower_95": 0.9937587155843619,
+      "precision_wilson_lower_95": 0.9822592352490054
+    },
+    {
+      "target": 0.999,
+      "threshold": 0.0036045742495505076,
+      "recall": 0.9990150371002692,
+      "precision": 0.5044596969395537,
+      "FPR": 0.7454608938547486,
+      "FNR": 0.000984962899730777,
+      "benign_escalation_count": 14945,
+      "phishing_missed_count": 15,
+      "classified_count": 30159,
+      "escalated_percentage": 85.49196360234714,
+      "recall_wilson_lower_95": 0.9983754019942696,
+      "precision_wilson_lower_95": 0.49881671824512225
+    }
+  ],
+  "high_candidates": [
+    {
+      "target": 0.95,
+      "attainable": true,
+      "threshold": 0.01943781261288419,
+      "recall": 0.9957974916278154,
+      "precision": 0.950009396729938,
+      "FPR": 0.039804469273743016,
+      "FNR": 0.0042025083721846474,
+      "benign_escalation_count": 798,
+      "phishing_missed_count": 64,
+      "classified_count": 15963,
+      "escalated_percentage": 45.25044646653627,
+      "recall_wilson_lower_95": 0.9946375789806557,
+      "precision_wilson_lower_95": 0.9465191619534333
+    },
+    {
+      "target": 0.975,
+      "attainable": true,
+      "threshold": 0.036705471594913906,
+      "recall": 0.9955348348545539,
+      "precision": 0.9750466267927198,
+      "FPR": 0.019353551476456503,
+      "FNR": 0.004465165145446188,
+      "benign_escalation_count": 388,
+      "phishing_missed_count": 68,
+      "classified_count": 15549,
+      "escalated_percentage": 44.076877285483455,
+      "recall_wilson_lower_95": 0.9943437430531727,
+      "precision_wilson_lower_95": 0.9724750508392063
+    },
+    {
+      "target": 0.99,
+      "attainable": true,
+      "threshold": 0.08998591160739007,
+      "recall": 0.9942872151815615,
+      "precision": 0.9900614620112462,
+      "FPR": 0.007581803671189146,
+      "FNR": 0.005712784818438506,
+      "benign_escalation_count": 152,
+      "phishing_missed_count": 87,
+      "classified_count": 15294,
+      "escalated_percentage": 43.35402670295093,
+      "recall_wilson_lower_95": 0.9929592470166844,
+      "precision_wilson_lower_95": 0.9883616909008645
+    },
+    {
+      "target": 0.995,
+      "attainable": true,
+      "threshold": 0.19069580650005774,
+      "recall": 0.9929739313152538,
+      "precision": 0.9951302974466965,
+      "FPR": 0.003691141260973663,
+      "FNR": 0.0070260686847462075,
+      "benign_escalation_count": 74,
+      "phishing_missed_count": 107,
+      "classified_count": 15196,
+      "escalated_percentage": 43.076225302605096,
+      "recall_wilson_lower_95": 0.9915173734760068,
+      "precision_wilson_lower_95": 0.9938914367960354
+    }
+  ],
+  "round_threshold_tradeoffs": [
+    {
+      "threshold": 0.001,
+      "recall": 1.0,
+      "precision": 0.43280188706056216,
+      "FPR": 0.995510774142059,
+      "FNR": 0.0,
+      "benign_escalation_count": 19958,
+      "phishing_missed_count": 0,
+      "classified_count": 35187,
+      "escalated_percentage": 99.74487626498852,
+      "recall_wilson_lower_95": 0.9997478173175322,
+      "precision_wilson_lower_95": 0.4276326098848706
+    },
+    {
+      "threshold": 0.005,
+      "recall": 0.9980300742005385,
+      "precision": 0.6375419463087248,
+      "FPR": 0.43101556264964086,
+      "FNR": 0.001969925799461554,
+      "benign_escalation_count": 8641,
+      "phishing_missed_count": 30,
+      "classified_count": 23840,
+      "escalated_percentage": 67.5794426963744,
+      "recall_wilson_lower_95": 0.9971892338478714,
+      "precision_wilson_lower_95": 0.6314181537874323
+    },
+    {
+      "threshold": 0.01,
+      "recall": 0.9965854619476,
+      "precision": 0.8888433382137628,
+      "FPR": 0.09467278531524341,
+      "FNR": 0.003414538052400026,
+      "benign_escalation_count": 1898,
+      "phishing_missed_count": 52,
+      "classified_count": 17075,
+      "escalated_percentage": 48.40264194801146,
+      "recall_wilson_lower_95": 0.9955254430725174,
+      "precision_wilson_lower_95": 0.8840409614179136
+    },
+    {
+      "threshold": 0.02,
+      "recall": 0.9957318274345,
+      "precision": 0.9513771252901688,
+      "FPR": 0.03865722266560256,
+      "FNR": 0.004268172565500033,
+      "benign_escalation_count": 775,
+      "phishing_missed_count": 65,
+      "classified_count": 15939,
+      "escalated_percentage": 45.182413470533206,
+      "recall_wilson_lower_95": 0.9945640306604866,
+      "precision_wilson_lower_95": 0.9479280131968649
+    },
+    {
+      "threshold": 0.025,
+      "recall": 0.9956004990478692,
+      "precision": 0.9630947087594487,
+      "FPR": 0.028980446927374302,
+      "FNR": 0.004399500952130803,
+      "benign_escalation_count": 581,
+      "phishing_missed_count": 67,
+      "classified_count": 15743,
+      "escalated_percentage": 44.62681066984154,
+      "recall_wilson_lower_95": 0.9944171140154338,
+      "precision_wilson_lower_95": 0.9600349437193083
+    },
+    {
+      "threshold": 0.045,
+      "recall": 0.9955348348545539,
+      "precision": 0.9796459033341949,
+      "FPR": 0.015712290502793297,
+      "FNR": 0.004465165145446188,
+      "benign_escalation_count": 315,
+      "phishing_missed_count": 68,
+      "classified_count": 15476,
+      "escalated_percentage": 43.86994358930748,
+      "recall_wilson_lower_95": 0.9943437430531727,
+      "precision_wilson_lower_95": 0.9772992290628442
+    },
+    {
+      "threshold": 0.048,
+      "recall": 0.9955348348545539,
+      "precision": 0.9805329194153408,
+      "FPR": 0.015013966480446927,
+      "FNR": 0.004465165145446188,
+      "benign_escalation_count": 301,
+      "phishing_missed_count": 68,
+      "classified_count": 15462,
+      "escalated_percentage": 43.83025767497236,
+      "recall_wilson_lower_95": 0.9943437430531727,
+      "precision_wilson_lower_95": 0.9782328711103652
+    },
+    {
+      "threshold": 0.05,
+      "recall": 0.9954691706612384,
+      "precision": 0.9816745451013404,
+      "FPR": 0.01411612130885874,
+      "FNR": 0.004530829338761574,
+      "benign_escalation_count": 283,
+      "phishing_missed_count": 69,
+      "classified_count": 15443,
+      "escalated_percentage": 43.77639821980327,
+      "recall_wilson_lower_95": 0.9942704286523432,
+      "precision_wilson_lower_95": 0.9794362273771183
+    },
+    {
+      "threshold": 0.051,
+      "recall": 0.9954035064679231,
+      "precision": 0.9819913195569088,
+      "FPR": 0.013866719872306464,
+      "FNR": 0.004596493532076958,
+      "benign_escalation_count": 278,
+      "phishing_missed_count": 70,
+      "classified_count": 15437,
+      "escalated_percentage": 43.7593899708025,
+      "recall_wilson_lower_95": 0.9941971696099446,
+      "precision_wilson_lower_95": 0.979770456120161
+    },
+    {
+      "threshold": 0.1,
+      "recall": 0.9942872151815615,
+      "precision": 0.990838895432535,
+      "FPR": 0.006983240223463687,
+      "FNR": 0.005712784818438506,
+      "benign_escalation_count": 140,
+      "phishing_missed_count": 87,
+      "classified_count": 15282,
+      "escalated_percentage": 43.3200102049494,
+      "recall_wilson_lower_95": 0.9929592470166844,
+      "precision_wilson_lower_95": 0.9892001604121734
+    },
+    {
+      "threshold": 0.2,
+      "recall": 0.9929739313152538,
+      "precision": 0.9956544640505662,
+      "FPR": 0.003292098962490024,
+      "FNR": 0.0070260686847462075,
+      "benign_escalation_count": 66,
+      "phishing_missed_count": 107,
+      "classified_count": 15188,
+      "escalated_percentage": 43.053547637270746,
+      "recall_wilson_lower_95": 0.9915173734760068,
+      "precision_wilson_lower_95": 0.9944756798697093
+    },
+    {
+      "threshold": 0.5,
+      "recall": 0.9900847068093769,
+      "precision": 0.9993372216330859,
+      "FPR": 0.0004988028731045491,
+      "FNR": 0.009915293190623153,
+      "benign_escalation_count": 10,
+      "phishing_missed_count": 151,
+      "classified_count": 15088,
+      "escalated_percentage": 42.77007682059132,
+      "recall_wilson_lower_95": 0.9883828424802054,
+      "precision_wilson_lower_95": 0.9987803005629264
+    },
+    {
+      "threshold": 0.9,
+      "recall": 0.9859478626305076,
+      "precision": 0.9999334043686734,
+      "FPR": 4.988028731045491e-05,
+      "FNR": 0.014052137369492415,
+      "benign_escalation_count": 1,
+      "phishing_missed_count": 214,
+      "classified_count": 15016,
+      "escalated_percentage": 42.565977832582135,
+      "recall_wilson_lower_95": 0.9839521019851972,
+      "precision_wilson_lower_95": 0.9996228397171072
+    },
+    {
+      "threshold": 0.95,
+      "recall": 0.9856852058572461,
+      "precision": 1.0,
+      "FPR": 0.0,
+      "FNR": 0.014314794142753957,
+      "benign_escalation_count": 0,
+      "phishing_missed_count": 218,
+      "classified_count": 15011,
+      "escalated_percentage": 42.55180429174816,
+      "recall_wilson_lower_95": 0.9836724151498016,
+      "precision_wilson_lower_95": 0.99974415588528
+    },
+    {
+      "threshold": 0.99,
+      "recall": 0.984831571344146,
+      "precision": 1.0,
+      "FPR": 0.0,
+      "FNR": 0.015168428655853963,
+      "benign_escalation_count": 0,
+      "phishing_missed_count": 231,
+      "classified_count": 14998,
+      "escalated_percentage": 42.51495308557984,
+      "recall_wilson_lower_95": 0.9827645323438895,
+      "precision_wilson_lower_95": 0.999743934180931
+    }
+  ],
+  "viable_pairs": [
+    {
+      "medium_name": "recall_0.99",
+      "high_name": "strong_score_0.95",
+      "threshold_medium": 0.5078806696759953,
+      "threshold_high": 0.95,
+      "gap": 0.44211933032400463,
+      "bands": {
+        "LOW": {
+          "count": 20190,
+          "phishing": 152,
+          "benign": 20038
+        },
+        "MEDIUM": {
+          "count": 76,
+          "phishing": 66,
+          "benign": 10
+        },
+        "HIGH": {
+          "count": 15011,
+          "phishing": 15011,
+          "benign": 0
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.995",
+      "high_name": "precision_0.99",
+      "threshold_medium": 0.06101721132088891,
+      "threshold_high": 0.08998591160739007,
+      "gap": 0.028968700286501163,
+      "bands": {
+        "LOW": {
+          "count": 19883,
+          "phishing": 76,
+          "benign": 19807
+        },
+        "MEDIUM": {
+          "count": 100,
+          "phishing": 11,
+          "benign": 89
+        },
+        "HIGH": {
+          "count": 15294,
+          "phishing": 15142,
+          "benign": 152
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.995",
+      "high_name": "precision_0.995",
+      "threshold_medium": 0.06101721132088891,
+      "threshold_high": 0.19069580650005774,
+      "gap": 0.12967859517916883,
+      "bands": {
+        "LOW": {
+          "count": 19883,
+          "phishing": 76,
+          "benign": 19807
+        },
+        "MEDIUM": {
+          "count": 198,
+          "phishing": 31,
+          "benign": 167
+        },
+        "HIGH": {
+          "count": 15196,
+          "phishing": 15122,
+          "benign": 74
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.995",
+      "high_name": "strong_score_0.95",
+      "threshold_medium": 0.06101721132088891,
+      "threshold_high": 0.95,
+      "gap": 0.8889827886791111,
+      "bands": {
+        "LOW": {
+          "count": 19883,
+          "phishing": 76,
+          "benign": 19807
+        },
+        "MEDIUM": {
+          "count": 383,
+          "phishing": 142,
+          "benign": 241
+        },
+        "HIGH": {
+          "count": 15011,
+          "phishing": 15011,
+          "benign": 0
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.999",
+      "high_name": "precision_0.95",
+      "threshold_medium": 0.0036045742495505076,
+      "threshold_high": 0.01943781261288419,
+      "gap": 0.015833238363333682,
+      "bands": {
+        "LOW": {
+          "count": 5118,
+          "phishing": 15,
+          "benign": 5103
+        },
+        "MEDIUM": {
+          "count": 14196,
+          "phishing": 49,
+          "benign": 14147
+        },
+        "HIGH": {
+          "count": 15963,
+          "phishing": 15165,
+          "benign": 798
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.999",
+      "high_name": "precision_0.975",
+      "threshold_medium": 0.0036045742495505076,
+      "threshold_high": 0.036705471594913906,
+      "gap": 0.0331008973453634,
+      "bands": {
+        "LOW": {
+          "count": 5118,
+          "phishing": 15,
+          "benign": 5103
+        },
+        "MEDIUM": {
+          "count": 14610,
+          "phishing": 53,
+          "benign": 14557
+        },
+        "HIGH": {
+          "count": 15549,
+          "phishing": 15161,
+          "benign": 388
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.999",
+      "high_name": "precision_0.99",
+      "threshold_medium": 0.0036045742495505076,
+      "threshold_high": 0.08998591160739007,
+      "gap": 0.08638133735783957,
+      "bands": {
+        "LOW": {
+          "count": 5118,
+          "phishing": 15,
+          "benign": 5103
+        },
+        "MEDIUM": {
+          "count": 14865,
+          "phishing": 72,
+          "benign": 14793
+        },
+        "HIGH": {
+          "count": 15294,
+          "phishing": 15142,
+          "benign": 152
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.999",
+      "high_name": "precision_0.995",
+      "threshold_medium": 0.0036045742495505076,
+      "threshold_high": 0.19069580650005774,
+      "gap": 0.18709123225050722,
+      "bands": {
+        "LOW": {
+          "count": 5118,
+          "phishing": 15,
+          "benign": 5103
+        },
+        "MEDIUM": {
+          "count": 14963,
+          "phishing": 92,
+          "benign": 14871
+        },
+        "HIGH": {
+          "count": 15196,
+          "phishing": 15122,
+          "benign": 74
+        }
+      }
+    },
+    {
+      "medium_name": "recall_0.999",
+      "high_name": "strong_score_0.95",
+      "threshold_medium": 0.0036045742495505076,
+      "threshold_high": 0.95,
+      "gap": 0.9463954257504494,
+      "bands": {
+        "LOW": {
+          "count": 5118,
+          "phishing": 15,
+          "benign": 5103
+        },
+        "MEDIUM": {
+          "count": 15148,
+          "phishing": 203,
+          "benign": 14945
+        },
+        "HIGH": {
+          "count": 15011,
+          "phishing": 15011,
+          "benign": 0
+        }
+      }
+    },
+    {
+      "medium_name": "rounded_operational",
+      "high_name": "precision_0.99",
+      "threshold_medium": 0.048,
+      "threshold_high": 0.08998591160739007,
+      "gap": 0.04198591160739007,
+      "bands": {
+        "LOW": {
+          "count": 19815,
+          "phishing": 68,
+          "benign": 19747
+        },
+        "MEDIUM": {
+          "count": 168,
+          "phishing": 19,
+          "benign": 149
+        },
+        "HIGH": {
+          "count": 15294,
+          "phishing": 15142,
+          "benign": 152
+        }
+      }
+    },
+    {
+      "medium_name": "rounded_operational",
+      "high_name": "precision_0.995",
+      "threshold_medium": 0.048,
+      "threshold_high": 0.19069580650005774,
+      "gap": 0.14269580650005775,
+      "bands": {
+        "LOW": {
+          "count": 19815,
+          "phishing": 68,
+          "benign": 19747
+        },
+        "MEDIUM": {
+          "count": 266,
+          "phishing": 39,
+          "benign": 227
+        },
+        "HIGH": {
+          "count": 15196,
+          "phishing": 15122,
+          "benign": 74
+        }
+      }
+    },
+    {
+      "medium_name": "rounded_operational",
+      "high_name": "strong_score_0.95",
+      "threshold_medium": 0.048,
+      "threshold_high": 0.95,
+      "gap": 0.9019999999999999,
+      "bands": {
+        "LOW": {
+          "count": 19815,
+          "phishing": 68,
+          "benign": 19747
+        },
+        "MEDIUM": {
+          "count": 451,
+          "phishing": 150,
+          "benign": 301
+        },
+        "HIGH": {
+          "count": 15011,
+          "phishing": 15011,
+          "benign": 0
+        }
+      }
+    }
+  ],
+  "rejected_pairs": [
+    {
+      "medium_name": "recall_0.99",
+      "high_name": "precision_0.95",
+      "threshold_medium": 0.5078806696759953,
+      "threshold_high": 0.01943781261288419,
+      "gap": -0.48844285706311114
+    },
+    {
+      "medium_name": "recall_0.99",
+      "high_name": "precision_0.975",
+      "threshold_medium": 0.5078806696759953,
+      "threshold_high": 0.036705471594913906,
+      "gap": -0.47117519808108144
+    },
+    {
+      "medium_name": "recall_0.99",
+      "high_name": "precision_0.99",
+      "threshold_medium": 0.5078806696759953,
+      "threshold_high": 0.08998591160739007,
+      "gap": -0.41789475806860527
+    },
+    {
+      "medium_name": "recall_0.99",
+      "high_name": "precision_0.995",
+      "threshold_medium": 0.5078806696759953,
+      "threshold_high": 0.19069580650005774,
+      "gap": -0.3171848631759376
+    },
+    {
+      "medium_name": "recall_0.995",
+      "high_name": "precision_0.95",
+      "threshold_medium": 0.06101721132088891,
+      "threshold_high": 0.01943781261288419,
+      "gap": -0.041579398708004714
+    },
+    {
+      "medium_name": "recall_0.995",
+      "high_name": "precision_0.975",
+      "threshold_medium": 0.06101721132088891,
+      "threshold_high": 0.036705471594913906,
+      "gap": -0.024311739725975
+    },
+    {
+      "medium_name": "rounded_operational",
+      "high_name": "precision_0.95",
+      "threshold_medium": 0.048,
+      "threshold_high": 0.01943781261288419,
+      "gap": -0.02856218738711581
+    },
+    {
+      "medium_name": "rounded_operational",
+      "high_name": "precision_0.975",
+      "threshold_medium": 0.048,
+      "threshold_high": 0.036705471594913906,
+      "gap": -0.011294528405086095
+    }
+  ],
+  "selected_medium": {
+    "threshold": 0.048,
+    "recall": 0.9955348348545539,
+    "precision": 0.9805329194153408,
+    "FPR": 0.015013966480446927,
+    "FNR": 0.004465165145446188,
+    "benign_escalation_count": 301,
+    "phishing_missed_count": 68,
+    "classified_count": 15462,
+    "escalated_percentage": 43.83025767497236,
+    "recall_wilson_lower_95": 0.9943437430531727,
+    "precision_wilson_lower_95": 0.9782328711103652
+  },
+  "selected_high": {
+    "threshold": 0.95,
+    "recall": 0.9856852058572461,
+    "precision": 1.0,
+    "FPR": 0.0,
+    "FNR": 0.014314794142753957,
+    "benign_escalation_count": 0,
+    "phishing_missed_count": 218,
+    "classified_count": 15011,
+    "escalated_percentage": 42.55180429174816,
+    "recall_wilson_lower_95": 0.9836724151498016,
+    "precision_wilson_lower_95": 0.99974415588528
+  },
+  "selected_bands": {
+    "LOW": {
+      "count": 19815,
+      "phishing": 68,
+      "benign": 19747
+    },
+    "MEDIUM": {
+      "count": 451,
+      "phishing": 150,
+      "benign": 301
+    },
+    "HIGH": {
+      "count": 15011,
+      "phishing": 15011,
+      "benign": 0
+    }
+  },
+  "selected_onnx_bands": {
+    "LOW": {
+      "count": 19815,
+      "phishing": 68,
+      "benign": 19747
+    },
+    "MEDIUM": {
+      "count": 451,
+      "phishing": 150,
+      "benign": 301
+    },
+    "HIGH": {
+      "count": 15011,
+      "phishing": 15011,
+      "benign": 0
+    }
+  },
+  "frozen_onnx_max_delta": 8.967451583519193e-07,
+  "validation_onnx_max_delta": 1.075924586646515e-06,
+  "minimum_gap": 0.0001075924586646515,
+  "threshold_gap": 0.9019999999999999,
+  "selected_band_disagreements": 0,
+  "rejected_initial_medium_0_05_onnx_boundary_disagreements": 1,
+  "boundary_distance_python": {
+    "medium": 0.0001512793763116596,
+    "high": 0.00030812593504914165
+  },
+  "verdict": "VALIDATION_SUPPORTED_PROVISIONAL_THRESHOLDS",
+  "metadata_updated": true,
+  "test_set_touched": false,
+  "model_retrained": false
+}

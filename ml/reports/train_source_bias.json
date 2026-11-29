@@ -1,0 +1,17 @@
+{
+  "scope": "TRAIN only; descriptive source bias, no model or threshold tuning",
+  "classes": {
+    "0": {
+      "count": 94656,
+      "http": 0,
+      "https": 94656,
+      "root_path": 94656
+    },
+    "1": {
+      "count": 69951,
+      "http": 35138,
+      "https": 34813,
+      "root_path": 51248
+    }
+  }
+}

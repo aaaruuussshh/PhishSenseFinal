@@ -1,0 +1,368 @@
+{
+  "model_name": "logistic_regression",
+  "model_version": "phishsense-url-v1",
+  "schema_version": "url-v1",
+  "feature_count": 38,
+  "feature_schema_sha256": "2173a592a8eae96e47e4f1ba8bfbbbb0a1735276c1b53fd433c81dcdb614796c",
+  "seed": 42,
+  "threshold_medium": 0.048,
+  "threshold_high": 0.95,
+  "threshold_selection": {
+    "threshold_medium": 0.048,
+    "threshold_high": 0.95,
+    "targets_supported": true,
+    "scope": "Entire existing VALIDATION split only",
+    "method": "Rounded escalation workload compromise; conservative strong-score HIGH; numerical guard",
+    "medium_operating_point": {
+      "threshold": 0.048,
+      "recall": 0.9955348348545539,
+      "precision": 0.9805329194153408,
+      "FPR": 0.015013966480446927,
+      "FNR": 0.004465165145446188,
+      "benign_escalation_count": 301,
+      "phishing_missed_count": 68,
+      "classified_count": 15462,
+      "escalated_percentage": 43.83025767497236,
+      "recall_wilson_lower_95": 0.9943437430531727,
+      "precision_wilson_lower_95": 0.9782328711103652
+    },
+    "high_operating_point": {
+      "threshold": 0.95,
+      "recall": 0.9856852058572461,
+      "precision": 1.0,
+      "FPR": 0.0,
+      "FNR": 0.014314794142753957,
+      "benign_escalation_count": 0,
+      "phishing_missed_count": 218,
+      "classified_count": 15011,
+      "escalated_percentage": 42.55180429174816,
+      "recall_wilson_lower_95": 0.9836724151498016,
+      "precision_wilson_lower_95": 0.99974415588528
+    },
+    "empirical_medium_recall_target": 0.995,
+    "empirical_high_precision_target": 0.995,
+    "population_rate_guarantee": false,
+    "minimum_threshold_gap": 0.0001075924586646515,
+    "threshold_gap": 0.9019999999999999,
+    "reason": "VALIDATION_SUPPORTED_PROVISIONAL_THRESHOLDS"
+  },
+  "training_dataset_counts": {
+    "dataset_available": true,
+    "dataset_files": [
+      "C:\\Users\\Aarus\\OneDrive\\Documents\\ChatGPT\\EL sem3\\ml\\data\\raw\\PhiUSIIL_Phishing_URL_Dataset.csv"
+    ],
+    "raw_rows": 235795,
+    "valid_rows_before_dedup": 235795,
+    "invalid_urls": 0,
+    "invalid_labels": 0,
+    "invalid_timestamps": 0,
+    "duplicates_removed": 643,
+    "conflicting_urls_removed": 0,
+    "conflicting_rows_removed": 0,
+    "dataset_format": "phiusiil",
+    "source_label_counts": {
+      "0": 100945,
+      "1": 134850
+    },
+    "label_mapping": {
+      "0": 1,
+      "1": 0
+    },
+    "label_mapping_source": "https://archive.ics.uci.edu/dataset/967/phiusil-phishing-url-dataset",
+    "label_mapping_verified": true,
+    "used_columns": [
+      "URL",
+      "label"
+    ],
+    "source_internal_phishing_count": 100945,
+    "source_internal_benign_count": 134850,
+    "deduplicated_rows": 235152,
+    "phishing_count": 100302,
+    "benign_count": 134850,
+    "registered_domain_count": 196046,
+    "dataset_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6"
+  },
+  "train_count": 164607,
+  "validation_count": 35277,
+  "test_count": 35268,
+  "split_census": {
+    "seed": 42,
+    "split_method": "deterministic_group_disjoint",
+    "split_reason": "Timestamps absent or incomplete",
+    "domain_grouping": {
+      "tldextract_version": "5.1.2",
+      "private_suffixes_included": true,
+      "network_enabled": false,
+      "psl_snapshot_sha256": "4d5c9ad1b09c9912a5ff5ea83ca3c894d9964b4f6b5eb8ce2868188e1bc018b1"
+    },
+    "chronological_rows_purged": 0,
+    "overlap_checks": {
+      "train_validation_registered_domain_overlap": 0,
+      "train_test_registered_domain_overlap": 0,
+      "validation_test_registered_domain_overlap": 0
+    },
+    "splits": {
+      "train": {
+        "count": 164607,
+        "domains": 137775,
+        "label_counts": {
+          "1": 69951,
+          "0": 94656
+        }
+      },
+      "validation": {
+        "count": 35277,
+        "domains": 29064,
+        "label_counts": {
+          "1": 15229,
+          "0": 20048
+        }
+      },
+      "test": {
+        "count": 35268,
+        "domains": 29207,
+        "label_counts": {
+          "1": 15122,
+          "0": 20146
+        }
+      }
+    },
+    "validation_roles": {
+      "calibration_fit_count": 17638,
+      "decision_count": 17639,
+      "domain_overlap": 0
+    }
+  },
+  "calibration_method": "none",
+  "calibration": {
+    "method": "none",
+    "raw_brier": 0.004038084022214641,
+    "calibrated_brier": null,
+    "fit_count": 17638,
+    "assessment_count": 17639,
+    "reason": "Sigmoid did not improve decision-subset Brier by 0.001 with a positive slope; retain raw probabilities",
+    "candidate_calibrated_brier": 0.0038482453952701245,
+    "candidate_parameters": {
+      "method": "sigmoid_on_logit",
+      "slope": 1.2532890807342492,
+      "intercept": 0.8307938428186901,
+      "epsilon": 1e-07
+    }
+  },
+  "calibration_parameters": null,
+  "selection_reason": "Best compatible validation PR-AUC, with frozen simplicity preference within 0.01 absolute PR-AUC; no test tuning",
+  "selection_uncertainty": {
+    "method": "paired registered-domain bootstrap on validation decision subset",
+    "seed": 42,
+    "valid_repetitions": 200,
+    "selected_minus_best_pr_auc_interval_95": [
+      0.0,
+      0.0
+    ],
+    "difference_distinguishable_from_zero": false,
+    "superiority_claimed": false,
+    "interpretation": "Operational selection uses compatibility and simplicity; this is not a claim that the selected candidate is statistically superior"
+  },
+  "model_parameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 2000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "onnx_parity": {
+    "url_count": 24,
+    "maximum_probability_delta": 8.967451583519193e-07,
+    "tolerance": 1e-05,
+    "input_name": "features",
+    "output_name": "phishing_probability",
+    "provider": "CPUExecutionProvider"
+  },
+  "model_size_bytes": 1639,
+  "inference_latency": {
+    "python": {
+      "mean_ms_per_url": 0.20312200493322052,
+      "median_ms_per_url": 0.1883000004454516,
+      "p95_ms_per_url": 0.3385899977729423,
+      "sample_count": 256,
+      "repetitions": 3,
+      "includes_feature_extraction": true,
+      "scope": "This Python CPU host; not Android or OPPO latency"
+    },
+    "onnx_cpu": {
+      "mean_ms_per_url": 0.0911904948755667,
+      "median_ms_per_url": 0.07415000072796829,
+      "p95_ms_per_url": 0.22348999700625427,
+      "sample_count": 256,
+      "repetitions": 3,
+      "includes_feature_extraction": true,
+      "scope": "ONNX Runtime CPU on this host, not Android/OPPO hardware"
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "tldextract": "5.1.2"
+  },
+  "test_metrics": {
+    "binary_at_0_5": {
+      "threshold": 0.5,
+      "precision": 0.9992647058823529,
+      "recall": 0.9885597143235022,
+      "f1": 0.9938833854132039,
+      "roc_auc": 0.997944431322553,
+      "pr_auc": 0.9984699017422396,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.000546014097091234,
+      "false_negative_rate": 0.011440285676497818,
+      "confusion_matrix": [
+        [
+          20135,
+          11
+        ],
+        [
+          173,
+          14949
+        ]
+      ],
+      "brier_score": 0.004131807923246183
+    },
+    "evaluation_count": 1,
+    "medium_operating_point": {
+      "threshold": 0.9999901801775714,
+      "precision": 1.0,
+      "recall": 0.9508662875281048,
+      "f1": 0.9748144130707433,
+      "roc_auc": 0.997944431322553,
+      "pr_auc": 0.9984699017422396,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.049133712471895255,
+      "confusion_matrix": [
+        [
+          20146,
+          0
+        ],
+        [
+          743,
+          14379
+        ]
+      ],
+      "brier_score": 0.004131807923246183
+    },
+    "high_operating_point": {
+      "threshold": 0.9999902395417303,
+      "precision": 1.0,
+      "recall": 0.9507340298902262,
+      "f1": 0.9747449066070036,
+      "roc_auc": 0.997944431322553,
+      "pr_auc": 0.9984699017422396,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.04926597010977384,
+      "confusion_matrix": [
+        [
+          20146,
+          0
+        ],
+        [
+          745,
+          14377
+        ]
+      ],
+      "brier_score": 0.004131807923246183
+    }
+  },
+  "threshold_audit_v1": {
+    "report": "ml/reports/THRESHOLD_AUDIT_V1.md",
+    "executed_at_utc": "2026-10-03T11:32:36.487829+00:00",
+    "validation_sha256": "7f9a37b25f1ed1da6eb6aef073a789e6476ef086f9e26aad802c3537c58226b4",
+    "previous_threshold_selection": {
+      "threshold_medium": 0.9999901801775714,
+      "threshold_high": 0.9999902395417303,
+      "threshold_selection": {
+        "threshold_medium": 0.9999901801775714,
+        "threshold_high": 0.9999902395417303,
+        "targets_supported": true,
+        "method": "Highest recall-qualified medium and lowest precision-qualified high threshold; 95% Wilson lower bounds must meet .95 recall/.90 precision; medium < high.",
+        "medium_operating_point": {
+          "threshold": 0.9999901801775714,
+          "precision": 1.0,
+          "recall": 0.9549868766404199,
+          "false_positive_rate": 0.0,
+          "predicted_phishing_count": 7277,
+          "phishing_support": 7620,
+          "precision_wilson_lower_95": 0.999472388069096,
+          "recall_wilson_lower_95": 0.9500979444662883
+        },
+        "high_operating_point": {
+          "threshold": 0.9999902395417303,
+          "precision": 1.0,
+          "recall": 0.9548556430446195,
+          "false_positive_rate": 0.0,
+          "predicted_phishing_count": 7276,
+          "phishing_support": 7620,
+          "precision_wilson_lower_95": 0.9994723155933514,
+          "recall_wilson_lower_95": 0.9499603289426318
+        },
+        "empirical_medium_operating_point": {
+          "threshold": 0.9999907020718429,
+          "precision": 1.0,
+          "recall": 0.95,
+          "false_positive_rate": 0.0,
+          "predicted_phishing_count": 7239,
+          "phishing_support": 7620,
+          "precision_wilson_lower_95": 0.9994696199216101,
+          "recall_wilson_lower_95": 0.9448757624139097
+        },
+        "empirical_high_operating_point": {
+          "threshold": 0.9999907135191247,
+          "precision": 1.0,
+          "recall": 0.9496062992125984,
+          "false_positive_rate": 0.0,
+          "predicted_phishing_count": 7236,
+          "phishing_support": 7620,
+          "precision_wilson_lower_95": 0.9994694001460467,
+          "recall_wilson_lower_95": 0.9444640833826248
+        },
+        "reason": "Validation supports the ordered target pair"
+      }
+    },
+    "new_thresholds_test_evaluated": false,
+    "historical_test_metrics_apply_to_previous_thresholds": true,
+    "verdict": "VALIDATION_SUPPORTED_PROVISIONAL_THRESHOLDS",
+    "selected_bands": {
+      "LOW": {
+        "count": 19815,
+        "phishing": 68,
+        "benign": 19747
+      },
+      "MEDIUM": {
+        "count": 451,
+        "phishing": 150,
+        "benign": 301
+      },
+      "HIGH": {
+        "count": 15011,
+        "phishing": 15011,
+        "benign": 0
+      }
+    },
+    "original_onnx_max_delta": 8.967451583519193e-07,
+    "validation_onnx_max_delta": 1.075924586646515e-06,
+    "selected_band_disagreements": 0,
+    "deployment_readiness_claimed": false
+  }
+}

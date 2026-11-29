@@ -1,0 +1,3188 @@
+{
+  "features": [
+    {
+      "feature": "url_length",
+      "index": 0,
+      "phishing_source": {
+        "a": {
+          "mean": 47.609486057955166,
+          "median": 34.0,
+          "p10": 22.0,
+          "p90": 84.0
+        },
+        "b": {
+          "mean": 49.520516278173766,
+          "median": 36.0,
+          "p10": 26.0,
+          "p90": 85.0
+        },
+        "signed_smd_b_minus_a": 0.03352687603406074,
+        "abs_smd": 0.03352687603406074,
+        "ks": 0.16511654997783415,
+        "auc_b_positive": 0.5694489467618548,
+        "symmetric_auc": 0.5694489467618548
+      },
+      "benign_source": {
+        "a": {
+          "mean": 27.27540146343859,
+          "median": 27.0,
+          "p10": 21.0,
+          "p90": 34.0
+        },
+        "b": {
+          "mean": 20.543974376084346,
+          "median": 20.0,
+          "p10": 16.0,
+          "p90": 26.0
+        },
+        "signed_smd_b_minus_a": -1.5271647983953525,
+        "abs_smd": 1.5271647983953525,
+        "ks": 0.5672150003658083,
+        "auc_b_positive": 0.13282343816857362,
+        "symmetric_auc": 0.8671765618314264
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 27.27540146343859,
+          "median": 27.0,
+          "p10": 21.0,
+          "p90": 34.0
+        },
+        "b": {
+          "mean": 47.41418733703283,
+          "median": 34.0,
+          "p10": 22.0,
+          "p90": 84.0
+        },
+        "signed_smd_b_minus_a": 0.5440791493260635,
+        "abs_smd": 0.5440791493260635,
+        "ks": 0.4011908143454901,
+        "auc_b_positive": 0.712832877877738,
+        "symmetric_auc": 0.712832877877738
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 24.42165266344168,
+          "median": 24.0,
+          "p10": 18.0,
+          "p90": 32.0
+        },
+        "b": {
+          "mean": 48.27720115237381,
+          "median": 35.0,
+          "p10": 23.0,
+          "p90": 84.0
+        },
+        "signed_smd_b_minus_a": 0.5997965681548911,
+        "abs_smd": 0.5997965681548911,
+        "ks": 0.49854023292634153,
+        "auc_b_positive": 0.8356884945773378,
+        "symmetric_auc": 0.8356884945773378
+      },
+      "standardized_coefficient": 7.08521755870378,
+      "confounding_score": 0.12066266726087774,
+      "phishing_source_rank": 9,
+      "benign_source_rank": 6,
+      "label_signal_rank": 2,
+      "coefficient_rank": 2
+    },
+    {
+      "feature": "hostname_length",
+      "index": 1,
+      "phishing_source": {
+        "a": {
+          "mean": 25.371719518862765,
+          "median": 21.0,
+          "p10": 13.0,
+          "p90": 41.0
+        },
+        "b": {
+          "mean": 25.73916393758428,
+          "median": 24.0,
+          "p10": 14.0,
+          "p90": 40.0
+        },
+        "signed_smd_b_minus_a": 0.028735905209365177,
+        "abs_smd": 0.028735905209365177,
+        "ks": 0.10954457967005393,
+        "auc_b_positive": 0.5471810952294835,
+        "symmetric_auc": 0.5471810952294835
+      },
+      "benign_source": {
+        "a": {
+          "mean": 19.27540146343859,
+          "median": 19.0,
+          "p10": 13.0,
+          "p90": 26.0
+        },
+        "b": {
+          "mean": 12.543974376084345,
+          "median": 12.0,
+          "p10": 8.0,
+          "p90": 18.0
+        },
+        "signed_smd_b_minus_a": -1.5271647983953525,
+        "abs_smd": 1.5271647983953525,
+        "ks": 0.5672150003658083,
+        "auc_b_positive": 0.13282343816857362,
+        "symmetric_auc": 0.8671765618314264
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 19.27540146343859,
+          "median": 19.0,
+          "p10": 13.0,
+          "p90": 26.0
+        },
+        "b": {
+          "mean": 25.377950123687906,
+          "median": 21.0,
+          "p10": 14.0,
+          "p90": 41.0
+        },
+        "signed_smd_b_minus_a": 0.5831544319823031,
+        "abs_smd": 0.5831544319823031,
+        "ks": 0.24692004916541332,
+        "auc_b_positive": 0.6241073056484524,
+        "symmetric_auc": 0.6241073056484524
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 16.42165266344168,
+          "median": 16.0,
+          "p10": 10.0,
+          "p90": 24.0
+        },
+        "b": {
+          "mean": 25.5259481431785,
+          "median": 22.0,
+          "p10": 14.0,
+          "p90": 41.0
+        },
+        "signed_smd_b_minus_a": 0.9116269817458659,
+        "abs_smd": 0.9116269817458659,
+        "ks": 0.35240369785962605,
+        "auc_b_positive": 0.7524346008887262,
+        "symmetric_auc": 0.7524346008887262
+      },
+      "standardized_coefficient": 3.3893506475888,
+      "confounding_score": 0.1818004241482048,
+      "phishing_source_rank": 11,
+      "benign_source_rank": 7,
+      "label_signal_rank": 4,
+      "coefficient_rank": 9
+    },
+    {
+      "feature": "path_length",
+      "index": 2,
+      "phishing_source": {
+        "a": {
+          "mean": 8.60101148168398,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 27.0
+        },
+        "b": {
+          "mean": 8.3388557118089,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 26.0
+        },
+        "signed_smd_b_minus_a": -0.012131086087585044,
+        "abs_smd": 0.012131086087585044,
+        "ks": 0.0318867643129237,
+        "auc_b_positive": 0.5119448185123788,
+        "symmetric_auc": 0.5119448185123788
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 8.47355753159056,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 27.0
+        },
+        "signed_smd_b_minus_a": 0.5416858891646514,
+        "abs_smd": 0.5416858891646514,
+        "ks": 0.2633549508591295,
+        "auc_b_positive": 0.6316774754295648,
+        "symmetric_auc": 0.6316774754295648
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 8.418366944236158,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 27.0
+        },
+        "signed_smd_b_minus_a": 0.5504897094608191,
+        "abs_smd": 0.5504897094608191,
+        "ks": 0.27755633608271835,
+        "auc_b_positive": 0.6387781680413591,
+        "symmetric_auc": 0.6387781680413591
+      },
+      "standardized_coefficient": 3.3949096053457883,
+      "confounding_score": 0.008629458450909937,
+      "phishing_source_rank": 25,
+      "benign_source_rank": 21,
+      "label_signal_rank": 15,
+      "coefficient_rank": 8
+    },
+    {
+      "feature": "query_length",
+      "index": 3,
+      "phishing_source": {
+        "a": {
+          "mean": 6.100738108255878,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 7.423136197264496,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": 0.027654896003616373,
+        "abs_smd": 0.027654896003616373,
+        "ks": 0.0519521027214217,
+        "auc_b_positive": 0.5207639158713419,
+        "symmetric_auc": 0.5207639158713419
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 6.016915156782777,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.21292603031154816,
+        "abs_smd": 0.21292603031154816,
+        "ks": 0.06144280270107638,
+        "auc_b_positive": 0.5307214013505382,
+        "symmetric_auc": 0.5307214013505382
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 6.593077864161963,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.20113018722129744,
+        "abs_smd": 0.20113018722129744,
+        "ks": 0.07849559966849518,
+        "auc_b_positive": 0.5392477998342476,
+        "symmetric_auc": 0.5392477998342476
+      },
+      "standardized_coefficient": 6.30823193817747,
+      "confounding_score": 0.019134039843554686,
+      "phishing_source_rank": 19,
+      "benign_source_rank": 22,
+      "label_signal_rank": 25,
+      "coefficient_rank": 3
+    },
+    {
+      "feature": "dot_count",
+      "index": 4,
+      "phishing_source": {
+        "a": {
+          "mean": 2.4089666484417713,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 2.0950683875939125,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": -0.2974090651533381,
+        "abs_smd": 0.2974090651533381,
+        "ks": 0.13092247654102096,
+        "auc_b_positive": 0.4326049942760628,
+        "symmetric_auc": 0.5673950057239372
+      },
+      "benign_source": {
+        "a": {
+          "mean": 2.163777439473555,
+          "median": 2.0,
+          "p10": 2.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 1.1013612705191511,
+          "median": 1.0,
+          "p10": 1.0,
+          "p90": 1.5
+        },
+        "signed_smd_b_minus_a": -2.94728533408354,
+        "abs_smd": 2.94728533408354,
+        "ks": 0.8999733084211932,
+        "auc_b_positive": 0.0431734452097998,
+        "symmetric_auc": 0.9568265547902002
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 2.163777439473555,
+          "median": 2.0,
+          "p10": 2.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 2.4020859798087852,
+          "median": 2.0,
+          "p10": 2.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": 0.2493537780396468,
+        "abs_smd": 0.2493537780396468,
+        "ks": 0.13040817355149137,
+        "auc_b_positive": 0.5283588986786921,
+        "symmetric_auc": 0.5283588986786921
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 1.7133723726272314,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 2.2762934606732705,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": 0.6224854274547124,
+        "abs_smd": 0.6224854274547124,
+        "ks": 0.275693629239977,
+        "auc_b_positive": 0.6717800120981573,
+        "symmetric_auc": 0.6717800120981573
+      },
+      "standardized_coefficient": -0.10539236254067214,
+      "confounding_score": 0.29987921257295996,
+      "phishing_source_rank": 10,
+      "benign_source_rank": 2,
+      "label_signal_rank": 8,
+      "coefficient_rank": 30
+    },
+    {
+      "feature": "hyphen_count",
+      "index": 5,
+      "phishing_source": {
+        "a": {
+          "mean": 0.729702022963368,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 0.9137931034482759,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": 0.10777135369836818,
+        "abs_smd": 0.10777135369836818,
+        "ks": 0.05624863668760938,
+        "auc_b_positive": 0.5353866590923285,
+        "symmetric_auc": 0.5353866590923285
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.08431959927319158,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.09422127318830908,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.03055840209483999,
+        "abs_smd": 0.03055840209483999,
+        "ks": 0.008580815649583462,
+        "auc_b_positive": 0.5042623602356584,
+        "symmetric_auc": 0.5042623602356584
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.08431959927319158,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.7264825834057632,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.5213573743927539,
+        "abs_smd": 0.5213573743927539,
+        "ks": 0.2833977134622828,
+        "auc_b_positive": 0.6460467099269342,
+        "symmetric_auc": 0.6460467099269342
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.08851735551217856,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.8032282252654012,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.5822405400950847,
+        "abs_smd": 0.5822405400950847,
+        "ks": 0.3023196588381326,
+        "auc_b_positive": 0.6566180689373998,
+        "symmetric_auc": 0.6566180689373998
+      },
+      "standardized_coefficient": -0.6988387491459888,
+      "confounding_score": 0.02430227866595537,
+      "phishing_source_rank": 13,
+      "benign_source_rank": 16,
+      "label_signal_rank": 12,
+      "coefficient_rank": 21
+    },
+    {
+      "feature": "underscore_count",
+      "index": 6,
+      "phishing_source": {
+        "a": {
+          "mean": 0.06991525423728813,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.09921017145058755,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.04365302911640031,
+        "abs_smd": 0.04365302911640031,
+        "ks": 0.005901148042006921,
+        "auc_b_positive": 0.4999359881714777,
+        "symmetric_auc": 0.5000640118285222
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0690646520024069,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.17409676546139313,
+        "abs_smd": 0.17409676546139313,
+        "ks": 0.03001938891488931,
+        "auc_b_positive": 0.5150096944574447,
+        "symmetric_auc": 0.5150096944574447
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.08141599905284344,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.1768793888129272,
+        "abs_smd": 0.1768793888129272,
+        "ks": 0.0299932909743873,
+        "auc_b_positive": 0.5149966454871937,
+        "symmetric_auc": 0.5149966454871937
+      },
+      "standardized_coefficient": 4.9603742346034896e-05,
+      "confounding_score": 6.209023254666385e-05,
+      "phishing_source_rank": 36,
+      "benign_source_rank": 23,
+      "label_signal_rank": 30,
+      "coefficient_rank": 35
+    },
+    {
+      "feature": "path_slash_count",
+      "index": 7,
+      "phishing_source": {
+        "a": {
+          "mean": 0.6901312192454894,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 0.6569061837796186,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": -0.02417810290572927,
+        "abs_smd": 0.02417810290572927,
+        "ks": 0.0318867643129237,
+        "auc_b_positive": 0.5119700243218617,
+        "symmetric_auc": 0.5119700243218617
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.681954937487464,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.6491082799168957,
+        "abs_smd": 0.6491082799168957,
+        "ks": 0.2633549508591295,
+        "auc_b_positive": 0.6316774754295648,
+        "symmetric_auc": 0.6316774754295648
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.6716918584000947,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.68259610106997,
+        "abs_smd": 0.68259610106997,
+        "ks": 0.27755633608271835,
+        "auc_b_positive": 0.6387781680413591,
+        "symmetric_auc": 0.6387781680413591
+      },
+      "standardized_coefficient": 2.823157968723671,
+      "confounding_score": 0.008647668228264722,
+      "phishing_source_rank": 24,
+      "benign_source_rank": 24,
+      "label_signal_rank": 14,
+      "coefficient_rank": 12
+    },
+    {
+      "feature": "digit_count",
+      "index": 8,
+      "phishing_source": {
+        "a": {
+          "mean": 4.483119190814652,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 12.0
+        },
+        "b": {
+          "mean": 4.892891543055288,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 14.0
+        },
+        "signed_smd_b_minus_a": 0.03318206824677999,
+        "abs_smd": 0.03318206824677999,
+        "ks": 0.07194154063805802,
+        "auc_b_positive": 0.5329765979495782,
+        "symmetric_auc": 0.5329765979495782
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.05382311054363306,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.1760976911784332,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2140489746957479,
+        "abs_smd": 0.2140489746957479,
+        "ks": 0.05338849252148514,
+        "auc_b_positive": 0.5267586092351749,
+        "symmetric_auc": 0.5267586092351749
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.05382311054363306,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 4.479842214347797,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 12.0
+        },
+        "signed_smd_b_minus_a": 0.5285233526019707,
+        "abs_smd": 0.5285233526019707,
+        "ks": 0.4272830916222964,
+        "auc_b_positive": 0.7172496086450133,
+        "symmetric_auc": 0.7172496086450133
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.10566069761520835,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 4.649078495599668,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 13.0
+        },
+        "signed_smd_b_minus_a": 0.5244625736181981,
+        "abs_smd": 0.5244625736181981,
+        "ks": 0.4251696030092993,
+        "auc_b_positive": 0.719624718319712,
+        "symmetric_auc": 0.719624718319712
+      },
+      "standardized_coefficient": 4.675232427753715,
+      "confounding_score": 0.018491645877941186,
+      "phishing_source_rank": 15,
+      "benign_source_rank": 13,
+      "label_signal_rank": 5,
+      "coefficient_rank": 5
+    },
+    {
+      "feature": "at_count",
+      "index": 9,
+      "phishing_source": {
+        "a": {
+          "mean": 0.02877255330781848,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.004045463301868619,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": -0.13005580948917764,
+        "abs_smd": 0.13005580948917764,
+        "ks": 0.011878538885118806,
+        "auc_b_positive": 0.4940467682900306,
+        "symmetric_auc": 0.5059532317099694
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.028347930734773017,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.15489199649994742,
+        "abs_smd": 0.15489199649994742,
+        "ks": 0.01577856522029819,
+        "auc_b_positive": 0.5078892826101491,
+        "symmetric_auc": 0.5078892826101491
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.01839062315008485,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.1279215404955351,
+        "abs_smd": 0.1279215404955351,
+        "ks": 0.010971230119578568,
+        "auc_b_positive": 0.5054856150597893,
+        "symmetric_auc": 0.5054856150597893
+      },
+      "standardized_coefficient": 0.29808979730633695,
+      "confounding_score": 0.00585929825516212,
+      "phishing_source_rank": 29,
+      "benign_source_rank": 25,
+      "label_signal_rank": 33,
+      "coefficient_rank": 27
+    },
+    {
+      "feature": "question_count",
+      "index": 10,
+      "phishing_source": {
+        "a": {
+          "mean": 0.07148715144887917,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.10450780196493932,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "signed_smd_b_minus_a": 0.10714796330573576,
+        "abs_smd": 0.10714796330573576,
+        "ks": 0.041622315676741795,
+        "auc_b_positive": 0.5204936133521249,
+        "symmetric_auc": 0.5204936133521249
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0713378351273651,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.3320311295223916,
+        "abs_smd": 0.3320311295223916,
+        "ks": 0.06144280270107638,
+        "auc_b_positive": 0.5307214013505382,
+        "symmetric_auc": 0.5307214013505382
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.08492837128537038,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.3906506416917955,
+        "abs_smd": 0.3906506416917955,
+        "ks": 0.07849559966849518,
+        "auc_b_positive": 0.5392477998342476,
+        "symmetric_auc": 0.5392477998342476
+      },
+      "standardized_coefficient": 1.7796007096186215,
+      "confounding_score": 0.01888495488267553,
+      "phishing_source_rank": 21,
+      "benign_source_rank": 26,
+      "label_signal_rank": 22,
+      "coefficient_rank": 13
+    },
+    {
+      "feature": "equals_count",
+      "index": 11,
+      "phishing_source": {
+        "a": {
+          "mean": 0.14611809732094042,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.2190329416297438,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "signed_smd_b_minus_a": 0.08523239827543604,
+        "abs_smd": 0.08523239827543604,
+        "ks": 0.048111327181386776,
+        "auc_b_positive": 0.524021235180248,
+        "symmetric_auc": 0.524021235180248
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.14367854516280001,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.22397317066241107,
+        "abs_smd": 0.22397317066241107,
+        "ks": 0.05194892023801567,
+        "auc_b_positive": 0.5259744601190078,
+        "symmetric_auc": 0.5259744601190078
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.17455306049962507,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2864590617046183,
+        "abs_smd": 0.2864590617046183,
+        "ks": 0.07182603891234851,
+        "auc_b_positive": 0.5359130194561743,
+        "symmetric_auc": 0.5359130194561743
+      },
+      "standardized_coefficient": 0.6185141470282846,
+      "confounding_score": 0.022295885007468843,
+      "phishing_source_rank": 16,
+      "benign_source_rank": 27,
+      "label_signal_rank": 26,
+      "coefficient_rank": 25
+    },
+    {
+      "feature": "ampersand_count",
+      "index": 12,
+      "phishing_source": {
+        "a": {
+          "mean": 0.09561235647895025,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.1160662685417068,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.02979396823812614,
+        "abs_smd": 0.02979396823812614,
+        "ks": 0.04362653629705027,
+        "auc_b_positive": 0.5213382976160846,
+        "symmetric_auc": 0.5213382976160846
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.09353479975931002,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.16800428648632118,
+        "abs_smd": 0.16800428648632118,
+        "ks": 0.02921708898843356,
+        "auc_b_positive": 0.5146085444942168,
+        "symmetric_auc": 0.5146085444942168
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.10276648644382178,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.20705106696864525,
+        "abs_smd": 0.20705106696864525,
+        "ks": 0.047357827854295764,
+        "auc_b_positive": 0.5236789139271478,
+        "symmetric_auc": 0.5236789139271478
+      },
+      "standardized_coefficient": -2.7367611764015792e-05,
+      "confounding_score": 0.02032776219087837,
+      "phishing_source_rank": 17,
+      "benign_source_rank": 28,
+      "label_signal_rank": 29,
+      "coefficient_rank": 36
+    },
+    {
+      "feature": "percent_count",
+      "index": 13,
+      "phishing_source": {
+        "a": {
+          "mean": 0.06793329688354292,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.07667116162589097,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.008154173758490731,
+        "abs_smd": 0.008154173758490731,
+        "ks": 0.004163704813994862,
+        "auc_b_positive": 0.49793453235659685,
+        "symmetric_auc": 0.5020654676434031
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.06645717724142541,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.11533524899053407,
+        "abs_smd": 0.11533524899053407,
+        "ks": 0.014909406966637673,
+        "auc_b_positive": 0.5074547034833189,
+        "symmetric_auc": 0.5074547034833189
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.07064209321599116,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.09726967483783487,
+        "abs_smd": 0.09726967483783487,
+        "ks": 0.013339121512293328,
+        "auc_b_positive": 0.5066695607561467,
+        "symmetric_auc": 0.5066695607561467
+      },
+      "standardized_coefficient": 0.10095134347096195,
+      "confounding_score": 0.002034672745731177,
+      "phishing_source_rank": 32,
+      "benign_source_rank": 29,
+      "label_signal_rank": 31,
+      "coefficient_rank": 31
+    },
+    {
+      "feature": "digit_ratio",
+      "index": 14,
+      "phishing_source": {
+        "a": {
+          "mean": 0.07215862289589701,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.22396842688322055
+        },
+        "b": {
+          "mean": 0.08638680478765344,
+          "median": 0.021276595070958138,
+          "p10": 0.0,
+          "p90": 0.25925925374031067
+        },
+        "signed_smd_b_minus_a": 0.12099513336932073,
+        "abs_smd": 0.12099513336932073,
+        "ks": 0.05989085970071217,
+        "auc_b_positive": 0.5329957442271653,
+        "symmetric_auc": 0.5329957442271653
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.003229014425558741,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.015343688502231603,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2621076644425365,
+        "abs_smd": 0.2621076644425365,
+        "ks": 0.05657860676184878,
+        "auc_b_positive": 0.5271616815023525,
+        "symmetric_auc": 0.5271616815023525
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.003229014425558741,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0729386045065674,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.22641509771347046
+        },
+        "signed_smd_b_minus_a": 0.848627308849906,
+        "abs_smd": 0.848627308849906,
+        "ks": 0.4272830916222964,
+        "auc_b_positive": 0.7146394858832023,
+        "symmetric_auc": 0.7146394858832023
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.008364959026905866,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.07844865681006143,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.2368421107530594
+        },
+        "signed_smd_b_minus_a": 0.789255937500636,
+        "abs_smd": 0.789255937500636,
+        "ks": 0.4251696030092993,
+        "auc_b_positive": 0.7118813236064748,
+        "symmetric_auc": 0.7118813236064748
+      },
+      "standardized_coefficient": -1.0445943376111744,
+      "confounding_score": 0.018831365072660523,
+      "phishing_source_rank": 14,
+      "benign_source_rank": 12,
+      "label_signal_rank": 6,
+      "coefficient_rank": 18
+    },
+    {
+      "feature": "special_char_ratio",
+      "index": 15,
+      "phishing_source": {
+        "a": {
+          "mean": 0.11779698225893101,
+          "median": 0.11764705926179886,
+          "p10": 0.06451612710952759,
+          "p90": 0.16821603327989576
+        },
+        "b": {
+          "mean": 0.1067160795093985,
+          "median": 0.1034482792019844,
+          "p10": 0.0625,
+          "p90": 0.1538461595773697
+        },
+        "signed_smd_b_minus_a": -0.2814801706380312,
+        "abs_smd": 0.2814801706380312,
+        "ks": 0.14777430793233737,
+        "auc_b_positive": 0.41836747402847113,
+        "symmetric_auc": 0.5816325259715289
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.12312569589956579,
+          "median": 0.11764705926179886,
+          "p10": 0.07999999821186066,
+          "p90": 0.1764705926179886
+        },
+        "b": {
+          "mean": 0.10183513939818652,
+          "median": 0.09090909361839294,
+          "p10": 0.0625,
+          "p90": 0.1666666716337204
+        },
+        "signed_smd_b_minus_a": -0.5600521528758988,
+        "abs_smd": 0.5600521528758988,
+        "ks": 0.30637585241453635,
+        "auc_b_positive": 0.32009141351257014,
+        "symmetric_auc": 0.6799085864874299
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.12312569589956579,
+          "median": 0.11764705926179886,
+          "p10": 0.07999999821186066,
+          "p90": 0.1764705926179886
+        },
+        "b": {
+          "mean": 0.11754777315726826,
+          "median": 0.11764705926179886,
+          "p10": 0.06451612710952759,
+          "p90": 0.1666666716337204
+        },
+        "signed_smd_b_minus_a": -0.14273674408915973,
+        "abs_smd": 0.14273674408915973,
+        "ks": 0.12395302389398677,
+        "auc_b_positive": 0.4673350218571373,
+        "symmetric_auc": 0.5326649781428627
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.11409969007960852,
+          "median": 0.10526315867900848,
+          "p10": 0.0714285746216774,
+          "p90": 0.1666666716337204
+        },
+        "b": {
+          "mean": 0.11310976678558099,
+          "median": 0.1111111119389534,
+          "p10": 0.06311372816562656,
+          "p90": 0.1666666716337204
+        },
+        "signed_smd_b_minus_a": -0.02495160895690688,
+        "abs_smd": 0.02495160895690688,
+        "ks": 0.059443197462973996,
+        "auc_b_positive": 0.5009109611800845,
+        "symmetric_auc": 0.5009109611800845
+      },
+      "standardized_coefficient": 0.9216481632183395,
+      "confounding_score": 0.16815516639677947,
+      "phishing_source_rank": 5,
+      "benign_source_rank": 10,
+      "label_signal_rank": 36,
+      "coefficient_rank": 19
+    },
+    {
+      "feature": "hostname_dot_count",
+      "index": 16,
+      "phishing_source": {
+        "a": {
+          "mean": 2.1390787315472934,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 1.892602581390869,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": -0.3991717659579772,
+        "abs_smd": 0.3991717659579772,
+        "ks": 0.1881591361968432,
+        "auc_b_positive": 0.4189584314400402,
+        "symmetric_auc": 0.5810415685599598
+      },
+      "benign_source": {
+        "a": {
+          "mean": 2.163777439473555,
+          "median": 2.0,
+          "p10": 2.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 1.1013612705191511,
+          "median": 1.0,
+          "p10": 1.0,
+          "p90": 1.5
+        },
+        "signed_smd_b_minus_a": -2.94728533408354,
+        "abs_smd": 2.94728533408354,
+        "ks": 0.8999733084211932,
+        "auc_b_positive": 0.0431734452097998,
+        "symmetric_auc": 0.9568265547902002
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 2.163777439473555,
+          "median": 2.0,
+          "p10": 2.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 2.1343852376813532,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": -0.04826722898104144,
+        "abs_smd": 0.04826722898104144,
+        "ks": 0.14053620378418133,
+        "auc_b_positive": 0.4736889449931625,
+        "symmetric_auc": 0.5263110550068375
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 1.7133723726272314,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 2.0353210466079954,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": 0.4974156414507941,
+        "abs_smd": 0.4974156414507941,
+        "ks": 0.24053044205816237,
+        "auc_b_positive": 0.6262038228425013,
+        "symmetric_auc": 0.6262038228425013
+      },
+      "standardized_coefficient": -0.6188087955432793,
+      "confounding_score": 0.3415200396092149,
+      "phishing_source_rank": 6,
+      "benign_source_rank": 3,
+      "label_signal_rank": 18,
+      "coefficient_rank": 24
+    },
+    {
+      "feature": "hostname_hyphen_count",
+      "index": 17,
+      "phishing_source": {
+        "a": {
+          "mean": 0.5461317659923456,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 0.5682912733577345,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.020042841155909014,
+        "abs_smd": 0.020042841155909014,
+        "ks": 0.019823273110429307,
+        "auc_b_positive": 0.5106951560819558,
+        "symmetric_auc": 0.5106951560819558
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.08431959927319158,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.09422127318830908,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.03055840209483999,
+        "abs_smd": 0.03055840209483999,
+        "ks": 0.008580815649583462,
+        "auc_b_positive": 0.5042623602356584,
+        "symmetric_auc": 0.5042623602356584
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.08431959927319158,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.5451628000267433,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.5426593184974969,
+        "abs_smd": 0.5426593184974969,
+        "ks": 0.23158250987867657,
+        "auc_b_positive": 0.6193489171076946,
+        "symmetric_auc": 0.6193489171076946
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.08851735551217856,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.5546390938868937,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.5689926164269152,
+        "abs_smd": 0.5689926164269152,
+        "ks": 0.23558458642012092,
+        "auc_b_positive": 0.6217083989968695,
+        "symmetric_auc": 0.6217083989968695
+      },
+      "standardized_coefficient": -1.4489634414249946,
+      "confounding_score": 0.008091775434442868,
+      "phishing_source_rank": 26,
+      "benign_source_rank": 17,
+      "label_signal_rank": 20,
+      "coefficient_rank": 15
+    },
+    {
+      "feature": "hostname_digit_count",
+      "index": 18,
+      "phishing_source": {
+        "a": {
+          "mean": 2.021938217605249,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 7.0
+        },
+        "b": {
+          "mean": 2.268252745135812,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 7.0
+        },
+        "signed_smd_b_minus_a": 0.05761136624650577,
+        "abs_smd": 0.05761136624650577,
+        "ks": 0.03450729956029597,
+        "auc_b_positive": 0.5071137620796982,
+        "symmetric_auc": 0.5071137620796982
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.05382311054363306,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.1760976911784332,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2140489746957479,
+        "abs_smd": 0.2140489746957479,
+        "ks": 0.05338849252148514,
+        "auc_b_positive": 0.5267586092351749,
+        "symmetric_auc": 0.5267586092351749
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.05382311054363306,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 2.04339105435582,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 7.0
+        },
+        "signed_smd_b_minus_a": 0.689231515716842,
+        "abs_smd": 0.689231515716842,
+        "ks": 0.3448467741789588,
+        "auc_b_positive": 0.674957093767837,
+        "symmetric_auc": 0.674957093767837
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.10566069761520835,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 2.135522317376376,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 7.0
+        },
+        "signed_smd_b_minus_a": 0.6688343031567953,
+        "abs_smd": 0.6688343031567953,
+        "ks": 0.323113483983292,
+        "auc_b_positive": 0.6663377521122499,
+        "symmetric_auc": 0.6663377521122499
+      },
+      "standardized_coefficient": 3.040328551903502,
+      "confounding_score": 0.01739539222506411,
+      "phishing_source_rank": 27,
+      "benign_source_rank": 14,
+      "label_signal_rank": 9,
+      "coefficient_rank": 10
+    },
+    {
+      "feature": "subdomain_depth",
+      "index": 19,
+      "phishing_source": {
+        "a": {
+          "mean": 1.1240431930016404,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 0.892409940281256,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "signed_smd_b_minus_a": -0.3741742216829291,
+        "abs_smd": 0.3741742216829291,
+        "ks": 0.1807376874788229,
+        "auc_b_positive": 0.4257413878417444,
+        "symmetric_auc": 0.5742586121582556
+      },
+      "benign_source": {
+        "a": {
+          "mean": 1.163777439473555,
+          "median": 1.0,
+          "p10": 1.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 0.10136127051915121,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.5
+        },
+        "signed_smd_b_minus_a": -2.94728533408354,
+        "abs_smd": 2.94728533408354,
+        "ks": 0.8999733084211932,
+        "auc_b_positive": 0.0431734452097998,
+        "symmetric_auc": 0.9568265547902002
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 1.163777439473555,
+          "median": 1.0,
+          "p10": 1.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 1.1195426890419202,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": -0.07245745787323173,
+        "abs_smd": 0.07245745787323173,
+        "ks": 0.14795747810389784,
+        "auc_b_positive": 0.46687265595904875,
+        "symmetric_auc": 0.5331273440409512
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.7133723726272313,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "b": {
+          "mean": 1.0264809187418604,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.4835998626608495,
+        "abs_smd": 0.4835998626608495,
+        "ks": 0.23611037812509478,
+        "auc_b_positive": 0.6228357888933332,
+        "symmetric_auc": 0.6228357888933332
+      },
+      "standardized_coefficient": -0.6283646368366244,
+      "confounding_score": 0.3445972543000447,
+      "phishing_source_rank": 8,
+      "benign_source_rank": 4,
+      "label_signal_rank": 19,
+      "coefficient_rank": 23
+    },
+    {
+      "feature": "path_depth",
+      "index": 20,
+      "phishing_source": {
+        "a": {
+          "mean": 0.6131765992345544,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "b": {
+          "mean": 0.6222307840493161,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.007065623515418769,
+        "abs_smd": 0.007065623515418769,
+        "ks": 0.031830809917362424,
+        "auc_b_positive": 0.5140128370179324,
+        "symmetric_auc": 0.5140128370179324
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.60560272781975,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.6356770720820825,
+        "abs_smd": 0.6356770720820825,
+        "ks": 0.2632212342047202,
+        "auc_b_positive": 0.6316106171023601,
+        "symmetric_auc": 0.6316106171023601
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.6124156438691345,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": 0.6712901410966515,
+        "abs_smd": 0.6712901410966515,
+        "ks": 0.2773984766565374,
+        "auc_b_positive": 0.6386992383282687,
+        "symmetric_auc": 0.6386992383282687
+      },
+      "standardized_coefficient": 2.836956768904388,
+      "confounding_score": 0.010125697375521641,
+      "phishing_source_rank": 22,
+      "benign_source_rank": 30,
+      "label_signal_rank": 16,
+      "coefficient_rank": 11
+    },
+    {
+      "feature": "query_parameter_count",
+      "index": 21,
+      "phishing_source": {
+        "a": {
+          "mean": 0.15397758337889558,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.2187439799653246,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "signed_smd_b_minus_a": 0.07588855431749313,
+        "abs_smd": 0.07588855431749313,
+        "ks": 0.04422603827396521,
+        "auc_b_positive": 0.5211094441382386,
+        "symmetric_auc": 0.5211094441382386
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.15196897773617704,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.23573774127360564,
+        "abs_smd": 0.23573774127360564,
+        "ks": 0.06144280270107638,
+        "auc_b_positive": 0.5307214013505382,
+        "symmetric_auc": 0.5307214013505382
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.17932830814159992,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.29460760476852554,
+        "abs_smd": 0.29460760476852554,
+        "ks": 0.07849559966849518,
+        "auc_b_positive": 0.5392477998342476,
+        "symmetric_auc": 0.5392477998342476
+      },
+      "standardized_coefficient": 0.5430256554036026,
+      "confounding_score": 0.019452445661938926,
+      "phishing_source_rank": 18,
+      "benign_source_rank": 31,
+      "label_signal_rank": 24,
+      "coefficient_rank": 26
+    },
+    {
+      "feature": "url_entropy",
+      "index": 22,
+      "phishing_source": {
+        "a": {
+          "mean": 3.821213594505929,
+          "median": 3.788754940032959,
+          "p10": 3.1775662899017334,
+          "p90": 4.628189706802368
+        },
+        "b": {
+          "mean": 4.021433684091489,
+          "median": 3.9148662090301514,
+          "p10": 3.499227523803711,
+          "p90": 4.738497734069823
+        },
+        "signed_smd_b_minus_a": 0.3791252138709277,
+        "abs_smd": 0.3791252138709277,
+        "ks": 0.19717591714388963,
+        "auc_b_positive": 0.6016874041994918,
+        "symmetric_auc": 0.6016874041994918
+      },
+      "benign_source": {
+        "a": {
+          "mean": 3.3769372790570356,
+          "median": 3.4273335933685303,
+          "p10": 2.950212001800537,
+          "p90": 3.7622673511505127
+        },
+        "b": {
+          "mean": 3.1525231916246117,
+          "median": 3.1820058822631836,
+          "p10": 2.721928119659424,
+          "p90": 3.572469472885132
+        },
+        "signed_smd_b_minus_a": -0.6661992213367147,
+        "abs_smd": 0.6661992213367147,
+        "ks": 0.3043543811674507,
+        "auc_b_positive": 0.3127357964488639,
+        "symmetric_auc": 0.687264203551136
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 3.3769372790570356,
+          "median": 3.4273335933685303,
+          "p10": 2.950212001800537,
+          "p90": 3.7622673511505127
+        },
+        "b": {
+          "mean": 3.822163317582422,
+          "median": 3.789898157119751,
+          "p10": 3.180833101272583,
+          "p90": 4.6214280128479
+        },
+        "signed_smd_b_minus_a": 1.0074314299081737,
+        "abs_smd": 1.0074314299081737,
+        "ks": 0.43120808551638073,
+        "auc_b_positive": 0.7579928788707464,
+        "symmetric_auc": 0.7579928788707464
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 3.2817982506754038,
+          "median": 3.3232314586639404,
+          "p10": 2.8073549270629883,
+          "p90": 3.697845935821533
+        },
+        "b": {
+          "mean": 3.9038091972579076,
+          "median": 3.855388641357422,
+          "p10": 3.280639171600342,
+          "p90": 4.660247898101807
+        },
+        "signed_smd_b_minus_a": 1.3693485600574717,
+        "abs_smd": 1.3693485600574717,
+        "ks": 0.5491629573592289,
+        "auc_b_positive": 0.8453458678469268,
+        "symmetric_auc": 0.8453458678469268
+      },
+      "standardized_coefficient": 1.139444767244515,
+      "confounding_score": 0.057922365767074796,
+      "phishing_source_rank": 3,
+      "benign_source_rank": 8,
+      "label_signal_rank": 1,
+      "coefficient_rank": 17
+    },
+    {
+      "feature": "hostname_entropy",
+      "index": 23,
+      "phishing_source": {
+        "a": {
+          "mean": 3.6220152091139193,
+          "median": 3.6368422508239746,
+          "p10": 3.0391485691070557,
+          "p90": 4.150279426574707
+        },
+        "b": {
+          "mean": 3.720059328721314,
+          "median": 3.754441738128662,
+          "p10": 3.1395721435546875,
+          "p90": 4.1785666942596436
+        },
+        "signed_smd_b_minus_a": 0.2353747572303449,
+        "abs_smd": 0.2353747572303449,
+        "ks": 0.13581088952058695,
+        "auc_b_positive": 0.575827059945932,
+        "symmetric_auc": 0.575827059945932
+      },
+      "benign_source": {
+        "a": {
+          "mean": 3.3769372790570356,
+          "median": 3.4273335933685303,
+          "p10": 2.950212001800537,
+          "p90": 3.7622673511505127
+        },
+        "b": {
+          "mean": 3.1525231916246117,
+          "median": 3.1820058822631836,
+          "p10": 2.721928119659424,
+          "p90": 3.572469472885132
+        },
+        "signed_smd_b_minus_a": -0.6661992213367147,
+        "abs_smd": 0.6661992213367147,
+        "ks": 0.3043543811674507,
+        "auc_b_positive": 0.3127357964488639,
+        "symmetric_auc": 0.687264203551136
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 3.3769372790570356,
+          "median": 3.4273335933685303,
+          "p10": 2.950212001800537,
+          "p90": 3.7622673511505127
+        },
+        "b": {
+          "mean": 3.6241828614061684,
+          "median": 3.6390795707702637,
+          "p10": 3.0391485691070557,
+          "p90": 4.150158405303955
+        },
+        "signed_smd_b_minus_a": 0.6400746797672499,
+        "abs_smd": 0.6400746797672499,
+        "ks": 0.2945632346882816,
+        "auc_b_positive": 0.6749721888500608,
+        "symmetric_auc": 0.6749721888500608
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 3.2817982506754038,
+          "median": 3.3232314586639404,
+          "p10": 2.8073549270629883,
+          "p90": 3.697845935821533
+        },
+        "b": {
+          "mean": 3.663465764585688,
+          "median": 3.6887218952178955,
+          "p10": 3.1395721435546875,
+          "p90": 4.165013790130615
+        },
+        "signed_smd_b_minus_a": 0.9798040895416836,
+        "abs_smd": 0.9798040895416836,
+        "ks": 0.4039945376815868,
+        "auc_b_positive": 0.7582891513440474,
+        "symmetric_auc": 0.7582891513440474
+      },
+      "standardized_coefficient": -0.67651573829613,
+      "confounding_score": 0.09052757912645229,
+      "phishing_source_rank": 7,
+      "benign_source_rank": 9,
+      "label_signal_rank": 3,
+      "coefficient_rank": 22
+    },
+    {
+      "feature": "max_token_length",
+      "index": 24,
+      "phishing_source": {
+        "a": {
+          "mean": 16.22061235647895,
+          "median": 11.0,
+          "p10": 6.0,
+          "p90": 27.0
+        },
+        "b": {
+          "mean": 16.29310344827586,
+          "median": 12.0,
+          "p10": 6.0,
+          "p90": 26.0
+        },
+        "signed_smd_b_minus_a": 0.002362039978690969,
+        "abs_smd": 0.002362039978690969,
+        "ks": 0.10049176409226601,
+        "auc_b_positive": 0.5470375656219986,
+        "symmetric_auc": 0.5470375656219986
+      },
+      "benign_source": {
+        "a": {
+          "mean": 10.481215930854981,
+          "median": 10.0,
+          "p10": 5.0,
+          "p90": 17.0
+        },
+        "b": {
+          "mean": 8.05872147337515,
+          "median": 8.0,
+          "p10": 4.0,
+          "p90": 13.0
+        },
+        "signed_smd_b_minus_a": -0.5758519908233539,
+        "abs_smd": 0.5758519908233539,
+        "ks": 0.24427950265735754,
+        "auc_b_positive": 0.34660076163737863,
+        "symmetric_auc": 0.6533992383626214
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 10.481215930854981,
+          "median": 10.0,
+          "p10": 5.0,
+          "p90": 17.0
+        },
+        "b": {
+          "mean": 16.154041585879522,
+          "median": 11.0,
+          "p10": 6.0,
+          "p90": 27.0
+        },
+        "signed_smd_b_minus_a": 0.28079469760217024,
+        "abs_smd": 0.28079469760217024,
+        "ks": 0.11802357053010626,
+        "auc_b_positive": 0.5760552970341003,
+        "symmetric_auc": 0.5760552970341003
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 9.454213697700077,
+          "median": 9.0,
+          "p10": 4.0,
+          "p90": 16.0
+        },
+        "b": {
+          "mean": 16.211018587947432,
+          "median": 11.0,
+          "p10": 6.0,
+          "p90": 26.0
+        },
+        "signed_smd_b_minus_a": 0.3136278329445273,
+        "abs_smd": 0.3136278329445273,
+        "ks": 0.21296551417172238,
+        "auc_b_positive": 0.6578511913573167,
+        "symmetric_auc": 0.6578511913573167
+      },
+      "standardized_coefficient": -7.353276968316348,
+      "confounding_score": 0.1049707333049318,
+      "phishing_source_rank": 12,
+      "benign_source_rank": 11,
+      "label_signal_rank": 10,
+      "coefficient_rank": 1
+    },
+    {
+      "feature": "average_token_length",
+      "index": 25,
+      "phishing_source": {
+        "a": {
+          "mean": 6.617474308922813,
+          "median": 5.666666507720947,
+          "p10": 3.75,
+          "p90": 10.666666984558105
+        },
+        "b": {
+          "mean": 7.157102070753112,
+          "median": 6.5,
+          "p10": 4.400000095367432,
+          "p90": 10.0
+        },
+        "signed_smd_b_minus_a": 0.16048340762809554,
+        "abs_smd": 0.16048340762809554,
+        "ks": 0.17288573222422327,
+        "auc_b_positive": 0.5932433691539769,
+        "symmetric_auc": 0.5932433691539769
+      },
+      "benign_source": {
+        "a": {
+          "mean": 5.332807403606463,
+          "median": 5.25,
+          "p10": 3.3333332538604736,
+          "p90": 7.666666507720947
+        },
+        "b": {
+          "mean": 5.287470530034957,
+          "median": 5.0,
+          "p10": 3.0,
+          "p90": 7.5
+        },
+        "signed_smd_b_minus_a": -0.025824574408783572,
+        "abs_smd": 0.025824574408783572,
+        "ks": 0.07247728713834561,
+        "auc_b_positive": 0.48218982022403095,
+        "symmetric_auc": 0.5178101797759691
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 5.332807403606463,
+          "median": 5.25,
+          "p10": 3.3333332538604736,
+          "p90": 7.666666507720947
+        },
+        "b": {
+          "mean": 6.625161389763552,
+          "median": 5.666666507720947,
+          "p10": 3.75,
+          "p90": 10.666666984558105
+        },
+        "signed_smd_b_minus_a": 0.49705819042011257,
+        "abs_smd": 0.49705819042011257,
+        "ks": 0.1556398160838166,
+        "auc_b_positive": 0.6115656628804172,
+        "symmetric_auc": 0.6115656628804172
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 5.313587103531706,
+          "median": 5.0,
+          "p10": 3.25,
+          "p90": 7.666666507720947
+        },
+        "b": {
+          "mean": 6.843110328160238,
+          "median": 6.0,
+          "p10": 4.0,
+          "p90": 10.333333015441895
+        },
+        "signed_smd_b_minus_a": 0.5726335883237195,
+        "abs_smd": 0.5726335883237195,
+        "ks": 0.21344115338905228,
+        "auc_b_positive": 0.657065714108351,
+        "symmetric_auc": 0.657065714108351
+      },
+      "standardized_coefficient": -0.27779368994070547,
+      "confounding_score": 0.06395269642990097,
+      "phishing_source_rank": 4,
+      "benign_source_rank": 15,
+      "label_signal_rank": 11,
+      "coefficient_rank": 29
+    },
+    {
+      "feature": "has_ip_hostname",
+      "index": 26,
+      "phishing_source": {
+        "a": {
+          "mean": 0.007517769272826681,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 9.632055480639569e-05,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": -0.12072932725943372,
+        "abs_smd": 0.12072932725943372,
+        "ks": 0.007421448718020307,
+        "auc_b_positive": 0.49628927564098985,
+        "symmetric_auc": 0.5037107243590102
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.007421274319716521,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.1222845976991114,
+        "abs_smd": 0.1222845976991114,
+        "ks": 0.007421274319716509,
+        "auc_b_positive": 0.5037106371598583,
+        "symmetric_auc": 0.5037106371598583
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.004420063933067603,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.09423043708126089,
+        "abs_smd": 0.09423043708126089,
+        "ks": 0.004420063933067597,
+        "auc_b_positive": 0.5022100319665338,
+        "symmetric_auc": 0.5022100319665338
+      },
+      "standardized_coefficient": 0.07533087945800218,
+      "confounding_score": 0.0036831860556171396,
+      "phishing_source_rank": 30,
+      "benign_source_rank": 32,
+      "label_signal_rank": 34,
+      "coefficient_rank": 34
+    },
+    {
+      "feature": "has_punycode",
+      "index": 27,
+      "phishing_source": {
+        "a": {
+          "mean": 0.0008884636413340623,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.005104989404738971,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.07719802571290489,
+        "abs_smd": 0.07719802571290489,
+        "ks": 0.004216525763404921,
+        "auc_b_positive": 0.5021082628817025,
+        "symmetric_auc": 0.5021082628817025
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0013345789403443214,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.051698402712051124,
+        "abs_smd": 0.051698402712051124,
+        "ks": 0.0013345789403442776,
+        "auc_b_positive": 0.5006672894701721,
+        "symmetric_auc": 0.5006672894701721
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0008691582536604934,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.04171125380266277,
+        "abs_smd": 0.04171125380266277,
+        "ks": 0.000869158253660518,
+        "auc_b_positive": 0.5004345791268302,
+        "symmetric_auc": 0.5004345791268302
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0005657868680867917,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.002604680531986266,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.05126666468313774,
+        "abs_smd": 0.05126666468313774,
+        "ks": 0.0020388936638994215,
+        "auc_b_positive": 0.5010194468319498,
+        "symmetric_auc": 0.5010194468319498
+      },
+      "standardized_coefficient": -0.09741632431760823,
+      "confounding_score": 0.0021039643578711783,
+      "phishing_source_rank": 31,
+      "benign_source_rank": 18,
+      "label_signal_rank": 35,
+      "coefficient_rank": 33
+    },
+    {
+      "feature": "uses_http_not_https",
+      "index": 28,
+      "phishing_source": {
+        "a": {
+          "mean": 0.5307545106615636,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "b": {
+          "mean": 0.08909651319591601,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": -1.0869369491234426,
+        "abs_smd": 1.0869369491234426,
+        "ks": 0.44165799746564766,
+        "auc_b_positive": 0.27917100126717614,
+        "symmetric_auc": 0.7208289987328238
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.5212275188874774,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "signed_smd_b_minus_a": 1.4755844713835402,
+        "abs_smd": 1.4755844713835402,
+        "ks": 0.5212275188874774,
+        "auc_b_positive": 0.7606137594437388,
+        "symmetric_auc": 0.7606137594437388
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.34417301393109434,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 1.0
+        },
+        "signed_smd_b_minus_a": 1.0244924536470403,
+        "abs_smd": 1.0244924536470403,
+        "ks": 0.34417301393109434,
+        "auc_b_positive": 0.6720865069655472,
+        "symmetric_auc": 0.6720865069655472
+      },
+      "standardized_coefficient": 4.392790998702987,
+      "confounding_score": 0.10572684762490812,
+      "phishing_source_rank": 1,
+      "benign_source_rank": 33,
+      "label_signal_rank": 7,
+      "coefficient_rank": 6
+    },
+    {
+      "feature": "has_explicit_port",
+      "index": 29,
+      "phishing_source": {
+        "a": {
+          "mean": 6.83433570256971e-05,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": -0.01169170887076715,
+        "abs_smd": 0.01169170887076715,
+        "ks": 6.834335702565753e-05,
+        "auc_b_positive": 0.49996582832148717,
+        "symmetric_auc": 0.5000341716785128
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.00013371665440930667,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.01635448176764802,
+        "abs_smd": 0.01635448176764802,
+        "ks": 0.00013371665440931046,
+        "auc_b_positive": 0.5000668583272047,
+        "symmetric_auc": 0.5000668583272047
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 7.892971309049292e-05,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.012564707993571874,
+        "abs_smd": 0.012564707993571874,
+        "ks": 7.892971309053642e-05,
+        "auc_b_positive": 0.5000394648565453,
+        "symmetric_auc": 0.5000394648565453
+      },
+      "standardized_coefficient": 1.0510504595507843e-05,
+      "confounding_score": 3.416710919030248e-05,
+      "phishing_source_rank": 37,
+      "benign_source_rank": 34,
+      "label_signal_rank": 37,
+      "coefficient_rank": 37
+    },
+    {
+      "feature": "suspicious_token_count",
+      "index": 30,
+      "phishing_source": {
+        "a": {
+          "mean": 0.059800437397484967,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.056058562897322285,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": -0.013935307248975091,
+        "abs_smd": 0.013935307248975091,
+        "ks": 0.0031188190141514527,
+        "auc_b_positive": 0.4984665467495947,
+        "symmetric_auc": 0.5015334532504053
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0003928694200265187,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.001000934205258241,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.02304327819053921,
+        "abs_smd": 0.02304327819053921,
+        "ks": 0.0006080647852317878,
+        "auc_b_positive": 0.5003040323926159,
+        "symmetric_auc": 0.5003040323926159
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0003928694200265187,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.05910276124891355,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.3015875676336514,
+        "abs_smd": 0.3015875676336514,
+        "ks": 0.05122175918196592,
+        "auc_b_positive": 0.5256120090544489,
+        "symmetric_auc": 0.5256120090544489
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0006506548982998105,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.05785547969533131,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2995927884021359,
+        "abs_smd": 0.2995927884021359,
+        "ks": 0.04990382633616086,
+        "auc_b_positive": 0.5249539032132526,
+        "symmetric_auc": 0.5249539032132526
+      },
+      "standardized_coefficient": 0.9134236629588083,
+      "confounding_score": 0.001454903613337415,
+      "phishing_source_rank": 34,
+      "benign_source_rank": 20,
+      "label_signal_rank": 27,
+      "coefficient_rank": 20
+    },
+    {
+      "feature": "suspicious_token_ratio",
+      "index": 31,
+      "phishing_source": {
+        "a": {
+          "mean": 0.0077341860557405785,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.008046623861926342,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.007937187102527258,
+        "abs_smd": 0.007937187102527258,
+        "ks": 0.004796292295861759,
+        "auc_b_positive": 0.4985480920525378,
+        "symmetric_auc": 0.5014519079474622
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.00010558365838839007,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.00036144846831306064,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.027923823215980862,
+        "abs_smd": 0.027923823215980862,
+        "ks": 0.000706282140238379,
+        "auc_b_positive": 0.5003041454480925,
+        "symmetric_auc": 0.5003041454480925
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.00010558365838839007,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.007673610092213648,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2793321951439001,
+        "abs_smd": 0.2793321951439001,
+        "ks": 0.05122175918196592,
+        "auc_b_positive": 0.5256029700633968,
+        "symmetric_auc": 0.5256029700633968
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.00021405603501944363,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.007826442838460825,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.2690878991317619,
+        "abs_smd": 0.2690878991317619,
+        "ks": 0.04990382633616086,
+        "auc_b_positive": 0.524937956057438,
+        "symmetric_auc": 0.524937956057438
+      },
+      "standardized_coefficient": -0.2820366815445363,
+      "confounding_score": 0.0013775616360348292,
+      "phishing_source_rank": 35,
+      "benign_source_rank": 19,
+      "label_signal_rank": 28,
+      "coefficient_rank": 28
+    },
+    {
+      "feature": "repeated_character_run_max",
+      "index": 32,
+      "phishing_source": {
+        "a": {
+          "mean": 2.336454346637507,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 2.017048738200732,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": -0.3619390644901993,
+        "abs_smd": 0.3619390644901993,
+        "ks": 0.3053715482457494,
+        "auc_b_positive": 0.36610282651061854,
+        "symmetric_auc": 0.6338971734893815
+      },
+      "benign_source": {
+        "a": {
+          "mean": 3.000049108677503,
+          "median": 3.0,
+          "p10": 3.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 1.2067930068063526,
+          "median": 1.0,
+          "p10": 1.0,
+          "p90": 2.0
+        },
+        "signed_smd_b_minus_a": -5.887198957418465,
+        "abs_smd": 5.887198957418465,
+        "ks": 0.9911250500467103,
+        "auc_b_positive": 0.004804269543682339,
+        "symmetric_auc": 0.9951957304563177
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 3.000049108677503,
+          "median": 3.0,
+          "p10": 3.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 2.3296784114461455,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": -1.041297607792976,
+        "abs_smd": 1.041297607792976,
+        "ks": 0.5628802567359764,
+        "auc_b_positive": 0.22403167230944754,
+        "symmetric_auc": 0.7759683276905525
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 2.2398087640385866,
+          "median": 3.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "b": {
+          "mean": 2.201586487233119,
+          "median": 2.0,
+          "p10": 1.0,
+          "p90": 3.0
+        },
+        "signed_smd_b_minus_a": -0.04180514406364356,
+        "abs_smd": 0.04180514406364356,
+        "ks": 0.2644547137622797,
+        "auc_b_positive": 0.45607492582482023,
+        "symmetric_auc": 0.5439250741751798
+      },
+      "standardized_coefficient": -1.5510906235820086,
+      "confounding_score": 0.22187905522925455,
+      "phishing_source_rank": 2,
+      "benign_source_rank": 1,
+      "label_signal_rank": 21,
+      "coefficient_rank": 14
+    },
+    {
+      "feature": "encoded_character_count",
+      "index": 33,
+      "phishing_source": {
+        "a": {
+          "mean": 0.06793329688354292,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.07667116162589097,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.008154173758490731,
+        "abs_smd": 0.008154173758490731,
+        "ks": 0.004163704813994862,
+        "auc_b_positive": 0.49793453235659685,
+        "symmetric_auc": 0.5020654676434031
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.06645717724142541,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.11533524899053407,
+        "abs_smd": 0.11533524899053407,
+        "ks": 0.014909406966637673,
+        "auc_b_positive": 0.5074547034833189,
+        "symmetric_auc": 0.5074547034833189
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.07064209321599116,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.09726967483783487,
+        "abs_smd": 0.09726967483783487,
+        "ks": 0.013339121512293328,
+        "auc_b_positive": 0.5066695607561467,
+        "symmetric_auc": 0.5066695607561467
+      },
+      "standardized_coefficient": 0.10095134347096195,
+      "confounding_score": 0.002034672745731177,
+      "phishing_source_rank": 33,
+      "benign_source_rank": 35,
+      "label_signal_rank": 32,
+      "coefficient_rank": 32
+    },
+    {
+      "feature": "hostname_to_url_length_ratio",
+      "index": 34,
+      "phishing_source": {
+        "a": {
+          "mean": 0.6481280471753287,
+          "median": 0.7200000286102295,
+          "p10": 0.2858465731143953,
+          "p90": 0.824999988079071
+        },
+        "b": {
+          "mean": 0.6384405090532663,
+          "median": 0.7241379022598267,
+          "p10": 0.24390244483947754,
+          "p90": 0.8260869383811951
+        },
+        "signed_smd_b_minus_a": -0.04576177281533455,
+        "abs_smd": 0.04576177281533455,
+        "ks": 0.053526672578259604,
+        "auc_b_positive": 0.5066738354560544,
+        "symmetric_auc": 0.5066738354560544
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.6974543738808923,
+          "median": 0.7037037014961243,
+          "p10": 0.6190476417541504,
+          "p90": 0.7647058963775635
+        },
+        "b": {
+          "mean": 0.5973153967720063,
+          "median": 0.6000000238418579,
+          "p10": 0.5,
+          "p90": 0.692307710647583
+        },
+        "signed_smd_b_minus_a": -1.5739589009698176,
+        "abs_smd": 1.5739589009698176,
+        "ks": 0.5672150003658083,
+        "auc_b_positive": 0.13282343816857362,
+        "symmetric_auc": 0.8671765618314264
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.6974543738808923,
+          "median": 0.7037037014961243,
+          "p10": 0.6190476417541504,
+          "p90": 0.7647058963775635
+        },
+        "b": {
+          "mean": 0.6491125164807695,
+          "median": 0.7200000286102295,
+          "p10": 0.28970251083374027,
+          "p90": 0.824999988079071
+        },
+        "signed_smd_b_minus_a": -0.3270283259303005,
+        "abs_smd": 0.3270283259303005,
+        "ks": 0.24096965804419923,
+        "auc_b_positive": 0.5512656834908273,
+        "symmetric_auc": 0.5512656834908273
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.6550010453297659,
+          "median": 0.6666666865348816,
+          "p10": 0.5555555820465088,
+          "p90": 0.75
+        },
+        "b": {
+          "mean": 0.644739937408496,
+          "median": 0.7241379022598267,
+          "p10": 0.26278570890426645,
+          "p90": 0.824999988079071
+        },
+        "signed_smd_b_minus_a": -0.06466550931754132,
+        "abs_smd": 0.06466550931754132,
+        "ks": 0.30536158885769227,
+        "auc_b_positive": 0.6267565982202883,
+        "symmetric_auc": 0.6267565982202883
+      },
+      "standardized_coefficient": 3.5724924005364276,
+      "confounding_score": 0.27409245798348053,
+      "phishing_source_rank": 28,
+      "benign_source_rank": 5,
+      "label_signal_rank": 17,
+      "coefficient_rank": 7
+    },
+    {
+      "feature": "path_to_url_length_ratio",
+      "index": 35,
+      "phishing_source": {
+        "a": {
+          "mean": 0.10626004497410384,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.46666666865348816
+        },
+        "b": {
+          "mean": 0.10660425058350381,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.4457831382751465
+        },
+        "signed_smd_b_minus_a": 0.0017170426900549,
+        "abs_smd": 0.0017170426900549,
+        "ks": 0.03791572536013299,
+        "auc_b_positive": 0.5124668499829215,
+        "symmetric_auc": 0.5124668499829215
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.10503257135781231,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.46296295523643494
+        },
+        "signed_smd_b_minus_a": 0.7060727076846943,
+        "abs_smd": 0.7060727076846943,
+        "ks": 0.2633549508591295,
+        "auc_b_positive": 0.6316774754295648,
+        "symmetric_auc": 0.6316774754295648
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.10567652627794055,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.4523809552192688
+        },
+        "signed_smd_b_minus_a": 0.7405188457852264,
+        "abs_smd": 0.7405188457852264,
+        "ks": 0.27755633608271835,
+        "auc_b_positive": 0.6387781680413591,
+        "symmetric_auc": 0.6387781680413591
+      },
+      "standardized_coefficient": 5.695923411356705,
+      "confounding_score": 0.009006596779168888,
+      "phishing_source_rank": 23,
+      "benign_source_rank": 36,
+      "label_signal_rank": 13,
+      "coefficient_rank": 4
+    },
+    {
+      "feature": "query_to_url_length_ratio",
+      "index": 36,
+      "phishing_source": {
+        "a": {
+          "mean": 0.027167458803265137,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.042965276315707825,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.06377592235803585
+        },
+        "signed_smd_b_minus_a": 0.11743066894721668,
+        "abs_smd": 0.11743066894721668,
+        "ks": 0.04928752807330772,
+        "auc_b_positive": 0.5206415765225995,
+        "symmetric_auc": 0.5206415765225995
+      },
+      "benign_source": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.0,
+        "abs_smd": 0.0,
+        "ks": 0.0,
+        "auc_b_positive": 0.5,
+        "symmetric_auc": 0.5
+      },
+      "phiusiil_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.027195191570610143,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.30725800727923597,
+        "abs_smd": 0.30725800727923597,
+        "ks": 0.06144280270107638,
+        "auc_b_positive": 0.5307214013505382,
+        "symmetric_auc": 0.5307214013505382
+      },
+      "pooled_label": {
+        "a": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "b": {
+          "mean": 0.03365657599081631,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0
+        },
+        "signed_smd_b_minus_a": 0.35759685387099416,
+        "abs_smd": 0.35759685387099416,
+        "ks": 0.07849559966849518,
+        "auc_b_positive": 0.5392477998342476,
+        "symmetric_auc": 0.5392477998342476
+      },
+      "standardized_coefficient": 1.4185752314270403,
+      "confounding_score": 0.01902130359535488,
+      "phishing_source_rank": 20,
+      "benign_source_rank": 37,
+      "label_signal_rank": 23,
+      "coefficient_rank": 16
+    }
+  ],
+  "ambiguous_phishing_memberships_excluded": 325,
+  "source_only_validated": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETED_ONCE",
+  "configuration_sha256": "ca64766e8e8dcf0873c5aa25c477efada398e96d649ca71d2145f89954fab647",
+  "model_sha256": "32f1ff9caab1fced99f8769cb6de5078da3863a6f1a142b65155aed65529675a",
+  "schema_sha256": "a8fbbe8f8b4bd5f617c24ee1e0a97eae1c1b7848904450737f8832b65be2d614",
+  "evaluation_count": 1,
+  "result_sha256": "801ca7484ef38f8e9d5f65f7d3dccbe5ef8b9c25d38b5480c13e49cf53abedc7"
+}

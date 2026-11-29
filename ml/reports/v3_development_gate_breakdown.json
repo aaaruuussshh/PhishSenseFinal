@@ -1,0 +1,17 @@
+{
+  "frozen_diagnostic_validation_constraints": {
+    "phiusiil_phishing_recall": true,
+    "phishtank_phishing_recall": false,
+    "phiusiil_benign_escalation": true,
+    "tranco_proxy_escalation": true,
+    "high_precision": false,
+    "threshold_gap": true,
+    "domain_overlap": true,
+    "invariance": true
+  },
+  "decision_medium": 0.17645432113162368,
+  "decision_high": 0.6915535613400483,
+  "full_validation_high_precision": 0.9898280802292264,
+  "selected_deployment_medium": null,
+  "selected_deployment_high": null
+}

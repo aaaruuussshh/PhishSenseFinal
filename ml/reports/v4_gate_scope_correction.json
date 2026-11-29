@@ -1,0 +1,10 @@
+{
+  "utc": "2026-10-03T14:02:27.850942+00:00",
+  "reason": "User Step 15 explicitly gates HIGH precision on validation decision rows only. The first implementation incorrectly also required full-validation HIGH precision.",
+  "change": "Remove only the extra full-validation HIGH gate; retain all four full-validation MEDIUM gates, decision gates, gap and invariance.",
+  "no_model_or_feature_or_threshold_changes": true,
+  "reference_previously_unopened": true,
+  "original_policy_preserved": "v4_original_policy_before_gate_scope_correction.json",
+  "full_validation_high_precision": 0.9891185554763602,
+  "decision_validation_high_precision": 0.9900405754334194
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "PhishSense V6 deep-link development",
+  "seed": 612947,
+  "primary": "Phishing recall on deep links from new decision domains. Treat escalation as the positive class.",
+  "targets": {
+    "deep_phishing_recall": 0.95,
+    "maximum_benign_escalation": 0.10,
+    "minimum_supported_domains_per_class": 100
+  },
+  "training": "V5's enriched training roles and newly acquired author training or documented TrainVal rows only. Group the newly acquired examples by registered domain.",
+  "evaluation": "Reserve fresh calibration and decision domains. For any decision comparison, remove domains previously exposed to V5 and earlier project evaluation. The completed V5 blind test contributes only its exclusion domain keys.",
+  "new_domain_roles": "Deterministic whole-domain hashing. 72% train, 14% calibration, 14% decision.",
+  "parameters": "Compare frozen V5, a deep-only V5 cutoff, and fixed blends of V5 with a specialist trained exclusively on deep links. Keep deployment gating distinct from a development improvement.",
+  "calibration": "Independent deep-link cutoffs keep each supported benign data source at or below 9% or 10% on calibration. Root scoring uses the frozen V5 cutoff.",
+  "inputs": "Use stored URL strings and publisher labels. No browsing to sample URLs, publisher-engineered features, stored page content, or past blind scores enter the model."
+}

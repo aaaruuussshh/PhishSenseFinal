@@ -1,0 +1,48 @@
+{
+  "frozen_utc": "2026-11-27T15:11:21.691803+00:00",
+  "development_model": "v5_cnn_ranking",
+  "candidate": "cnn_30@10",
+  "checkpoint": "v5_cnn_ranking.pt",
+  "checkpoint_sha256": "dac332fdd92fd545450a52cdf62af6c82d28fb824d16a0a7eff52e0c6ccc451c",
+  "linear_component": "v5_expanded.joblib",
+  "linear_component_sha256": "80c144cd1d7c92ebe451b7603bcaf79c9af99bbb7f5274ccc2fcac29a62b663e",
+  "threshold": 0.5187810439011021,
+  "development_result": {
+    "rows": 22583,
+    "tp": 7689,
+    "fp": 914,
+    "tn": 12431,
+    "fn": 1549,
+    "accuracy": 0.8909356595669309,
+    "balanced_accuracy": 0.8819164712258025,
+    "phishing_recall": 0.8323230136393158,
+    "benign_escalation": 0.06849007118771075,
+    "precision": 0.8937579913983494,
+    "roc_auc": 0.9575514245450903,
+    "average_precision": 0.9484806990754456
+  },
+  "development_corpora_sha256": {
+    "initial": "6d2ae2cd338a5764a32de7310c26e38c21a0aa4b6c8111efee5d83a5cb05eaab",
+    "expanded": "ed55497df89bcbc0c9ccf523699d014a1c87191ec1783fb63772c363863aeb45",
+    "enriched": "5917075a7bfe50977f757f2dd857b246e17b0f232a7a67709730350b56cead53"
+  },
+  "scoring_code_sha256": {
+    "prepare.py": "90c9916bc59c0be6f13e639b5ea2220f4668fce7c8de38f840152d5c444830a0",
+    "signals.py": "08459959beb32eb6251328511b6885e7a41b97775f97bc4a8a4f7c941736824d",
+    "train.py": "e33c7a7656aac7bbb66fb5bdee086f92e590d0ac5f8f2efd25f7f1092ff0333c",
+    "train_cnn.py": "2c27fe2ad5b22b90c77fe4174a5430cadd58b94f0596672870be3d7ed2f29467",
+    "blind_phishing_test.py": "90a06a19cb1af1a51fa75f624e63393cf20e37d9315ddcf869fd67c1ec61de3f"
+  },
+  "source": "phreshphish/phreshphish",
+  "source_revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+  "publisher_split": "test",
+  "test_label": "phish",
+  "source_columns": [
+    "url",
+    "label"
+  ],
+  "exclusions": "V5 train, calibration and decision domains from all revisions; historical development, prior external and Android QA exposure ledgers",
+  "primary_unit": "One URL per registered domain, picked by ascending SHA-256 of the normalized URL",
+  "secondary_unit": "All deduplicated eligible normalized URLs",
+  "positive_rule": "frozen score >= frozen threshold"
+}

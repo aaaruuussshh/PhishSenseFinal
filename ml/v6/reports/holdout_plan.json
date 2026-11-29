@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-11-27T15:37:48.117449+00:00",
+  "source": "Phish360",
+  "author_split": "Test",
+  "models": [
+    "frozen V5",
+    "selected V6 development candidate"
+  ],
+  "policy": {
+    "candidate": "window_75%_joint@10.0%",
+    "root_threshold": 0.5400727770476018,
+    "deep_threshold": 0.3748100193945783,
+    "specialist_weight": 0.75,
+    "specialist_sha256": "6240dd6be3ce3d57b7c85ad1b94e40d18b715bc8bee43aee5a1e1aff36d5b47a",
+    "v5_sha256": "dac332fdd92fd545450a52cdf62af6c82d28fb824d16a0a7eff52e0c6ccc451c",
+    "deployment_approved": false
+  },
+  "specialist_sha256": "6240dd6be3ce3d57b7c85ad1b94e40d18b715bc8bee43aee5a1e1aff36d5b47a",
+  "policy_sha256": "af7fb3c7237dd7a41d60e462e7ee6f3fbc7d419a11bd53e12c6647ddb20184ce",
+  "corpus_sha256": "756fab2a1efa81f8e1fd23a20a639d1bdf195136c745533d905a77ffc465816a",
+  "primary": "One URL per (registered domain, author label) for deep links only",
+  "secondary": "All eligible exact-deduplicated URLs with both URL-shape slices",
+  "exclusions": "Every V6 development, known V5 development and prior evaluation domain"
+}

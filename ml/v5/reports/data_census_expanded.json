@@ -1,0 +1,847 @@
+{
+  "revision": "expanded",
+  "corpus_sha256": "ed55497df89bcbc0c9ccf523699d014a1c87191ec1783fb63772c363863aeb45",
+  "protocol_sha256": "ad405d9ece583ca29864462bbdfc5e8ac1e819d93d530ef454ffad550328e0e7",
+  "historic_exclusion_domains": 308679,
+  "exposed_exclusion_domains": 613,
+  "november_qa_exclusion_domains": 483,
+  "source_role_counts": [
+    {
+      "role": "calibration",
+      "source": "deepurlbench",
+      "label": 0,
+      "rows": 7963
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench",
+      "label": 1,
+      "rows": 1594
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "rows": 844
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "rows": 1208
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "rows": 1431
+    },
+    {
+      "role": "calibration",
+      "source": "legitphish_deep",
+      "label": 0,
+      "rows": 4
+    },
+    {
+      "role": "calibration",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "rows": 121
+    },
+    {
+      "role": "calibration",
+      "source": "phishvn_verified",
+      "label": 1,
+      "rows": 218
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 0,
+      "rows": 3796
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 1,
+      "rows": 4402
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench",
+      "label": 0,
+      "rows": 8118
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench",
+      "label": 1,
+      "rows": 1618
+    },
+    {
+      "role": "decision",
+      "source": "later_phishtank",
+      "label": 1,
+      "rows": 701
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "rows": 818
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "rows": 1195
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "rows": 1475
+    },
+    {
+      "role": "decision",
+      "source": "legitphish_deep",
+      "label": 0,
+      "rows": 4
+    },
+    {
+      "role": "decision",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "rows": 115
+    },
+    {
+      "role": "decision",
+      "source": "phishvn_verified",
+      "label": 1,
+      "rows": 218
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 0,
+      "rows": 3908
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 1,
+      "rows": 4408
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 0,
+      "rows": 56998
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 1,
+      "rows": 11410
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "rows": 5939
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "rows": 8712
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "rows": 10429
+    },
+    {
+      "role": "train",
+      "source": "legitphish_deep",
+      "label": 0,
+      "rows": 16
+    },
+    {
+      "role": "train",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "rows": 1160
+    },
+    {
+      "role": "train",
+      "source": "phishvn_verified",
+      "label": 1,
+      "rows": 1508
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "rows": 27928
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "rows": 32275
+    }
+  ],
+  "structure_counts": [
+    {
+      "role": "calibration",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 3295
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 4668
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 692
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 902
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 404
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 356
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 84
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 1208
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 1056
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 286
+    },
+    {
+      "role": "calibration",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 89
+    },
+    {
+      "role": "calibration",
+      "source": "legitphish_deep",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 4
+    },
+    {
+      "role": "calibration",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 121
+    },
+    {
+      "role": "calibration",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 218
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 640
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 3156
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 2018
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 2055
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 329
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 3337
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 4781
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 679
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 939
+    },
+    {
+      "role": "decision",
+      "source": "later_phishtank",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 427
+    },
+    {
+      "role": "decision",
+      "source": "later_phishtank",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 228
+    },
+    {
+      "role": "decision",
+      "source": "later_phishtank",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 46
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 406
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 321
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 91
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 1195
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 1113
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 292
+    },
+    {
+      "role": "decision",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 70
+    },
+    {
+      "role": "decision",
+      "source": "legitphish_deep",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 4
+    },
+    {
+      "role": "decision",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 115
+    },
+    {
+      "role": "decision",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 215
+    },
+    {
+      "role": "decision",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 3
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 610
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 3298
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 2140
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 1961
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 307
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 23619
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 33379
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 4819
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 6591
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 2971
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 2327
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 641
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 8712
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 7806
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 2018
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 605
+    },
+    {
+      "role": "train",
+      "source": "legitphish_deep",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 16
+    },
+    {
+      "role": "train",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 1160
+    },
+    {
+      "role": "train",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 1504
+    },
+    {
+      "role": "train",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 4
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": false,
+      "query": false,
+      "rows": 4539
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": true,
+      "query": false,
+      "rows": 23384
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": true,
+      "query": true,
+      "rows": 5
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": false,
+      "query": false,
+      "rows": 15648
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": true,
+      "query": false,
+      "rows": 14253
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": true,
+      "query": true,
+      "rows": 2374
+    }
+  ],
+  "rejected": [
+    {
+      "source": "deepurlbench",
+      "reason": "domain_cap",
+      "count": 27060
+    },
+    {
+      "source": "deepurlbench",
+      "reason": "duplicate",
+      "count": 43
+    },
+    {
+      "source": "deepurlbench",
+      "reason": "excluded_domain",
+      "count": 20492
+    },
+    {
+      "source": "deepurlbench",
+      "reason": "invalid_or_sensitive",
+      "count": 42
+    },
+    {
+      "source": "legacy_phishtank_phishing",
+      "reason": "domain_cap",
+      "count": 5909
+    },
+    {
+      "source": "legacy_phishtank_phishing",
+      "reason": "duplicate",
+      "count": 147
+    },
+    {
+      "source": "legacy_phishtank_phishing",
+      "reason": "excluded_domain",
+      "count": 2621
+    },
+    {
+      "source": "legacy_phishtank_phishing",
+      "reason": "invalid_or_sensitive",
+      "count": 1
+    },
+    {
+      "source": "legacy_phiusiil_benign",
+      "reason": "conflict",
+      "count": 1
+    },
+    {
+      "source": "legacy_phiusiil_benign",
+      "reason": "domain_cap",
+      "count": 13
+    },
+    {
+      "source": "legacy_phiusiil_benign",
+      "reason": "excluded_domain",
+      "count": 1
+    },
+    {
+      "source": "legacy_phiusiil_phishing",
+      "reason": "domain_cap",
+      "count": 1714
+    },
+    {
+      "source": "legacy_phiusiil_phishing",
+      "reason": "duplicate",
+      "count": 85
+    },
+    {
+      "source": "legacy_phiusiil_phishing",
+      "reason": "excluded_domain",
+      "count": 1284
+    },
+    {
+      "source": "legacy_phiusiil_phishing",
+      "reason": "invalid_or_sensitive",
+      "count": 2
+    },
+    {
+      "source": "legitphish_deep",
+      "reason": "duplicate",
+      "count": 20
+    },
+    {
+      "source": "legitphish_deep",
+      "reason": "excluded_domain",
+      "count": 490
+    },
+    {
+      "source": "phishvn_trusted",
+      "reason": "domain_cap",
+      "count": 2474
+    },
+    {
+      "source": "phishvn_trusted",
+      "reason": "duplicate",
+      "count": 17
+    },
+    {
+      "source": "phishvn_trusted",
+      "reason": "excluded_domain",
+      "count": 1131
+    },
+    {
+      "source": "phishvn_trusted",
+      "reason": "invalid_or_sensitive",
+      "count": 3
+    },
+    {
+      "source": "phishvn_verified",
+      "reason": "domain_cap",
+      "count": 93
+    },
+    {
+      "source": "phishvn_verified",
+      "reason": "duplicate",
+      "count": 8
+    },
+    {
+      "source": "phishvn_verified",
+      "reason": "excluded_domain",
+      "count": 31
+    },
+    {
+      "source": "phreshphish",
+      "reason": "domain_cap",
+      "count": 4774
+    },
+    {
+      "source": "phreshphish",
+      "reason": "duplicate",
+      "count": 1333
+    },
+    {
+      "source": "phreshphish",
+      "reason": "excluded_domain",
+      "count": 109979
+    },
+    {
+      "source": "phreshphish",
+      "reason": "invalid_or_sensitive",
+      "count": 110
+    }
+  ],
+  "total_rows": 200534,
+  "total_domains": 178691,
+  "role_domain_overlap": 0
+}

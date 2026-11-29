@@ -1,0 +1,27 @@
+{
+  "frozen_at_utc": "2026-10-03T12:55:39.116096+00:00",
+  "weighting": "SOURCE_STRATUM_BALANCED",
+  "C": 0.3,
+  "calibration": null,
+  "calibration_method": "NONE",
+  "threshold_medium": null,
+  "threshold_high": null,
+  "diagnostic_threshold_medium": 0.17645432113162368,
+  "diagnostic_threshold_high": 0.6915535613400483,
+  "diagnostic_thresholds_not_deployment_authorized": true,
+  "development_gate": "HOLD",
+  "schema_version": "url-v3",
+  "feature_count": 37,
+  "model_version": "phishsense-url-v3",
+  "android_deployment": "HOLD",
+  "source_roles": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign; already observed DEVELOPMENT TRAINING / VALIDATION DATA; top100000 existing snapshot only",
+  "selection_policy_sha256": "c58f24958d266f9056f52372adafe5436ab1acfcf51855868abb1e18cb2a1147",
+  "model_sha256": "4d85c6e541acb5c2a3bea993a1142920eb9f3df8a632f217f24824c2c7eb97dc",
+  "onnx": {
+    "exported": false,
+    "path": null,
+    "maximum_probability_delta": null,
+    "routing_disagreements": null
+  },
+  "fresh_external_validation_required": true
+}

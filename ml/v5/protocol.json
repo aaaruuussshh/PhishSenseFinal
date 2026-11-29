@@ -1,0 +1,25 @@
+{
+  "experiment": "PhishSense URL V5 research",
+  "seed": 42831,
+  "goal": {
+    "balanced_accuracy_minimum": 0.90,
+    "phishing_recall_minimum": 0.95,
+    "benign_escalation_maximum": 0.10,
+    "minimum_domains_per_class_for_sealed_test": 200,
+    "minimum_domains_for_source_gate": 100
+  },
+  "definition": "Predicted positive means send the URL for deeper review. Balance benign specificity and phishing recall with equal weight.",
+  "legacy_role": "Only the existing V3 TRAIN file may contribute legacy records. Its unverified popularity proxies are excluded.",
+  "independent_development_sources": [
+    "DeepURLBench historical training-window benign/phishing labels",
+    "PhishVN official training split, gold/silver verified positives and gold trusted negatives",
+    "LegitPhish publisher-labelled benign URLs where available",
+    "Later community-verified PhishTank URLs held out of estimator fitting"
+  ],
+  "exclusions": "New sources exclude historical development domains, exposed external evaluation domains, and domains from the November Android/offline QA. Reject query credentials in the authority. Deduplicate scheme/www variants and remove conflicting exact labels. Use whole registrable domains for every role.",
+  "candidate_inputs": "Raw URL structure and scheme-neutral lexical features only. Author features, label/source codes, timing columns and test membership never enter inference.",
+  "validation": "Fit on grouped TRAIN. Select escalation cutoffs from calibration domains with a per-source benign cap. Compare recall, balanced accuracy and the gate on separate decision domains, including the later PhishTank stress source. A source-specific gate requires at least 100 independent domains.",
+  "sealed_source": "CompPhish v4 Mapping_File.xlsx, CC BY 4.0. Seal before fitting, use raw URL and publisher label only. Remove overlapping groups without scoring, and unseal at most once after a decision-gate pass and artifact freeze.",
+  "fallback": "If the gate fails, retain the best research-only candidate at the 10% calibration benign cap. Report missed phishing, false positives, deep-link coverage and unsupported strata. The sealed source remains closed.",
+  "candidates": ["V4-style lexical logistic regression", "histogram gradient boosting on scheme-neutral structure", "regularized sparse lexical logistic classifier", "fixed lexical/gradient-boost score blends"]
+}

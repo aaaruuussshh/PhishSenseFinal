@@ -1,0 +1,20 @@
+{
+  "C_grid": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "seed": 42,
+  "selection": "Within .002 of best decision PR-AUC, .005 of best Brier/FPR, and .005 of best recall; minimize saturation fraction then C. If no joint qualifier, best PR-AUC then smallest C.",
+  "saturation_definition": "p<=1e-6 or p>=1-1e-6",
+  "calibration": "Sigmoid fit on separate validation calibration subset; adopt positive slope only if decision Brier improves >=.0001 and >=1% relative, without increasing saturation >.01 absolute.",
+  "medium": "99.5% empirical recall frontier, rounded down to .001 with validation numerical clearance. Report 99/99.5/99.9 tradeoffs. Workload is disclosed, not tuned to external results.",
+  "high": "Empirical precision >=99.5%, conservative score at least .95, rounded up .001, gap>=.001; fall back to attainable 99% only if 99.5% unavailable.",
+  "threshold_gap_minimum": 0.001,
+  "validation_boundary_clearance": 1e-05,
+  "development_external_gate": "PhishTank escalation recall>=.95; Tranco escalation<=.05 for clean diagnostic pass (> .05 HOLD operational concern, > .10 serious concern); no near-universal alerts; invariance disagreements zero.",
+  "test_role": "INTERNAL_REFERENCE_TEST, observed V1 domains; not pristine external benchmark",
+  "external_role": "DEVELOPMENT_EXTERNAL_STRESS_SETS; previously observed in V1; never train/fit/calibrate/select C/thresholds using them"
+}

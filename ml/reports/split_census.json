@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "split_method": "deterministic_group_disjoint",
+  "split_reason": "Timestamps absent or incomplete",
+  "domain_grouping": {
+    "tldextract_version": "5.1.2",
+    "private_suffixes_included": true,
+    "network_enabled": false,
+    "psl_snapshot_sha256": "4d5c9ad1b09c9912a5ff5ea83ca3c894d9964b4f6b5eb8ce2868188e1bc018b1"
+  },
+  "chronological_rows_purged": 0,
+  "overlap_checks": {
+    "train_validation_registered_domain_overlap": 0,
+    "train_test_registered_domain_overlap": 0,
+    "validation_test_registered_domain_overlap": 0
+  },
+  "splits": {
+    "train": {
+      "count": 164607,
+      "domains": 137775,
+      "label_counts": {
+        "1": 69951,
+        "0": 94656
+      }
+    },
+    "validation": {
+      "count": 35277,
+      "domains": 29064,
+      "label_counts": {
+        "1": 15229,
+        "0": 20048
+      }
+    },
+    "test": {
+      "count": 35268,
+      "domains": 29207,
+      "label_counts": {
+        "1": 15122,
+        "0": 20146
+      }
+    }
+  },
+  "validation_roles": {
+    "calibration_fit_count": 17638,
+    "decision_count": 17639,
+    "domain_overlap": 0
+  }
+}

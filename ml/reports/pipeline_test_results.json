@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests_run": 47,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 0.24097929999697953,
+  "executed_at_utc": "2026-10-03T09:21:00.021874+00:00",
+  "source_tree_sha256": "a7c11590942fe9208602489f9ffb1285b0bdfcaa18a6bd328a24b0498265e0fa",
+  "command": "python -m ml.src.checks",
+  "training_performed": false,
+  "real_model_evaluation_performed": false,
+  "real_model_onnx_parity_performed": false,
+  "scope": "Feature/normalization, cleaning, splits, metrics, thresholds, guards, and in-memory mathematical ONNX fixtures only"
+}

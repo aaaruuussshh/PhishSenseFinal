@@ -1,0 +1,51 @@
+{
+  "role": "INTERNAL_REFERENCE_TEST is development reference, not fresh external evidence",
+  "splits": {
+    "TRAIN": {
+      "count": 285131,
+      "domains": 216049,
+      "source_census": {
+        "phiusiil_phishing": 70593,
+        "phiusiil_benign": 94367,
+        "phishtank_phishing": 52433,
+        "tranco_benign_proxy": 69260
+      },
+      "phishing_count": 121510,
+      "sha256": "8244f040b5e547f290d7d003779a0e6dc198ff1e3be82bbf883ef49b35b3d337"
+    },
+    "VALIDATION": {
+      "count": 60688,
+      "domains": 46451,
+      "source_census": {
+        "phiusiil_phishing": 14957,
+        "phiusiil_benign": 20363,
+        "phishtank_phishing": 10707,
+        "tranco_benign_proxy": 14986
+      },
+      "phishing_count": 25339,
+      "sha256": "2e7c9327861e86c4b589e9228af483ed1b764a7babe6540994bf98f288cd320a"
+    },
+    "INTERNAL_REFERENCE_TEST": {
+      "count": 60348,
+      "domains": 46176,
+      "source_census": {
+        "phiusiil_phishing": 14288,
+        "phiusiil_benign": 20116,
+        "phishtank_phishing": 11466,
+        "tranco_benign_proxy": 14734
+      },
+      "phishing_count": 25500,
+      "sha256": "84911c1a915992cd9b65c709915d8863fa3dd34d2c3972bad61db63f0ec78bca"
+    }
+  },
+  "overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "validation_roles": {
+    "calibration_fit_count": 30344,
+    "decision_count": 30344,
+    "domain_overlap": 0
+  }
+}

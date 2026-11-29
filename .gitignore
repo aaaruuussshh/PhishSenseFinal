@@ -1,3 +1,40 @@
 .env
 __pycache__/
 *.pyc
+# Android and local build files
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Backend credentials and local runtime state
+.env.*
+!.env.example
+.venv/
+.backend-owner.json
+.pytest_cache/
+*.log
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+backend_interface/data/
+
+# Local research inputs and run outputs
+ml/data/
+ml/v5/data/
+ml/v6/data/
+.deps/
+.torchdeps/
+output/
+uat_evidence/
+
+# Detailed generated research sweeps
+ml/reports/*frontier*.csv
+ml/reports/*validation_scores.csv
+ml/reports/v4_commoncrawl_contributions.csv

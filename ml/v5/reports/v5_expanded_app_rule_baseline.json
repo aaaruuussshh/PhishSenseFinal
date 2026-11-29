@@ -1,0 +1,441 @@
+{
+  "comparison_input": "Same scheme-neutral decision URLs, one per neutral reference message",
+  "unparsed": 0,
+  "unchanged_by_extractor": 22552,
+  "url_rules": {
+    "threshold": 0.5,
+    "overall": {
+      "rows": 22578,
+      "tp": 382,
+      "fp": 64,
+      "tn": 13276,
+      "fn": 8856,
+      "accuracy": 0.6049251483745238,
+      "balanced_accuracy": 0.518276670281443,
+      "phishing_recall": 0.04135094176228621,
+      "benign_escalation": 0.0047976011994002995,
+      "precision": 0.8565022421524664,
+      "roc_auc": 0.518276670281443,
+      "average_precision": 0.42765740819048015
+    },
+    "sources": {
+      "deepurlbench": {
+        "rows": 9736,
+        "tp": 119,
+        "fp": 59,
+        "tn": 8059,
+        "fn": 1499,
+        "accuracy": 0.839975349219392,
+        "balanced_accuracy": 0.5331398948330421,
+        "phishing_recall": 0.07354758961681088,
+        "benign_escalation": 0.00726779995072678,
+        "precision": 0.6685393258426966,
+        "benign_domains": 7849,
+        "phishing_domains": 1411
+      },
+      "later_phishtank": {
+        "rows": 701,
+        "tp": 19,
+        "fp": 0,
+        "tn": 0,
+        "fn": 682,
+        "accuracy": 0.02710413694721826,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.02710413694721826,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 701
+      },
+      "legacy_phishtank_phishing": {
+        "rows": 818,
+        "tp": 24,
+        "fp": 0,
+        "tn": 0,
+        "fn": 794,
+        "accuracy": 0.029339853300733496,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.029339853300733496,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 681
+      },
+      "legacy_phiusiil_benign": {
+        "rows": 1195,
+        "tp": 0,
+        "fp": 1,
+        "tn": 1194,
+        "fn": 0,
+        "accuracy": 0.999163179916318,
+        "balanced_accuracy": null,
+        "phishing_recall": null,
+        "benign_escalation": 0.0008368200836820083,
+        "precision": 0.0,
+        "benign_domains": 1192,
+        "phishing_domains": 0
+      },
+      "legacy_phiusiil_phishing": {
+        "rows": 1475,
+        "tp": 59,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1416,
+        "accuracy": 0.04,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.04,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 1300
+      },
+      "legitphish_deep": {
+        "rows": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "balanced_accuracy": null,
+        "phishing_recall": null,
+        "benign_escalation": 0.0,
+        "precision": null,
+        "benign_domains": 4,
+        "phishing_domains": 0
+      },
+      "phishvn_trusted": {
+        "rows": 115,
+        "tp": 0,
+        "fp": 0,
+        "tn": 115,
+        "fn": 0,
+        "accuracy": 1.0,
+        "balanced_accuracy": null,
+        "phishing_recall": null,
+        "benign_escalation": 0.0,
+        "precision": null,
+        "benign_domains": 92,
+        "phishing_domains": 0
+      },
+      "phishvn_verified": {
+        "rows": 218,
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 217,
+        "accuracy": 0.0045871559633027525,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.0045871559633027525,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 199
+      },
+      "phreshphish": {
+        "rows": 8316,
+        "tp": 160,
+        "fp": 4,
+        "tn": 3904,
+        "fn": 4248,
+        "accuracy": 0.4886964886964887,
+        "balanced_accuracy": 0.5176370495999644,
+        "phishing_recall": 0.036297640653357534,
+        "benign_escalation": 0.0010235414534288639,
+        "precision": 0.975609756097561,
+        "benign_domains": 3402,
+        "phishing_domains": 3500
+      }
+    },
+    "strata": {
+      "root": {
+        "rows": 10237,
+        "tp": 177,
+        "fp": 29,
+        "tn": 5228,
+        "fn": 4803,
+        "accuracy": 0.5279867148578685,
+        "balanced_accuracy": 0.5150128572116123,
+        "phishing_recall": 0.035542168674698796,
+        "benign_escalation": 0.005516454251474225,
+        "precision": 0.8592233009708737,
+        "benign_domains": 5174,
+        "phishing_domains": 4477
+      },
+      "deep_link": {
+        "rows": 12341,
+        "tp": 205,
+        "fp": 35,
+        "tn": 8048,
+        "fn": 4053,
+        "accuracy": 0.6687464549064095,
+        "balanced_accuracy": 0.5219072966957948,
+        "phishing_recall": 0.04814466885861907,
+        "benign_escalation": 0.004330075467029568,
+        "precision": 0.8541666666666666,
+        "benign_domains": 7359,
+        "phishing_domains": 3406
+      },
+      "query": {
+        "rows": 514,
+        "tp": 32,
+        "fp": 0,
+        "tn": 0,
+        "fn": 482,
+        "accuracy": 0.0622568093385214,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.0622568093385214,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 433
+      }
+    },
+    "source_gates": {
+      "deepurlbench": {
+        "benign": true,
+        "phishing": false
+      },
+      "later_phishtank": {
+        "phishing": false
+      },
+      "legacy_phishtank_phishing": {
+        "phishing": false
+      },
+      "legacy_phiusiil_benign": {
+        "benign": true
+      },
+      "legacy_phiusiil_phishing": {
+        "phishing": false
+      },
+      "legitphish_deep": {},
+      "phishvn_trusted": {},
+      "phishvn_verified": {
+        "phishing": false
+      },
+      "phreshphish": {
+        "benign": true,
+        "phishing": false
+      }
+    },
+    "balanced_accuracy_gate": false,
+    "gate_pass": false
+  },
+  "with_message_context": {
+    "threshold": 0.5,
+    "overall": {
+      "rows": 22578,
+      "tp": 382,
+      "fp": 64,
+      "tn": 13276,
+      "fn": 8856,
+      "accuracy": 0.6049251483745238,
+      "balanced_accuracy": 0.518276670281443,
+      "phishing_recall": 0.04135094176228621,
+      "benign_escalation": 0.0047976011994002995,
+      "precision": 0.8565022421524664,
+      "roc_auc": 0.518276670281443,
+      "average_precision": 0.42765740819048015
+    },
+    "sources": {
+      "deepurlbench": {
+        "rows": 9736,
+        "tp": 119,
+        "fp": 59,
+        "tn": 8059,
+        "fn": 1499,
+        "accuracy": 0.839975349219392,
+        "balanced_accuracy": 0.5331398948330421,
+        "phishing_recall": 0.07354758961681088,
+        "benign_escalation": 0.00726779995072678,
+        "precision": 0.6685393258426966,
+        "benign_domains": 7849,
+        "phishing_domains": 1411
+      },
+      "later_phishtank": {
+        "rows": 701,
+        "tp": 19,
+        "fp": 0,
+        "tn": 0,
+        "fn": 682,
+        "accuracy": 0.02710413694721826,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.02710413694721826,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 701
+      },
+      "legacy_phishtank_phishing": {
+        "rows": 818,
+        "tp": 24,
+        "fp": 0,
+        "tn": 0,
+        "fn": 794,
+        "accuracy": 0.029339853300733496,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.029339853300733496,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 681
+      },
+      "legacy_phiusiil_benign": {
+        "rows": 1195,
+        "tp": 0,
+        "fp": 1,
+        "tn": 1194,
+        "fn": 0,
+        "accuracy": 0.999163179916318,
+        "balanced_accuracy": null,
+        "phishing_recall": null,
+        "benign_escalation": 0.0008368200836820083,
+        "precision": 0.0,
+        "benign_domains": 1192,
+        "phishing_domains": 0
+      },
+      "legacy_phiusiil_phishing": {
+        "rows": 1475,
+        "tp": 59,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1416,
+        "accuracy": 0.04,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.04,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 1300
+      },
+      "legitphish_deep": {
+        "rows": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "balanced_accuracy": null,
+        "phishing_recall": null,
+        "benign_escalation": 0.0,
+        "precision": null,
+        "benign_domains": 4,
+        "phishing_domains": 0
+      },
+      "phishvn_trusted": {
+        "rows": 115,
+        "tp": 0,
+        "fp": 0,
+        "tn": 115,
+        "fn": 0,
+        "accuracy": 1.0,
+        "balanced_accuracy": null,
+        "phishing_recall": null,
+        "benign_escalation": 0.0,
+        "precision": null,
+        "benign_domains": 92,
+        "phishing_domains": 0
+      },
+      "phishvn_verified": {
+        "rows": 218,
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 217,
+        "accuracy": 0.0045871559633027525,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.0045871559633027525,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 199
+      },
+      "phreshphish": {
+        "rows": 8316,
+        "tp": 160,
+        "fp": 4,
+        "tn": 3904,
+        "fn": 4248,
+        "accuracy": 0.4886964886964887,
+        "balanced_accuracy": 0.5176370495999644,
+        "phishing_recall": 0.036297640653357534,
+        "benign_escalation": 0.0010235414534288639,
+        "precision": 0.975609756097561,
+        "benign_domains": 3402,
+        "phishing_domains": 3500
+      }
+    },
+    "strata": {
+      "root": {
+        "rows": 10237,
+        "tp": 177,
+        "fp": 29,
+        "tn": 5228,
+        "fn": 4803,
+        "accuracy": 0.5279867148578685,
+        "balanced_accuracy": 0.5150128572116123,
+        "phishing_recall": 0.035542168674698796,
+        "benign_escalation": 0.005516454251474225,
+        "precision": 0.8592233009708737,
+        "benign_domains": 5174,
+        "phishing_domains": 4477
+      },
+      "deep_link": {
+        "rows": 12341,
+        "tp": 205,
+        "fp": 35,
+        "tn": 8048,
+        "fn": 4053,
+        "accuracy": 0.6687464549064095,
+        "balanced_accuracy": 0.5219072966957948,
+        "phishing_recall": 0.04814466885861907,
+        "benign_escalation": 0.004330075467029568,
+        "precision": 0.8541666666666666,
+        "benign_domains": 7359,
+        "phishing_domains": 3406
+      },
+      "query": {
+        "rows": 514,
+        "tp": 32,
+        "fp": 0,
+        "tn": 0,
+        "fn": 482,
+        "accuracy": 0.0622568093385214,
+        "balanced_accuracy": null,
+        "phishing_recall": 0.0622568093385214,
+        "benign_escalation": null,
+        "precision": 1.0,
+        "benign_domains": 0,
+        "phishing_domains": 433
+      }
+    },
+    "source_gates": {
+      "deepurlbench": {
+        "benign": true,
+        "phishing": false
+      },
+      "later_phishtank": {
+        "phishing": false
+      },
+      "legacy_phishtank_phishing": {
+        "phishing": false
+      },
+      "legacy_phiusiil_benign": {
+        "benign": true
+      },
+      "legacy_phiusiil_phishing": {
+        "phishing": false
+      },
+      "legitphish_deep": {},
+      "phishvn_trusted": {},
+      "phishvn_verified": {
+        "phishing": false
+      },
+      "phreshphish": {
+        "benign": true,
+        "phishing": false
+      }
+    },
+    "balanced_accuracy_gate": false,
+    "gate_pass": false
+  }
+}

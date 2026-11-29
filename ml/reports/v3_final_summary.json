@@ -1,0 +1,3359 @@
+{
+  "data": {
+    "raw_rows": {
+      "phiusiil": 235795,
+      "phishtank": 75055,
+      "tranco": 100000
+    },
+    "invalid_rows": {
+      "phishtank_phishing": 40,
+      "tranco_benign_proxy": 2
+    },
+    "source_role": "DEVELOPMENT TRAINING / VALIDATION DATA",
+    "tranco_label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign; already observed DEVELOPMENT TRAINING / VALIDATION DATA; top100000 existing snapshot only",
+    "label_mapping": {
+      "PhiUSIIL 0": 1,
+      "PhiUSIIL 1": 0
+    },
+    "source_sha256": {
+      "phiusiil": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+      "phishtank": "6f147d8fa5c45849442b11c6a459861c0d23e3bc85173b49d21b63851a33ed59",
+      "tranco": "ce1b6ebf87676d9fa65bcc3fa45eaa47d83dcdf877834fb2fc88d258eeab4733"
+    },
+    "tranco_rank_limit": 100000,
+    "phishtank_verified_online_rows": 75055,
+    "tranco_phishing_domain_collisions_removed": 1018,
+    "cross_source_duplicates_removed": 2103,
+    "within_source_duplicates_removed": 1512,
+    "conflicting_urls_removed": 4,
+    "conflicting_rows_removed": 8,
+    "unique_rows": 406167,
+    "unique_domains": 308676,
+    "retained_source_memberships": {
+      "phiusiil_phishing": 99838,
+      "phiusiil_benign": 134846,
+      "phishtank_phishing": 74606,
+      "tranco_benign_proxy": 98980
+    },
+    "provenance_counting": "Per-source counts include each canonical row belonging to that source; pooled counts count each row once."
+  },
+  "split": {
+    "role": "INTERNAL_REFERENCE_TEST is development reference, not fresh external evidence",
+    "splits": {
+      "TRAIN": {
+        "count": 285131,
+        "domains": 216049,
+        "source_census": {
+          "phiusiil_phishing": 70593,
+          "phiusiil_benign": 94367,
+          "phishtank_phishing": 52433,
+          "tranco_benign_proxy": 69260
+        },
+        "phishing_count": 121510,
+        "sha256": "8244f040b5e547f290d7d003779a0e6dc198ff1e3be82bbf883ef49b35b3d337"
+      },
+      "VALIDATION": {
+        "count": 60688,
+        "domains": 46451,
+        "source_census": {
+          "phiusiil_phishing": 14957,
+          "phiusiil_benign": 20363,
+          "phishtank_phishing": 10707,
+          "tranco_benign_proxy": 14986
+        },
+        "phishing_count": 25339,
+        "sha256": "2e7c9327861e86c4b589e9228af483ed1b764a7babe6540994bf98f288cd320a"
+      },
+      "INTERNAL_REFERENCE_TEST": {
+        "count": 60348,
+        "domains": 46176,
+        "source_census": {
+          "phiusiil_phishing": 14288,
+          "phiusiil_benign": 20116,
+          "phishtank_phishing": 11466,
+          "tranco_benign_proxy": 14734
+        },
+        "phishing_count": 25500,
+        "sha256": "84911c1a915992cd9b65c709915d8863fa3dd34d2c3972bad61db63f0ec78bca"
+      }
+    },
+    "overlap": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "validation_roles": {
+      "calibration_fit_count": 30344,
+      "decision_count": 30344,
+      "domain_overlap": 0
+    }
+  },
+  "configuration": {
+    "frozen_at_utc": "2026-10-03T12:55:39.116096+00:00",
+    "weighting": "SOURCE_STRATUM_BALANCED",
+    "C": 0.3,
+    "calibration": null,
+    "calibration_method": "NONE",
+    "threshold_medium": null,
+    "threshold_high": null,
+    "diagnostic_threshold_medium": 0.17645432113162368,
+    "diagnostic_threshold_high": 0.6915535613400483,
+    "diagnostic_thresholds_not_deployment_authorized": true,
+    "development_gate": "HOLD",
+    "schema_version": "url-v3",
+    "feature_count": 37,
+    "model_version": "phishsense-url-v3",
+    "android_deployment": "HOLD",
+    "source_roles": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign; already observed DEVELOPMENT TRAINING / VALIDATION DATA; top100000 existing snapshot only",
+    "selection_policy_sha256": "c58f24958d266f9056f52372adafe5436ab1acfcf51855868abb1e18cb2a1147",
+    "model_sha256": "4d85c6e541acb5c2a3bea993a1142920eb9f3df8a632f217f24824c2c7eb97dc",
+    "onnx": {
+      "exported": false,
+      "path": null,
+      "maximum_probability_delta": null,
+      "routing_disagreements": null
+    },
+    "fresh_external_validation_required": true
+  },
+  "validation": {
+    "pooled_at_0_5": {
+      "threshold": 0.5,
+      "precision": 0.9773089171974523,
+      "recall": 0.8719760053672205,
+      "f1": 0.9216426470894946,
+      "roc_auc": 0.9835513293568178,
+      "pr_auc": 0.9840277095934125,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.014512433166426208,
+      "false_negative_rate": 0.1280239946327795,
+      "confusion_matrix": [
+        [
+          34836,
+          513
+        ],
+        [
+          3244,
+          22095
+        ]
+      ],
+      "brier_score": 0.04299709686023213
+    },
+    "per_source": {
+      "phiusiil_phishing": {
+        "count": 14957,
+        "score_percentiles": {
+          "min": 1.7898241915972345e-23,
+          "p01": 0.024659448334441357,
+          "p05": 0.3185365541039023,
+          "p10": 0.7763439295347734,
+          "p25": 0.9996445746655062,
+          "p50": 0.9999702664836297,
+          "p75": 0.9999999993382307,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.9291301731630675,
+        "recall_at_0_5": 0.9291301731630675,
+        "FPR_at_0_5": null,
+        "brier": 0.0509344990811585,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "phiusiil_benign": {
+        "count": 20363,
+        "score_percentiles": {
+          "min": 0.0016415392287525978,
+          "p01": 0.0035989916522043094,
+          "p05": 0.006101138591834788,
+          "p10": 0.008163438342114535,
+          "p25": 0.014019729472411736,
+          "p50": 0.025337183142929025,
+          "p75": 0.044569378977710634,
+          "p90": 0.08122660103242003,
+          "p95": 0.1452462980569838,
+          "p99": 0.515439695913818,
+          "max": 0.9886121369809994
+        },
+        "raw_binary_at_0_5_positive_rate": 0.011098561115749153,
+        "recall_at_0_5": null,
+        "FPR_at_0_5": 0.011098561115749153,
+        "brier": 0.010155355666528202,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "phishtank_phishing": {
+        "count": 10707,
+        "score_percentiles": {
+          "min": 3.0362813155925323e-11,
+          "p01": 0.02528988186846736,
+          "p05": 0.1631569915534299,
+          "p10": 0.3160149466918149,
+          "p25": 0.5637532740265374,
+          "p50": 0.9954788435297866,
+          "p75": 0.9999999994531837,
+          "p90": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.7894835154571775,
+        "recall_at_0_5": 0.7894835154571775,
+        "FPR_at_0_5": null,
+        "brier": 0.13204834804111093,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "tranco_benign_proxy": {
+        "count": 14986,
+        "score_percentiles": {
+          "min": 1.943318668559663e-05,
+          "p01": 0.0008701285411510004,
+          "p05": 0.002482495212839551,
+          "p10": 0.003974310428964589,
+          "p25": 0.00960096555629945,
+          "p50": 0.025353887198217556,
+          "p75": 0.07009634936334334,
+          "p90": 0.1641892794789629,
+          "p95": 0.2697560233816116,
+          "p99": 0.6365070165774369,
+          "max": 0.9999999999667524
+        },
+        "raw_binary_at_0_5_positive_rate": 0.01915120779394101,
+        "recall_at_0_5": null,
+        "FPR_at_0_5": null,
+        "brier": 0.018319694251818387,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign ground truth"
+      }
+    },
+    "medium_threshold": null,
+    "high_threshold": null,
+    "reliability": {
+      "ece_10_equal_width": 0.028723595140024708,
+      "bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 31695,
+          "mean_score": 0.02812714927304878,
+          "observed_phishing_fraction": 0.021549140242940527
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 2962,
+          "mean_score": 0.13968065027945065,
+          "observed_phishing_fraction": 0.18095881161377447
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 1201,
+          "mean_score": 0.2490346348740848,
+          "observed_phishing_fraction": 0.35803497085761865
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 1144,
+          "mean_score": 0.349346156623286,
+          "observed_phishing_fraction": 0.6800699300699301
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 1078,
+          "mean_score": 0.44847996997126705,
+          "observed_phishing_fraction": 0.7578849721706865
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 974,
+          "mean_score": 0.5481173620746482,
+          "observed_phishing_fraction": 0.8254620123203286
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 754,
+          "mean_score": 0.6484821584062954,
+          "observed_phishing_fraction": 0.8262599469496021
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 694,
+          "mean_score": 0.7470056836048371,
+          "observed_phishing_fraction": 0.8688760806916427
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 751,
+          "mean_score": 0.8499944989326739,
+          "observed_phishing_fraction": 0.9107856191744341
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 19435,
+          "mean_score": 0.9954095543974602,
+          "observed_phishing_fraction": 0.9972215075894005
+        }
+      ],
+      "saturation_fraction": 0.14816767730029,
+      "exact_zero_count": 0,
+      "exact_one_count": 3264
+    }
+  },
+  "source_classifier": {
+    "diagnostic_only": true,
+    "target_names": [
+      "PhiUSIIL",
+      "PhishTank",
+      "Tranco"
+    ],
+    "fit_count": 30222,
+    "evaluation_count": 30141,
+    "ambiguous_multi_source_rows_excluded": 325,
+    "domain_overlap": 0,
+    "fixed_C": 0.1,
+    "accuracy": 0.8558441989316877,
+    "macro_f1": 0.7835620131534973,
+    "confusion_matrix": [
+      [
+        16172,
+        2226,
+        145
+      ],
+      [
+        1529,
+        2021,
+        218
+      ],
+      [
+        145,
+        82,
+        7603
+      ]
+    ],
+    "majority_baseline_accuracy": 0.6152085199562058,
+    "per_source_feature_distributions": {
+      "phiusiil_phishing": {
+        "url_length": {
+          "mean": 47.41418733703283,
+          "std": 52.11978344671563,
+          "percentiles": {
+            "min": 14.0,
+            "p01": 18.0,
+            "p05": 20.0,
+            "p10": 22.0,
+            "p25": 26.0,
+            "p50": 34.0,
+            "p75": 48.0,
+            "p90": 84.0,
+            "p95": 107.0,
+            "p99": 251.0,
+            "max": 722.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_length": {
+          "mean": 25.377950123687906,
+          "std": 13.976939832871704,
+          "percentiles": {
+            "min": 5.0,
+            "p01": 9.0,
+            "p05": 11.0,
+            "p10": 14.0,
+            "p25": 17.0,
+            "p50": 21.0,
+            "p75": 30.0,
+            "p90": 41.0,
+            "p95": 52.0,
+            "p99": 76.0,
+            "max": 110.0
+          },
+          "zero_fraction": 0.0
+        },
+        "path_length": {
+          "mean": 8.47355753159056,
+          "std": 22.12245181650202,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 5.0,
+            "p90": 27.0,
+            "p95": 53.0,
+            "p99": 100.0,
+            "max": 400.0
+          },
+          "zero_fraction": 0.7366450491408705
+        },
+        "query_length": {
+          "mean": 6.016915156782777,
+          "std": 39.96318818286324,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 11.0,
+            "p99": 163.0,
+            "max": 649.0
+          },
+          "zero_fraction": 0.9385571972989236
+        },
+        "dot_count": {
+          "mean": 2.4020859798087852,
+          "std": 1.2886494601447056,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 3.0,
+            "p90": 3.0,
+            "p95": 4.0,
+            "p99": 7.0,
+            "max": 24.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hyphen_count": {
+          "mean": 0.7264825834057632,
+          "std": 1.7137937463598247,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 3.0,
+            "p99": 10.0,
+            "max": 25.0
+          },
+          "zero_fraction": 0.6411713578926256
+        },
+        "underscore_count": {
+          "mean": 0.0690646520024069,
+          "std": 0.5610222986253084,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 2.0,
+            "max": 15.0
+          },
+          "zero_fraction": 0.9699806110851107
+        },
+        "path_slash_count": {
+          "mean": 0.681954937487464,
+          "std": 1.485776643683458,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 4.0,
+            "p99": 8.0,
+            "max": 11.0
+          },
+          "zero_fraction": 0.7366450491408705
+        },
+        "digit_count": {
+          "mean": 4.479842214347797,
+          "std": 11.83752969196862,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 4.0,
+            "p90": 12.0,
+            "p95": 20.0,
+            "p99": 51.0,
+            "max": 293.0
+          },
+          "zero_fraction": 0.5453633750083573
+        },
+        "at_count": {
+          "mean": 0.028347930734773017,
+          "std": 0.2588256915543258,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0,
+            "max": 4.0
+          },
+          "zero_fraction": 0.9842214347797018
+        },
+        "question_count": {
+          "mean": 0.0713378351273651,
+          "std": 0.3038478171988747,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 3.0
+          },
+          "zero_fraction": 0.9385571972989236
+        },
+        "equals_count": {
+          "mean": 0.14367854516280001,
+          "std": 0.9072164607498157,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 4.0,
+            "max": 51.0
+          },
+          "zero_fraction": 0.9480510797619843
+        },
+        "ampersand_count": {
+          "mean": 0.09353479975931002,
+          "std": 0.7873500440968687,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 3.0,
+            "max": 50.0
+          },
+          "zero_fraction": 0.9707829110115664
+        },
+        "percent_count": {
+          "mean": 0.06645717724142541,
+          "std": 0.8148821994529185,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0,
+            "max": 16.0
+          },
+          "zero_fraction": 0.9850905930333623
+        },
+        "digit_ratio": {
+          "mean": 0.0729386045065674,
+          "std": 0.1140887318041514,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.11538461595773697,
+            "p90": 0.22641509771347046,
+            "p95": 0.3191489279270172,
+            "p99": 0.48679141163826023,
+            "max": 0.800000011920929
+          },
+          "zero_fraction": 0.5453633750083573
+        },
+        "special_char_ratio": {
+          "mean": 0.11754777315726826,
+          "std": 0.04124915968706241,
+          "percentiles": {
+            "min": 0.016759777441620827,
+            "p01": 0.04054053872823715,
+            "p05": 0.05263157933950424,
+            "p10": 0.06451612710952759,
+            "p25": 0.08695652335882187,
+            "p50": 0.11764705926179886,
+            "p75": 0.145454540848732,
+            "p90": 0.1666666716337204,
+            "p95": 0.1875,
+            "p99": 0.2222222238779068,
+            "max": 0.3125
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_dot_count": {
+          "mean": 2.1343852376813532,
+          "std": 0.7586229872711732,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 5.0,
+            "max": 9.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_hyphen_count": {
+          "mean": 0.5451628000267433,
+          "std": 1.1598444669767214,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 2.0,
+            "p99": 5.0,
+            "max": 15.0
+          },
+          "zero_fraction": 0.6929865614762318
+        },
+        "hostname_digit_count": {
+          "mean": 2.04339105435582,
+          "std": 4.0662498520025085,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 2.0,
+            "p90": 7.0,
+            "p95": 10.0,
+            "p99": 20.0,
+            "max": 40.0
+          },
+          "zero_fraction": 0.6277996924516949
+        },
+        "subdomain_depth": {
+          "mean": 1.1195426890419202,
+          "std": 0.7611029985616526,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 2.0,
+            "p99": 4.0,
+            "max": 8.0
+          },
+          "zero_fraction": 0.14795747810389784
+        },
+        "path_depth": {
+          "mean": 0.60560272781975,
+          "std": 1.3473060909490255,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 3.0,
+            "p99": 7.0,
+            "max": 10.0
+          },
+          "zero_fraction": 0.7367787657952798
+        },
+        "query_parameter_count": {
+          "mean": 0.15196897773617704,
+          "std": 0.9116766293481902,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 4.0,
+            "max": 51.0
+          },
+          "zero_fraction": 0.9385571972989236
+        },
+        "url_entropy": {
+          "mean": 3.822163317582422,
+          "std": 0.5363173945679408,
+          "percentiles": {
+            "min": 1.9056390523910522,
+            "p01": 2.64643931388855,
+            "p05": 3.022055149078369,
+            "p10": 3.180833101272583,
+            "p25": 3.454822301864624,
+            "p50": 3.789898157119751,
+            "p75": 4.1344685554504395,
+            "p90": 4.6214280128479,
+            "p95": 4.795692634582519,
+            "p99": 5.131822452545166,
+            "max": 5.303083419799805
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_entropy": {
+          "mean": 3.6241828614061684,
+          "std": 0.4420744302483852,
+          "percentiles": {
+            "min": 1.9056390523910522,
+            "p01": 2.5849626064300537,
+            "p05": 2.855388641357422,
+            "p10": 3.0391485691070557,
+            "p25": 3.3371753692626953,
+            "p50": 3.6390795707702637,
+            "p75": 3.884183645248413,
+            "p90": 4.150158405303955,
+            "p95": 4.376223564147949,
+            "p99": 4.718661308288575,
+            "max": 4.941076755523682
+          },
+          "zero_fraction": 0.0
+        },
+        "max_token_length": {
+          "mean": 16.154041585879522,
+          "std": 28.173799763717298,
+          "percentiles": {
+            "min": 3.0,
+            "p01": 3.0,
+            "p05": 5.0,
+            "p10": 6.0,
+            "p25": 8.0,
+            "p50": 11.0,
+            "p75": 15.0,
+            "p90": 27.0,
+            "p95": 59.0,
+            "p99": 59.0,
+            "max": 571.0
+          },
+          "zero_fraction": 0.0
+        },
+        "average_token_length": {
+          "mean": 6.625161389763552,
+          "std": 3.2948341797207616,
+          "percentiles": {
+            "min": 1.8333333730697632,
+            "p01": 2.75,
+            "p05": 3.4000000953674316,
+            "p10": 3.75,
+            "p25": 4.666666507720947,
+            "p50": 5.666666507720947,
+            "p75": 7.5,
+            "p90": 10.666666984558105,
+            "p95": 13.399999618530273,
+            "p99": 17.75,
+            "max": 51.20000076293945
+          },
+          "zero_fraction": 0.0
+        },
+        "has_ip_hostname": {
+          "mean": 0.007421274319716521,
+          "std": 0.08582656352894502,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9925787256802835
+        },
+        "has_punycode": {
+          "mean": 0.0008691582536604934,
+          "std": 0.029468675192322224,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9991308417463395
+        },
+        "uses_http_not_https": {
+          "mean": 0.5212275188874774,
+          "std": 0.4995491892115148,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.4787724811125226
+        },
+        "has_explicit_port": {
+          "mean": 0.00013371665440930667,
+          "std": 0.011562818612502763,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9998662833455907
+        },
+        "suspicious_token_count": {
+          "mean": 0.05910276124891355,
+          "std": 0.2745900393573024,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 6.0
+          },
+          "zero_fraction": 0.9483853713980076
+        },
+        "suspicious_token_ratio": {
+          "mean": 0.007673610092213648,
+          "std": 0.03792884218007548,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.018518518656492233,
+            "p99": 0.20000000298023224,
+            "max": 0.6000000238418579
+          },
+          "zero_fraction": 0.9483853713980076
+        },
+        "repeated_character_run_max": {
+          "mean": 2.3296784114461455,
+          "std": 0.9104210385405204,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 3.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 4.0,
+            "max": 36.0
+          },
+          "zero_fraction": 0.0
+        },
+        "encoded_character_count": {
+          "mean": 0.06645717724142541,
+          "std": 0.8148821994529185,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0,
+            "max": 16.0
+          },
+          "zero_fraction": 0.9850905930333623
+        },
+        "hostname_to_url_length_ratio": {
+          "mean": 0.6491125164807695,
+          "std": 0.20217138702685647,
+          "percentiles": {
+            "min": 0.022883296012878418,
+            "p01": 0.07305935770273209,
+            "p05": 0.20430107414722443,
+            "p10": 0.28970251083374027,
+            "p25": 0.6111111044883728,
+            "p50": 0.7200000286102295,
+            "p75": 0.7777777910232544,
+            "p90": 0.824999988079071,
+            "p95": 0.8510638475418091,
+            "p99": 0.9047619104385376,
+            "max": 0.9345794320106506
+          },
+          "zero_fraction": 0.0
+        },
+        "path_to_url_length_ratio": {
+          "mean": 0.10503257135781231,
+          "std": 0.21037279204887466,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.06719367951154709,
+            "p90": 0.46296295523643494,
+            "p95": 0.6463348627090444,
+            "p99": 0.8301886916160583,
+            "max": 0.9389671087265015
+          },
+          "zero_fraction": 0.7366450491408705
+        },
+        "query_to_url_length_ratio": {
+          "mean": 0.027195191570610143,
+          "std": 0.125171054421176,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.1666666716337204,
+            "p99": 0.7767722606658936,
+            "max": 0.9405797123908997
+          },
+          "zero_fraction": 0.9385571972989236
+        }
+      },
+      "phiusiil_benign": {
+        "url_length": {
+          "mean": 27.27540146343859,
+          "std": 4.864765216084272,
+          "percentiles": {
+            "min": 17.0,
+            "p01": 18.0,
+            "p05": 20.0,
+            "p10": 21.0,
+            "p25": 24.0,
+            "p50": 27.0,
+            "p75": 30.0,
+            "p90": 34.0,
+            "p95": 36.0,
+            "p99": 40.0,
+            "max": 58.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_length": {
+          "mean": 19.27540146343859,
+          "std": 4.864765216084272,
+          "percentiles": {
+            "min": 9.0,
+            "p01": 10.0,
+            "p05": 12.0,
+            "p10": 13.0,
+            "p25": 16.0,
+            "p50": 19.0,
+            "p75": 22.0,
+            "p90": 26.0,
+            "p95": 28.0,
+            "p99": 32.0,
+            "max": 50.0
+          },
+          "zero_fraction": 0.0
+        },
+        "path_length": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "query_length": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "dot_count": {
+          "mean": 2.163777439473555,
+          "std": 0.40758427868357483,
+          "percentiles": {
+            "min": 2.0,
+            "p01": 2.0,
+            "p05": 2.0,
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 4.0,
+            "max": 5.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hyphen_count": {
+          "mean": 0.08431959927319158,
+          "std": 0.3116856228925963,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 4.0
+          },
+          "zero_fraction": 0.9245690713549084
+        },
+        "underscore_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "path_slash_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "digit_count": {
+          "mean": 0.05382311054363306,
+          "std": 0.3620380435816804,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 2.0,
+            "max": 6.0
+          },
+          "zero_fraction": 0.9726464666306537
+        },
+        "at_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "question_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "equals_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "ampersand_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "percent_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "digit_ratio": {
+          "mean": 0.003229014425558741,
+          "std": 0.021886406224219796,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.13333334028720856,
+            "max": 0.4000000059604645
+          },
+          "zero_fraction": 0.9726464666306537
+        },
+        "special_char_ratio": {
+          "mean": 0.12312569589956579,
+          "std": 0.03677973083933527,
+          "percentiles": {
+            "min": 0.03999999910593033,
+            "p01": 0.06451612710952759,
+            "p05": 0.07407407462596893,
+            "p10": 0.07999999821186066,
+            "p25": 0.095238097012043,
+            "p50": 0.11764705926179886,
+            "p75": 0.1428571492433548,
+            "p90": 0.1764705926179886,
+            "p95": 0.20000000298023224,
+            "p99": 0.2222222238779068,
+            "max": 0.3333333432674408
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_dot_count": {
+          "mean": 2.163777439473555,
+          "std": 0.40758427868357483,
+          "percentiles": {
+            "min": 2.0,
+            "p01": 2.0,
+            "p05": 2.0,
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 4.0,
+            "max": 5.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_hyphen_count": {
+          "mean": 0.08431959927319158,
+          "std": 0.3116856228925963,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 4.0
+          },
+          "zero_fraction": 0.9245690713549084
+        },
+        "hostname_digit_count": {
+          "mean": 0.05382311054363306,
+          "std": 0.3620380435816804,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 2.0,
+            "max": 6.0
+          },
+          "zero_fraction": 0.9726464666306537
+        },
+        "subdomain_depth": {
+          "mean": 1.163777439473555,
+          "std": 0.40758427868357483,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 2.0,
+            "p99": 3.0,
+            "max": 4.0
+          },
+          "zero_fraction": 0.0
+        },
+        "path_depth": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "query_parameter_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "url_entropy": {
+          "mean": 3.3769372790570356,
+          "std": 0.3209185638689818,
+          "percentiles": {
+            "min": 1.9609640836715698,
+            "p01": 2.4591479301452637,
+            "p05": 2.8150722980499268,
+            "p10": 2.950212001800537,
+            "p25": 3.1820058822631836,
+            "p50": 3.4273335933685303,
+            "p75": 3.605388641357422,
+            "p90": 3.7622673511505127,
+            "p95": 3.843139171600342,
+            "p99": 3.9582290649414062,
+            "max": 4.3082709312438965
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_entropy": {
+          "mean": 3.3769372790570356,
+          "std": 0.3209185638689818,
+          "percentiles": {
+            "min": 1.9609640836715698,
+            "p01": 2.4591479301452637,
+            "p05": 2.8150722980499268,
+            "p10": 2.950212001800537,
+            "p25": 3.1820058822631836,
+            "p50": 3.4273335933685303,
+            "p75": 3.605388641357422,
+            "p90": 3.7622673511505127,
+            "p95": 3.843139171600342,
+            "p99": 3.9582290649414062,
+            "max": 4.3082709312438965
+          },
+          "zero_fraction": 0.0
+        },
+        "max_token_length": {
+          "mean": 10.481215930854981,
+          "std": 4.747566572046769,
+          "percentiles": {
+            "min": 3.0,
+            "p01": 3.0,
+            "p05": 4.0,
+            "p10": 5.0,
+            "p25": 7.0,
+            "p50": 10.0,
+            "p75": 13.0,
+            "p90": 17.0,
+            "p95": 19.0,
+            "p99": 23.0,
+            "max": 42.0
+          },
+          "zero_fraction": 0.0
+        },
+        "average_token_length": {
+          "mean": 5.332807403606463,
+          "std": 1.6322144569969677,
+          "percentiles": {
+            "min": 1.600000023841858,
+            "p01": 2.6666667461395264,
+            "p05": 3.0,
+            "p10": 3.3333332538604736,
+            "p25": 4.0,
+            "p50": 5.25,
+            "p75": 6.333333492279053,
+            "p90": 7.666666507720947,
+            "p95": 8.333333015441895,
+            "p99": 9.666666984558105,
+            "max": 16.0
+          },
+          "zero_fraction": 0.0
+        },
+        "has_ip_hostname": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "has_punycode": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "uses_http_not_https": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "has_explicit_port": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "suspicious_token_count": {
+          "mean": 0.0003928694200265187,
+          "std": 0.019817039981927846,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9996071305799735
+        },
+        "suspicious_token_ratio": {
+          "mean": 0.00010558365838839007,
+          "std": 0.005430928427421561,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.3333333432674408
+          },
+          "zero_fraction": 0.9996071305799735
+        },
+        "repeated_character_run_max": {
+          "mean": 3.000049108677503,
+          "std": 0.00700758630636175,
+          "percentiles": {
+            "min": 3.0,
+            "p01": 3.0,
+            "p05": 3.0,
+            "p10": 3.0,
+            "p25": 3.0,
+            "p50": 3.0,
+            "p75": 3.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 3.0,
+            "max": 4.0
+          },
+          "zero_fraction": 0.0
+        },
+        "encoded_character_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "hostname_to_url_length_ratio": {
+          "mean": 0.6974543738808923,
+          "std": 0.053190166438049954,
+          "percentiles": {
+            "min": 0.529411792755127,
+            "p01": 0.5555555820465088,
+            "p05": 0.6000000238418579,
+            "p10": 0.6190476417541504,
+            "p25": 0.6666666865348816,
+            "p50": 0.7037037014961243,
+            "p75": 0.7333333492279053,
+            "p90": 0.7647058963775635,
+            "p95": 0.7777777910232544,
+            "p99": 0.800000011920929,
+            "max": 0.8620689511299133
+          },
+          "zero_fraction": 0.0
+        },
+        "path_to_url_length_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "query_to_url_length_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        }
+      },
+      "phishtank_phishing": {
+        "url_length": {
+          "mean": 49.18968898851219,
+          "std": 60.23895456215844,
+          "percentiles": {
+            "min": 15.0,
+            "p01": 20.0,
+            "p05": 24.0,
+            "p10": 26.0,
+            "p25": 30.0,
+            "p50": 36.0,
+            "p75": 47.0,
+            "p90": 82.0,
+            "p95": 120.0,
+            "p99": 212.0,
+            "max": 3654.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_length": {
+          "mean": 25.736714299056693,
+          "std": 11.320767778557062,
+          "percentiles": {
+            "min": 5.0,
+            "p01": 9.0,
+            "p05": 11.0,
+            "p10": 14.600000000000136,
+            "p25": 18.0,
+            "p50": 24.0,
+            "p75": 31.0,
+            "p90": 40.0,
+            "p95": 43.0,
+            "p99": 74.0,
+            "max": 109.0
+          },
+          "zero_fraction": 0.0
+        },
+        "path_length": {
+          "mean": 8.168768095638367,
+          "std": 20.661001905149462,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 7.0,
+            "p90": 26.0,
+            "p95": 51.0,
+            "p99": 83.94000000000051,
+            "max": 487.0
+          },
+          "zero_fraction": 0.7068273092369478
+        },
+        "query_length": {
+          "mean": 7.265900812552536,
+          "std": 53.45817436207101,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 3.0,
+            "p95": 36.0,
+            "p99": 128.0,
+            "max": 3624.0
+          },
+          "zero_fraction": 0.8981974409264967
+        },
+        "dot_count": {
+          "mean": 2.094984589520874,
+          "std": 0.7313191817733942,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 5.0,
+            "max": 10.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hyphen_count": {
+          "mean": 0.903707854674512,
+          "std": 1.6698034215798725,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 3.0,
+            "p95": 4.0,
+            "p99": 9.0,
+            "max": 33.0
+          },
+          "zero_fraction": 0.5861585878397311
+        },
+        "underscore_count": {
+          "mean": 0.0971327169141683,
+          "std": 0.7512625638509872,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 3.0,
+            "max": 22.0
+          },
+          "zero_fraction": 0.970393200709816
+        },
+        "path_slash_count": {
+          "mean": 0.6464929485383394,
+          "std": 1.2383378008577144,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 3.0,
+            "p95": 4.0,
+            "p99": 4.0,
+            "max": 10.0
+          },
+          "zero_fraction": 0.7068273092369478
+        },
+        "digit_count": {
+          "mean": 4.875875595404875,
+          "std": 12.696440157193656,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 1.0,
+            "p75": 6.0,
+            "p90": 14.399999999999636,
+            "p95": 20.0,
+            "p99": 46.0,
+            "max": 643.0
+          },
+          "zero_fraction": 0.4950032688895115
+        },
+        "at_count": {
+          "mean": 0.004202857943401513,
+          "std": 0.06469307481105764,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9957971420565985
+        },
+        "question_count": {
+          "mean": 0.10329690856449052,
+          "std": 0.3101221328551131,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 3.0
+          },
+          "zero_fraction": 0.8981974409264967
+        },
+        "equals_count": {
+          "mean": 0.21341178668161015,
+          "std": 0.7787546286165609,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 2.0,
+            "p99": 3.0,
+            "max": 18.0
+          },
+          "zero_fraction": 0.9015597272812179
+        },
+        "ampersand_count": {
+          "mean": 0.11254319603997386,
+          "std": 0.5478321429574641,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 2.0,
+            "max": 17.0
+          },
+          "zero_fraction": 0.9287382086485477
+        },
+        "percent_count": {
+          "mean": 0.07434388717661343,
+          "std": 1.2525801247348867,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0,
+            "max": 48.0
+          },
+          "zero_fraction": 0.9892593630335295
+        },
+        "digit_ratio": {
+          "mean": 0.0870445077703728,
+          "std": 0.12359789397104888,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.021739130839705467,
+            "p75": 0.1428571492433548,
+            "p90": 0.260869562625885,
+            "p95": 0.35840607583522766,
+            "p99": 0.5,
+            "max": 0.800000011920929
+          },
+          "zero_fraction": 0.4950032688895115
+        },
+        "special_char_ratio": {
+          "mean": 0.10670429963268499,
+          "std": 0.037513502697775626,
+          "percentiles": {
+            "min": 0.010582010261714458,
+            "p01": 0.03703703731298447,
+            "p05": 0.05263157933950424,
+            "p10": 0.0625,
+            "p25": 0.07999999821186066,
+            "p50": 0.1034482792019844,
+            "p75": 0.12962962687015533,
+            "p90": 0.1538461595773697,
+            "p95": 0.17391304671764374,
+            "p99": 0.21045287758112016,
+            "max": 0.3764705955982208
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_dot_count": {
+          "mean": 1.8935275987671616,
+          "std": 0.41976718415641745,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 2.0,
+            "p95": 2.0,
+            "p99": 3.0,
+            "max": 8.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_hyphen_count": {
+          "mean": 0.5662650602409639,
+          "std": 1.0349155723416856,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 3.0,
+            "p99": 4.0,
+            "max": 9.0
+          },
+          "zero_fraction": 0.6732978425329224
+        },
+        "hostname_digit_count": {
+          "mean": 2.290744372840198,
+          "std": 4.553080491288518,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 3.0,
+            "p90": 7.0,
+            "p95": 11.0,
+            "p99": 23.0,
+            "max": 44.0
+          },
+          "zero_fraction": 0.6231437377416643
+        },
+        "subdomain_depth": {
+          "mean": 0.8931540113944149,
+          "std": 0.4196722481148704,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 2.0,
+            "max": 7.0
+          },
+          "zero_fraction": 0.14046885215279722
+        },
+        "path_depth": {
+          "mean": 0.6113757355001401,
+          "std": 1.1954716102516718,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 4.0,
+            "p99": 4.0,
+            "max": 10.0
+          },
+          "zero_fraction": 0.7070141029233212
+        },
+        "query_parameter_count": {
+          "mean": 0.21397216774073036,
+          "std": 0.7697943456621575,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 1.0,
+            "p95": 2.0,
+            "p99": 3.0,
+            "max": 18.0
+          },
+          "zero_fraction": 0.8981974409264967
+        },
+        "url_entropy": {
+          "mean": 4.016682911600577,
+          "std": 0.5121269267839426,
+          "percentiles": {
+            "min": 1.7905299663543701,
+            "p01": 3.0709454679489134,
+            "p05": 3.3735573291778564,
+            "p10": 3.499227523803711,
+            "p25": 3.697845935821533,
+            "p50": 3.914182186126709,
+            "p75": 4.209867000579834,
+            "p90": 4.721343898773194,
+            "p95": 5.128690576553344,
+            "p99": 5.518119812011719,
+            "max": 5.983701229095459
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_entropy": {
+          "mean": 3.720111372847845,
+          "std": 0.3877907916412251,
+          "percentiles": {
+            "min": 1.7905299663543701,
+            "p01": 2.8073549270629883,
+            "p05": 3.1219279766082764,
+            "p10": 3.1395721435546875,
+            "p25": 3.4713544845581055,
+            "p50": 3.754441738128662,
+            "p75": 3.979097843170166,
+            "p90": 4.175735950469971,
+            "p95": 4.307606935501099,
+            "p99": 4.629758358001709,
+            "max": 4.882922172546387
+          },
+          "zero_fraction": 0.0
+        },
+        "max_token_length": {
+          "mean": 16.19790791071262,
+          "std": 32.29100258239065,
+          "percentiles": {
+            "min": 3.0,
+            "p01": 5.0,
+            "p05": 6.0,
+            "p10": 6.0,
+            "p25": 8.0,
+            "p50": 12.0,
+            "p75": 17.0,
+            "p90": 26.0,
+            "p95": 32.0,
+            "p99": 61.94000000000051,
+            "max": 1723.0
+          },
+          "zero_fraction": 0.0
+        },
+        "average_token_length": {
+          "mean": 7.151460588128669,
+          "std": 3.3878850894818866,
+          "percentiles": {
+            "min": 2.200000047683716,
+            "p01": 3.3333332538604736,
+            "p05": 4.0,
+            "p10": 4.400000095367432,
+            "p25": 5.333333492279053,
+            "p50": 6.5,
+            "p75": 8.0,
+            "p90": 10.0,
+            "p95": 12.0,
+            "p99": 18.82333389282235,
+            "max": 88.0
+          },
+          "zero_fraction": 0.0
+        },
+        "has_ip_hostname": {
+          "mean": 0.0001867936863734006,
+          "std": 0.01366597213856854,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9998132063136266
+        },
+        "has_punycode": {
+          "mean": 0.0049500326888951155,
+          "std": 0.070182119270324,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9950499673111048
+        },
+        "uses_http_not_https": {
+          "mean": 0.08919398524329877,
+          "std": 0.2850235397992892,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9108060147567012
+        },
+        "has_explicit_port": {
+          "mean": 9.33968431867003e-05,
+          "std": 0.009663752905387384,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9999066031568133
+        },
+        "suspicious_token_count": {
+          "mean": 0.05519753432333987,
+          "std": 0.2579416220362961,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0,
+            "max": 3.0
+          },
+          "zero_fraction": 0.9516204352292893
+        },
+        "suspicious_token_ratio": {
+          "mean": 0.007952519353335451,
+          "std": 0.040341992300340274,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.25,
+            "max": 0.5
+          },
+          "zero_fraction": 0.9516204352292893
+        },
+        "repeated_character_run_max": {
+          "mean": 2.0172784159895394,
+          "std": 0.841607572208323,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 3.0,
+            "p95": 3.0,
+            "p99": 4.0,
+            "max": 41.0
+          },
+          "zero_fraction": 0.0
+        },
+        "encoded_character_count": {
+          "mean": 0.07434388717661343,
+          "std": 1.2525801247348867,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0,
+            "max": 48.0
+          },
+          "zero_fraction": 0.9892593630335295
+        },
+        "hostname_to_url_length_ratio": {
+          "mean": 0.6401098055220391,
+          "std": 0.21924602905831553,
+          "percentiles": {
+            "min": 0.002463054144755006,
+            "p01": 0.08971225067973138,
+            "p05": 0.1307780325412751,
+            "p10": 0.25,
+            "p25": 0.5714285969734192,
+            "p50": 0.7333333492279053,
+            "p75": 0.7837837934494019,
+            "p90": 0.8260869383811951,
+            "p95": 0.8461538553237915,
+            "p99": 0.9024389982223511,
+            "max": 0.9200000166893005
+          },
+          "zero_fraction": 0.0
+        },
+        "path_to_url_length_ratio": {
+          "mean": 0.10487909977544112,
+          "std": 0.18780545108891844,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.17241379618644714,
+            "p90": 0.4444444477558136,
+            "p95": 0.5174531042575833,
+            "p99": 0.670852714776993,
+            "max": 0.9586614370346069
+          },
+          "zero_fraction": 0.7068273092369478
+        },
+        "query_to_url_length_ratio": {
+          "mean": 0.04252449069038191,
+          "std": 0.14272866423807198,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.05524974614381772,
+            "p95": 0.36090224981307983,
+            "p99": 0.7724137902259827,
+            "max": 0.9917898178100586
+          },
+          "zero_fraction": 0.8981974409264967
+        }
+      },
+      "tranco_benign_proxy": {
+        "url_length": {
+          "mean": 20.543974376084346,
+          "std": 3.8976078111173984,
+          "percentiles": {
+            "min": 12.0,
+            "p01": 14.0,
+            "p05": 15.0,
+            "p10": 16.0,
+            "p25": 18.0,
+            "p50": 20.0,
+            "p75": 23.0,
+            "p90": 26.0,
+            "p95": 28.0,
+            "p99": 32.0,
+            "max": 61.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_length": {
+          "mean": 12.543974376084345,
+          "std": 3.897607811117399,
+          "percentiles": {
+            "min": 4.0,
+            "p01": 6.0,
+            "p05": 7.0,
+            "p10": 8.0,
+            "p25": 10.0,
+            "p50": 12.0,
+            "p75": 15.0,
+            "p90": 18.0,
+            "p95": 20.0,
+            "p99": 24.0,
+            "max": 53.0
+          },
+          "zero_fraction": 0.0
+        },
+        "path_length": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "query_length": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "dot_count": {
+          "mean": 1.1013612705191511,
+          "std": 0.30619654021328085,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.5,
+            "p95": 2.0,
+            "p99": 2.0,
+            "max": 3.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hyphen_count": {
+          "mean": 0.09422127318830908,
+          "std": 0.335910629540323,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 7.0
+          },
+          "zero_fraction": 0.9159882557053249
+        },
+        "underscore_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "path_slash_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "digit_count": {
+          "mean": 0.1760976911784332,
+          "std": 0.7221994277283744,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 2.0,
+            "p99": 3.0,
+            "max": 22.0
+          },
+          "zero_fraction": 0.9192579741091685
+        },
+        "at_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "question_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "equals_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "ampersand_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "percent_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "digit_ratio": {
+          "mean": 0.015343688502231603,
+          "std": 0.061592230117712206,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.13333334028720856,
+            "p99": 0.3333333432674408,
+            "max": 0.692307710647583
+          },
+          "zero_fraction": 0.9192579741091685
+        },
+        "special_char_ratio": {
+          "mean": 0.10183513939818652,
+          "std": 0.03921197607751684,
+          "percentiles": {
+            "min": 0.01886792480945587,
+            "p01": 0.04545454680919647,
+            "p05": 0.05263157933950424,
+            "p10": 0.0625,
+            "p25": 0.0714285746216774,
+            "p50": 0.09090909361839294,
+            "p75": 0.125,
+            "p90": 0.1666666716337204,
+            "p95": 0.1818181872367859,
+            "p99": 0.2222222238779068,
+            "max": 0.3636363744735718
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_dot_count": {
+          "mean": 1.1013612705191511,
+          "std": 0.30619654021328085,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.5,
+            "p95": 2.0,
+            "p99": 2.0,
+            "max": 3.0
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_hyphen_count": {
+          "mean": 0.09422127318830908,
+          "std": 0.335910629540323,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 7.0
+          },
+          "zero_fraction": 0.9159882557053249
+        },
+        "hostname_digit_count": {
+          "mean": 0.1760976911784332,
+          "std": 0.7221994277283744,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 2.0,
+            "p99": 3.0,
+            "max": 22.0
+          },
+          "zero_fraction": 0.9192579741091685
+        },
+        "subdomain_depth": {
+          "mean": 0.10136127051915121,
+          "std": 0.30619654021328085,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.5,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 2.0
+          },
+          "zero_fraction": 0.8999733084211932
+        },
+        "path_depth": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "query_parameter_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "url_entropy": {
+          "mean": 3.1525231916246117,
+          "std": 0.352075261562265,
+          "percentiles": {
+            "min": 1.4591479301452637,
+            "p01": 2.247888958454132,
+            "p05": 2.5216405391693115,
+            "p10": 2.721928119659424,
+            "p25": 2.9219281673431396,
+            "p50": 3.1820058822631836,
+            "p75": 3.392747402191162,
+            "p90": 3.572469472885132,
+            "p95": 3.6644978523254395,
+            "p99": 3.8365917205810547,
+            "max": 4.27441930770874
+          },
+          "zero_fraction": 0.0
+        },
+        "hostname_entropy": {
+          "mean": 3.1525231916246117,
+          "std": 0.352075261562265,
+          "percentiles": {
+            "min": 1.4591479301452637,
+            "p01": 2.247888958454132,
+            "p05": 2.5216405391693115,
+            "p10": 2.721928119659424,
+            "p25": 2.9219281673431396,
+            "p50": 3.1820058822631836,
+            "p75": 3.392747402191162,
+            "p90": 3.572469472885132,
+            "p95": 3.6644978523254395,
+            "p99": 3.8365917205810547,
+            "max": 4.27441930770874
+          },
+          "zero_fraction": 0.0
+        },
+        "max_token_length": {
+          "mean": 8.05872147337515,
+          "std": 3.5853804488497616,
+          "percentiles": {
+            "min": 2.0,
+            "p01": 3.0,
+            "p05": 3.0,
+            "p10": 4.0,
+            "p25": 6.0,
+            "p50": 8.0,
+            "p75": 10.0,
+            "p90": 13.0,
+            "p95": 15.0,
+            "p99": 19.0,
+            "max": 46.0
+          },
+          "zero_fraction": 0.0
+        },
+        "average_token_length": {
+          "mean": 5.287470530034957,
+          "std": 1.8708113063190173,
+          "percentiles": {
+            "min": 1.3333333730697632,
+            "p01": 2.3333332538604736,
+            "p05": 2.6666667461395264,
+            "p10": 3.0,
+            "p25": 4.0,
+            "p50": 5.0,
+            "p75": 6.5,
+            "p90": 7.5,
+            "p95": 9.0,
+            "p99": 10.5,
+            "max": 26.0
+          },
+          "zero_fraction": 0.0
+        },
+        "has_ip_hostname": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "has_punycode": {
+          "mean": 0.0013345789403443214,
+          "std": 0.03650750387791955,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9986654210596557
+        },
+        "uses_http_not_https": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "has_explicit_port": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "suspicious_token_count": {
+          "mean": 0.001000934205258241,
+          "std": 0.03162170672141187,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "zero_fraction": 0.9989990657947417
+        },
+        "suspicious_token_ratio": {
+          "mean": 0.00036144846831306064,
+          "std": 0.01176539853528064,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.5
+          },
+          "zero_fraction": 0.9989990657947417
+        },
+        "repeated_character_run_max": {
+          "mean": 1.2067930068063526,
+          "std": 0.4307161247061503,
+          "percentiles": {
+            "min": 1.0,
+            "p01": 1.0,
+            "p05": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 2.0,
+            "p95": 2.0,
+            "p99": 2.0,
+            "max": 5.0
+          },
+          "zero_fraction": 0.0
+        },
+        "encoded_character_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "hostname_to_url_length_ratio": {
+          "mean": 0.5973153967720063,
+          "std": 0.07257007054868439,
+          "percentiles": {
+            "min": 0.3333333432674408,
+            "p01": 0.4285714328289032,
+            "p05": 0.46666666865348816,
+            "p10": 0.5,
+            "p25": 0.5555555820465088,
+            "p50": 0.6000000238418579,
+            "p75": 0.6521739363670349,
+            "p90": 0.692307710647583,
+            "p95": 0.7142857313156128,
+            "p99": 0.75,
+            "max": 0.868852436542511
+          },
+          "zero_fraction": 0.0
+        },
+        "path_to_url_length_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        },
+        "query_to_url_length_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "percentiles": {
+            "min": 0.0,
+            "p01": 0.0,
+            "p05": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "zero_fraction": 1.0
+        }
+      }
+    }
+  },
+  "reference": {
+    "pooled_at_0_5": {
+      "threshold": 0.5,
+      "precision": 0.9827831820586919,
+      "recall": 0.9469019607843138,
+      "f1": 0.9645089776108969,
+      "roc_auc": 0.9898922857136426,
+      "pr_auc": 0.9908458704682253,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.012138429752066115,
+      "false_negative_rate": 0.053098039215686274,
+      "confusion_matrix": [
+        [
+          34425,
+          423
+        ],
+        [
+          1354,
+          24146
+        ]
+      ],
+      "brier_score": 0.02361450509786031
+    },
+    "per_source": {
+      "phiusiil_phishing": {
+        "count": 14288,
+        "score_percentiles": {
+          "min": 3.581272612635263e-05,
+          "p01": 0.03459826420029842,
+          "p05": 0.5063283551999874,
+          "p10": 0.9483618747886905,
+          "p25": 0.9998319000985263,
+          "p50": 0.9999832223792888,
+          "p75": 0.9999999665718187,
+          "p90": 0.9999999999999998,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.9503779395296752,
+        "recall_at_0_5": 0.9503779395296752,
+        "FPR_at_0_5": null,
+        "brier": 0.03653582724039503,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "phiusiil_benign": {
+        "count": 20116,
+        "score_percentiles": {
+          "min": 0.0011962999275532016,
+          "p01": 0.0035989916522043094,
+          "p05": 0.006157163812466899,
+          "p10": 0.008040206184712163,
+          "p25": 0.014019729472411736,
+          "p50": 0.025260274219999573,
+          "p75": 0.04369114843507923,
+          "p90": 0.07980538115617013,
+          "p95": 0.13796483138917376,
+          "p99": 0.48189058684381153,
+          "max": 0.9987064254840938
+        },
+        "raw_binary_at_0_5_positive_rate": 0.008848677669516802,
+        "recall_at_0_5": null,
+        "FPR_at_0_5": 0.008848677669516802,
+        "brier": 0.008931353582677388,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "phishtank_phishing": {
+        "count": 11466,
+        "score_percentiles": {
+          "min": 8.04155007831318e-16,
+          "p01": 0.041527549529908406,
+          "p05": 0.36975481041207087,
+          "p10": 0.905944519121229,
+          "p25": 0.9997325595623734,
+          "p50": 0.9999081493102733,
+          "p75": 0.9999999993508488,
+          "p90": 0.9999999999999984,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.9396476539333682,
+        "recall_at_0_5": 0.9396476539333682,
+        "FPR_at_0_5": null,
+        "brier": 0.044221651203815486,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "tranco_benign_proxy": {
+        "count": 14734,
+        "score_percentiles": {
+          "min": 8.440314531410397e-06,
+          "p01": 0.0008701285411510004,
+          "p05": 0.002482495212839551,
+          "p10": 0.003974310428964589,
+          "p25": 0.00960096555629945,
+          "p50": 0.025317348782522012,
+          "p75": 0.06918603192821726,
+          "p90": 0.15807872368736753,
+          "p95": 0.2576835920868046,
+          "p99": 0.6130777514387045,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.01662820686846749,
+        "recall_at_0_5": null,
+        "FPR_at_0_5": null,
+        "brier": 0.01689845694928583,
+        "escalation_rate": null,
+        "high_alert_rate": null,
+        "bands": null,
+        "label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign ground truth"
+      }
+    },
+    "medium_threshold": null,
+    "high_threshold": null,
+    "reliability": {
+      "ece_10_equal_width": 0.008769540542029013,
+      "bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 31185,
+          "mean_score": 0.027941383697891866,
+          "observed_phishing_fraction": 0.016001282667949333
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 2737,
+          "mean_score": 0.13794474921616223,
+          "observed_phishing_fraction": 0.11874314943368652
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 960,
+          "mean_score": 0.2425459570260889,
+          "observed_phishing_fraction": 0.19375
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 519,
+          "mean_score": 0.3473326096842093,
+          "observed_phishing_fraction": 0.3217726396917148
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 378,
+          "mean_score": 0.448354752602441,
+          "observed_phishing_fraction": 0.46825396825396826
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 273,
+          "mean_score": 0.5482578842134789,
+          "observed_phishing_fraction": 0.48717948717948717
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 261,
+          "mean_score": 0.6541139098462808,
+          "observed_phishing_fraction": 0.6551724137931034
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 310,
+          "mean_score": 0.7525287139307174,
+          "observed_phishing_fraction": 0.7322580645161291
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 379,
+          "mean_score": 0.8483221396463209,
+          "observed_phishing_fraction": 0.8443271767810027
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 23346,
+          "mean_score": 0.9973041594896485,
+          "observed_phishing_fraction": 0.9978154716011308
+        }
+      ],
+      "saturation_fraction": 0.15437131305097104,
+      "exact_zero_count": 0,
+      "exact_one_count": 2425
+    },
+    "diagnostic_non_deployment_routing": {
+      "phiusiil_phishing": {
+        "count": 14288,
+        "score_percentiles": {
+          "min": 3.581272612635263e-05,
+          "p01": 0.03459826420029842,
+          "p05": 0.5063283551999874,
+          "p10": 0.9483618747886905,
+          "p25": 0.9998319000985263,
+          "p50": 0.9999832223792888,
+          "p75": 0.9999999665718187,
+          "p90": 0.9999999999999998,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.9503779395296752,
+        "recall_at_0_5": 0.9503779395296752,
+        "FPR_at_0_5": null,
+        "brier": 0.03653582724039503,
+        "escalation_rate": 0.973614221724524,
+        "high_alert_rate": 0.9392497200447928,
+        "bands": {
+          "LOW": 377,
+          "MEDIUM": 491,
+          "HIGH": 13420
+        },
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "phiusiil_benign": {
+        "count": 20116,
+        "score_percentiles": {
+          "min": 0.0011962999275532016,
+          "p01": 0.0035989916522043094,
+          "p05": 0.006157163812466899,
+          "p10": 0.008040206184712163,
+          "p25": 0.014019729472411736,
+          "p50": 0.025260274219999573,
+          "p75": 0.04369114843507923,
+          "p90": 0.07980538115617013,
+          "p95": 0.13796483138917376,
+          "p99": 0.48189058684381153,
+          "max": 0.9987064254840938
+        },
+        "raw_binary_at_0_5_positive_rate": 0.008848677669516802,
+        "recall_at_0_5": null,
+        "FPR_at_0_5": 0.008848677669516802,
+        "brier": 0.008931353582677388,
+        "escalation_rate": 0.038874527739113145,
+        "high_alert_rate": 0.0041757804732551205,
+        "bands": {
+          "LOW": 19334,
+          "MEDIUM": 698,
+          "HIGH": 84
+        },
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "phishtank_phishing": {
+        "count": 11466,
+        "score_percentiles": {
+          "min": 8.04155007831318e-16,
+          "p01": 0.041527549529908406,
+          "p05": 0.36975481041207087,
+          "p10": 0.905944519121229,
+          "p25": 0.9997325595623734,
+          "p50": 0.9999081493102733,
+          "p75": 0.9999999993508488,
+          "p90": 0.9999999999999984,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.9396476539333682,
+        "recall_at_0_5": 0.9396476539333682,
+        "FPR_at_0_5": null,
+        "brier": 0.044221651203815486,
+        "escalation_rate": 0.9658119658119658,
+        "high_alert_rate": 0.9285714285714286,
+        "bands": {
+          "LOW": 392,
+          "MEDIUM": 427,
+          "HIGH": 10647
+        },
+        "label_semantics": "SOURCE_PROVIDED_LABEL"
+      },
+      "tranco_benign_proxy": {
+        "count": 14734,
+        "score_percentiles": {
+          "min": 8.440314531410397e-06,
+          "p01": 0.0008701285411510004,
+          "p05": 0.002482495212839551,
+          "p10": 0.003974310428964589,
+          "p25": 0.00960096555629945,
+          "p50": 0.025317348782522012,
+          "p75": 0.06918603192821726,
+          "p90": 0.15807872368736753,
+          "p95": 0.2576835920868046,
+          "p99": 0.6130777514387045,
+          "max": 1.0
+        },
+        "raw_binary_at_0_5_positive_rate": 0.01662820686846749,
+        "recall_at_0_5": null,
+        "FPR_at_0_5": null,
+        "brier": 0.01689845694928583,
+        "escalation_rate": 0.08605945432333378,
+        "high_alert_rate": 0.007805076693362291,
+        "bands": {
+          "LOW": 13466,
+          "MEDIUM": 1153,
+          "HIGH": 115
+        },
+        "label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign ground truth"
+      }
+    },
+    "evaluation_count": 1
+  },
+  "invariance": {
+    "domains": 1000,
+    "fixture_count": 4000,
+    "disagreements": {},
+    "maximum_probability_delta": 0.0,
+    "pass": true,
+    "fixtures_unlabelled_never_used_for_fitting": true
+  },
+  "preserved": true,
+  "onnx": {
+    "exported": false,
+    "path": null,
+    "maximum_probability_delta": null,
+    "routing_disagreements": null
+  }
+}

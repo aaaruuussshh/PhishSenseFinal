@@ -1,0 +1,26 @@
+{
+  "roles": {
+    "calibration_fit": {
+      "count": 30344,
+      "domains": 21851,
+      "source_census": {
+        "phiusiil_phishing": 6945,
+        "phiusiil_benign": 9629,
+        "phishtank_phishing": 6736,
+        "tranco_benign_proxy": 7156
+      }
+    },
+    "decision": {
+      "count": 30344,
+      "domains": 24600,
+      "source_census": {
+        "phiusiil_phishing": 8012,
+        "phiusiil_benign": 10734,
+        "phishtank_phishing": 3971,
+        "tranco_benign_proxy": 7830
+      }
+    }
+  },
+  "domain_overlap": 0,
+  "seed": 43
+}

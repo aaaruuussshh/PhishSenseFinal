@@ -1,0 +1,222 @@
+{
+  "pooled_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.9815454656314784,
+    "recall": 0.9469411764705883,
+    "f1": 0.9639328556316241,
+    "roc_auc": 0.9898842193098543,
+    "pr_auc": 0.9908962564298989,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.013028007346189164,
+    "false_negative_rate": 0.05305882352941176,
+    "confusion_matrix": [
+      [
+        34394,
+        454
+      ],
+      [
+        1353,
+        24147
+      ]
+    ],
+    "brier_score": 0.023738668768031504
+  },
+  "per_source": {
+    "phiusiil_phishing": {
+      "count": 14288,
+      "score_percentiles": {
+        "min": 3.384504933065988e-08,
+        "p01": 0.03433572538519031,
+        "p05": 0.4929370497904919,
+        "p10": 0.9529189453796918,
+        "p25": 0.9999950826477355,
+        "p50": 0.9999994232602065,
+        "p75": 0.9999999989074146,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "raw_binary_at_0_5_positive_rate": 0.9496080627099664,
+      "recall_at_0_5": 0.9496080627099664,
+      "FPR_at_0_5": null,
+      "brier": 0.03698270870597814,
+      "escalation_rate": 0.9741741321388577,
+      "high_alert_rate": 0.9388997760358343,
+      "bands": {
+        "LOW": 369,
+        "MEDIUM": 504,
+        "HIGH": 13415
+      },
+      "label_semantics": "SOURCE_PROVIDED_LABEL"
+    },
+    "phiusiil_benign": {
+      "count": 20116,
+      "score_percentiles": {
+        "min": 0.0012950109429434515,
+        "p01": 0.0036091072818361146,
+        "p05": 0.006373017974582789,
+        "p10": 0.008253541933589808,
+        "p25": 0.014330155924475469,
+        "p50": 0.025109635257223397,
+        "p75": 0.04281788601605772,
+        "p90": 0.07673995579102218,
+        "p95": 0.13742842745817818,
+        "p99": 0.4926764946437619,
+        "max": 0.9974488813138013
+      },
+      "raw_binary_at_0_5_positive_rate": 0.00994233446013124,
+      "recall_at_0_5": null,
+      "FPR_at_0_5": 0.00994233446013124,
+      "brier": 0.00906488915020198,
+      "escalation_rate": 0.041210976337243986,
+      "high_alert_rate": 0.004275203817856433,
+      "bands": {
+        "LOW": 19287,
+        "MEDIUM": 743,
+        "HIGH": 86
+      },
+      "label_semantics": "SOURCE_PROVIDED_LABEL"
+    },
+    "phishtank_phishing": {
+      "count": 11466,
+      "score_percentiles": {
+        "min": 0.00021121568515667248,
+        "p01": 0.040414269556336646,
+        "p05": 0.3832307658454428,
+        "p10": 0.9147424382974514,
+        "p25": 0.9999397257360313,
+        "p50": 0.9999721860071523,
+        "p75": 0.9999999999884082,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "raw_binary_at_0_5_positive_rate": 0.9406942264085121,
+      "recall_at_0_5": 0.9406942264085121,
+      "FPR_at_0_5": null,
+      "brier": 0.0437134018236575,
+      "escalation_rate": 0.9669457526600383,
+      "high_alert_rate": 0.9303157160300017,
+      "bands": {
+        "LOW": 379,
+        "MEDIUM": 420,
+        "HIGH": 10667
+      },
+      "label_semantics": "SOURCE_PROVIDED_LABEL"
+    },
+    "tranco_benign_proxy": {
+      "count": 14734,
+      "score_percentiles": {
+        "min": 1.5608308714259926e-05,
+        "p01": 0.0008555411583362835,
+        "p05": 0.002288304331053918,
+        "p10": 0.0035166874089778617,
+        "p25": 0.009193222800048167,
+        "p50": 0.024257724926605263,
+        "p75": 0.06679861522186126,
+        "p90": 0.15347576717874806,
+        "p95": 0.25662632415482434,
+        "p99": 0.6415279333119552,
+        "max": 1.0
+      },
+      "raw_binary_at_0_5_positive_rate": 0.017239038957513234,
+      "recall_at_0_5": null,
+      "FPR_at_0_5": null,
+      "brier": 0.01719349820232299,
+      "escalation_rate": 0.09352517985611511,
+      "high_alert_rate": 0.008076557621827067,
+      "bands": {
+        "LOW": 13356,
+        "MEDIUM": 1259,
+        "HIGH": 119
+      },
+      "label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign ground truth"
+    }
+  },
+  "medium_threshold": 0.1629,
+  "high_threshold": 0.6888,
+  "reliability": {
+    "ece_10_equal_width": 0.008691352078457991,
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 31338,
+        "mean_score": 0.027604769781633506,
+        "observed_phishing_fraction": 0.015986980662454527
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 2605,
+        "mean_score": 0.13833991177741425,
+        "observed_phishing_fraction": 0.12744721689059502
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 950,
+        "mean_score": 0.24426711691986594,
+        "observed_phishing_fraction": 0.19263157894736843
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 492,
+        "mean_score": 0.35167914560182584,
+        "observed_phishing_fraction": 0.3313008130081301
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 362,
+        "mean_score": 0.4451546068180316,
+        "observed_phishing_fraction": 0.48066298342541436
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 285,
+        "mean_score": 0.5454024701473179,
+        "observed_phishing_fraction": 0.45964912280701753
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 254,
+        "mean_score": 0.6523477771856327,
+        "observed_phishing_fraction": 0.5905511811023622
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 303,
+        "mean_score": 0.7506712619937597,
+        "observed_phishing_fraction": 0.7425742574257426
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 465,
+        "mean_score": 0.8560856076364282,
+        "observed_phishing_fraction": 0.875268817204301
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "count": 23294,
+        "mean_score": 0.997793784337668,
+        "observed_phishing_fraction": 0.9974242294153001
+      }
+    ],
+    "saturation_fraction": 0.20194538344269902,
+    "exact_zero_count": 0,
+    "exact_one_count": 3114
+  },
+  "evaluation_count": 1,
+  "high_precision": 0.9914916576741097,
+  "frozen_gate_pass": true,
+  "configuration_sha256": "ca64766e8e8dcf0873c5aa25c477efada398e96d649ca71d2145f89954fab647"
+}

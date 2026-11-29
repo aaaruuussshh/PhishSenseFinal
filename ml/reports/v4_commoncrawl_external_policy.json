@@ -1,0 +1,51 @@
+{
+  "declared_utc": "2026-10-04T07:15:36.990757+00:00",
+  "threshold_medium": 0.1629,
+  "threshold_high": 0.6888,
+  "benign_escalation_max": 0.1,
+  "strong_benign_max": 0.05,
+  "high_concern_above": 0.01,
+  "minimum_retained_rows": 5000,
+  "minimum_domains": 1000,
+  "model_training": false,
+  "shift_rule": "SEVERE_SHIFT if two-sample KS>=.5 or absolute escalation-rate difference>=.20; MODERATE_SHIFT if KS>=.2 or rate difference>=.05; otherwise NO_MAJOR_SHIFT. Descriptive, never tuning.",
+  "legitimate_label": "0",
+  "phishing_rows": "Only class census inspection; raw phishing URLs excluded from all evaluation/diagnostics.",
+  "source_provenance": {
+    "dataset_title": "Phishing URL dataset",
+    "contributor": "Tandin Wangchuk",
+    "doi": "10.17632/3jddhy2f6s.1",
+    "official_record": "https://data.mendeley.com/datasets/3jddhy2f6s/1",
+    "role": "FRESH_EXTERNAL_BENIGN_COMMONCRAWL",
+    "legitimate_source": "Common Crawl CC-MAIN-2024-33",
+    "filename": "data\\external\\commoncrawl_benign\\dataset2.csv",
+    "sha256": "fccce1a99282b3cd8a1fe08fa83350fe44f7afc4c8889a6d0a94ef9c4d7897e3",
+    "file_size": 11234312,
+    "raw_columns": [
+      "URL",
+      "Label"
+    ],
+    "raw_total_rows": 149726,
+    "url_column": "URL",
+    "label_column": "Label",
+    "label_values": {
+      "1": 54807,
+      "0": 94919
+    },
+    "legitimate_label_used": "0",
+    "label_semantics_evidence": "Unique exact match between original record class census (94,919 legitimate / 54,807 phishing) and local label census (0=94,919 / 1=54,807). Mapping is dataset-specific, not assumed from numeric encoding.",
+    "download_timestamp": "Not supplied; filesystem timestamp is not asserted as download time.",
+    "inspection_utc": "2026-10-04T07:15:36.564402+00:00",
+    "phishing_subset_used": false,
+    "dataset_engineered_features_used": false
+  },
+  "before_hashes": {
+    "data\\external\\commoncrawl_benign\\dataset2.csv": "fccce1a99282b3cd8a1fe08fa83350fe44f7afc4c8889a6d0a94ef9c4d7897e3",
+    "data\\external\\v4_fresh\\global_development_registered_domains.txt": "1b6e52fc367672f0a0fbf14477f61da75917a062fb03e341bcaf19686295cabe",
+    "data\\external\\v4_fresh\\openphish_scores.csv": "3fe79ad39aefa1e06374ade6d7a4ca0283768e884cd01850e1b264fa73fb4793",
+    "artifacts\\phishsense_url_v4.joblib": "32f1ff9caab1fced99f8769cb6de5078da3863a6f1a142b65155aed65529675a",
+    "artifacts\\feature_schema_v4.json": "a8fbbe8f8b4bd5f617c24ee1e0a97eae1c1b7848904450737f8832b65be2d614",
+    "artifacts\\model_metadata_v4.json": "ca64766e8e8dcf0873c5aa25c477efada398e96d649ca71d2145f89954fab647",
+    "reports\\v4_frozen_configuration.json": "ca64766e8e8dcf0873c5aa25c477efada398e96d649ca71d2145f89954fab647"
+  }
+}

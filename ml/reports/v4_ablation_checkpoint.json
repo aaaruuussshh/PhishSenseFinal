@@ -1,0 +1,998 @@
+[
+  {
+    "name": "A0_FULL_37",
+    "stage": "baseline",
+    "removed_features": [],
+    "feature_count": 37,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9773089171974523,
+      "recall": 0.8719760053672205,
+      "f1": 0.9216426470894946,
+      "roc_auc": 0.9835513293568178,
+      "pr_auc": 0.9840277095934125,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.014512433166426208,
+      "false_negative_rate": 0.1280239946327795,
+      "confusion_matrix": [
+        [
+          34836,
+          513
+        ],
+        [
+          3244,
+          22095
+        ]
+      ],
+      "brier_score": 0.04299709686023213
+    },
+    "frontier": {
+      "feasible_medium_exists": false,
+      "feasible_point_count": 0,
+      "feasible_min_infimum": null,
+      "feasible_max_inclusive": null,
+      "selected_medium": null,
+      "phishtank_95_recall_point": {
+        "threshold": 0.16304,
+        "score_boundary": 0.16307211904929017,
+        "interval_lower_open": 0.1630125340591382,
+        "interval_upper_closed": 0.16307211904929017,
+        "source_rates": {
+          "phiusiil_phishing": 0.9669051280336965,
+          "phiusiil_benign": 0.044541570495506555,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.1008941678900307
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.1008941678900307,
+        "benign_proxy_count": 2419,
+        "backend_count": 26760,
+        "backend_percentage": 44.094384392301606,
+        "pooled_recall": 0.9606140731678441,
+        "precision": 0.9096038863976084
+      },
+      "unique_operating_points": 21366
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.7524740255609035,
+        "accuracy": 0.6837695430595145,
+        "macro_f1": 0.6682496781994098,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9999033876432796,
+        "accuracy": 0.9987071751777634,
+        "macro_f1": 0.998674192999619,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": false,
+      "benign": false
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": false
+  },
+  {
+    "name": "A1_MINUS_LENGTH_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "url_length",
+      "hostname_length",
+      "path_length",
+      "query_length"
+    ],
+    "feature_count": 33,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.974976613657624,
+      "recall": 0.8226449346856625,
+      "f1": 0.8923564288619191,
+      "roc_auc": 0.9792177260483185,
+      "pr_auc": 0.9793337278747971,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.015134798721321677,
+      "false_negative_rate": 0.1773550653143376,
+      "confusion_matrix": [
+        [
+          34814,
+          535
+        ],
+        [
+          4494,
+          20845
+        ]
+      ],
+      "brier_score": 0.05183560361243251
+    },
+    "frontier": {
+      "feasible_medium_exists": false,
+      "feasible_point_count": 0,
+      "feasible_min_infimum": null,
+      "feasible_max_inclusive": null,
+      "selected_medium": null,
+      "phishtank_95_recall_point": {
+        "threshold": 0.13105,
+        "score_boundary": 0.13105643005614673,
+        "interval_lower_open": 0.1310483069676126,
+        "interval_upper_closed": 0.13105643005614673,
+        "source_rates": {
+          "phiusiil_phishing": 0.9719195025740456,
+          "phiusiil_benign": 0.07164956047733635,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.16248498598692113
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.16248498598692113,
+        "benign_proxy_count": 3894,
+        "backend_count": 28301,
+        "backend_percentage": 46.63360137094648,
+        "pooled_recall": 0.9632187536998303,
+        "precision": 0.8624076887742482
+      },
+      "unique_operating_points": 21415
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.7601442473829124,
+        "accuracy": 0.6917163341107369,
+        "macro_f1": 0.6760745147781083,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9998993304002202,
+        "accuracy": 0.9988149105796165,
+        "macro_f1": 0.9987847192569008,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": false,
+      "benign": true
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": false
+  },
+  {
+    "name": "A2_MINUS_RATIO_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "digit_ratio",
+      "special_char_ratio",
+      "hostname_to_url_length_ratio",
+      "path_to_url_length_ratio",
+      "query_to_url_length_ratio"
+    ],
+    "feature_count": 32,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9762233403090075,
+      "recall": 0.8652669797545286,
+      "f1": 0.9174024017741328,
+      "roc_auc": 0.9830083467875738,
+      "pr_auc": 0.9831455190468485,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.015106509377917339,
+      "false_negative_rate": 0.1347330202454714,
+      "confusion_matrix": [
+        [
+          34815,
+          534
+        ],
+        [
+          3414,
+          21925
+        ]
+      ],
+      "brier_score": 0.044927089299352546
+    },
+    "frontier": {
+      "feasible_medium_exists": false,
+      "feasible_point_count": 0,
+      "feasible_min_infimum": null,
+      "feasible_max_inclusive": null,
+      "selected_medium": null,
+      "phishtank_95_recall_point": {
+        "threshold": 0.1494,
+        "score_boundary": 0.14940069792857308,
+        "interval_lower_open": 0.14936506290241094,
+        "interval_upper_closed": 0.14940069792857308,
+        "source_rates": {
+          "phiusiil_phishing": 0.9658353947984222,
+          "phiusiil_benign": 0.05814467416392476,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.10189510209528893
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.10189510209528893,
+        "benign_proxy_count": 2711,
+        "backend_count": 27037,
+        "backend_percentage": 44.55081729501714,
+        "pooled_recall": 0.9600221003196653,
+        "precision": 0.8997299996301364
+      },
+      "unique_operating_points": 21557
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.6756424245365533,
+        "accuracy": 0.6403213267685929,
+        "macro_f1": 0.6162941145381293,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9998800079288762,
+        "accuracy": 0.9985455720749838,
+        "macro_f1": 0.9985083891060338,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": true,
+      "benign": true
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": false
+  },
+  {
+    "name": "A3_MINUS_TOKEN_LENGTH_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "max_token_length",
+      "average_token_length"
+    ],
+    "feature_count": 35,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9751913677026653,
+      "recall": 0.8346027862188721,
+      "f1": 0.8994364699627857,
+      "roc_auc": 0.9742660883940375,
+      "pr_auc": 0.9739394099028109,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.015219666751534697,
+      "false_negative_rate": 0.1653972137811279,
+      "confusion_matrix": [
+        [
+          34811,
+          538
+        ],
+        [
+          4191,
+          21148
+        ]
+      ],
+      "brier_score": 0.05683862322525408
+    },
+    "frontier": {
+      "feasible_medium_exists": false,
+      "feasible_point_count": 0,
+      "feasible_min_infimum": null,
+      "feasible_max_inclusive": null,
+      "selected_medium": null,
+      "phishtank_95_recall_point": {
+        "threshold": 0.0889,
+        "score_boundary": 0.08890829653117722,
+        "interval_lower_open": 0.08887515358284911,
+        "interval_upper_closed": 0.08890829653117722,
+        "source_rates": {
+          "phiusiil_phishing": 0.9745938356622317,
+          "phiusiil_benign": 0.1608800275008594,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.2305485119444815
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.2305485119444815,
+        "benign_proxy_count": 6731,
+        "backend_count": 31174,
+        "backend_percentage": 51.36765093593462,
+        "pooled_recall": 0.9646394885354592,
+        "precision": 0.7840828895874767
+      },
+      "unique_operating_points": 17494
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.7584024904303626,
+        "accuracy": 0.6880020730759264,
+        "macro_f1": 0.6729326032291287,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9998652245725677,
+        "accuracy": 0.9983839689722043,
+        "macro_f1": 0.9983425677771391,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": false,
+      "benign": true
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": false
+  },
+  {
+    "name": "A4_MINUS_ENTROPY_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "url_entropy",
+      "hostname_entropy"
+    ],
+    "feature_count": 35,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9775415282392027,
+      "recall": 0.8709104542404988,
+      "f1": 0.921150394456735,
+      "roc_auc": 0.9834788554284164,
+      "pr_auc": 0.9838801698847324,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.01434269710600017,
+      "false_negative_rate": 0.12908954575950116,
+      "confusion_matrix": [
+        [
+          34842,
+          507
+        ],
+        [
+          3271,
+          22068
+        ]
+      ],
+      "brier_score": 0.04345215378210919
+    },
+    "frontier": {
+      "feasible_medium_exists": false,
+      "feasible_point_count": 0,
+      "feasible_min_infimum": null,
+      "feasible_max_inclusive": null,
+      "selected_medium": null,
+      "phishtank_95_recall_point": {
+        "threshold": 0.1614,
+        "score_boundary": 0.1616026995660963,
+        "interval_lower_open": 0.16120100832032355,
+        "interval_upper_closed": 0.1616026995660963,
+        "source_rates": {
+          "phiusiil_phishing": 0.9674399946513338,
+          "phiusiil_benign": 0.04444335314049993,
+          "phishtank_phishing": 0.950126085738302,
+          "tranco_benign_proxy": 0.10309622314159883
+        },
+        "min_phishing_recall": 0.950126085738302,
+        "max_benign_proxy_escalation": 0.10309622314159883,
+        "benign_proxy_count": 2450,
+        "backend_count": 26799,
+        "backend_percentage": 44.158647508568414,
+        "pooled_recall": 0.960929792020206,
+        "precision": 0.9085786783088922
+      },
+      "unique_operating_points": 9731
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.7070726921329544,
+        "accuracy": 0.6343612334801763,
+        "macro_f1": 0.6118160422403082,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9999055173984339,
+        "accuracy": 0.9987071751777634,
+        "macro_f1": 0.998674192999619,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": true,
+      "benign": false
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": false
+  },
+  {
+    "name": "A5_MINUS_GLOBAL_LEXICAL_COUNT_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "dot_count",
+      "hyphen_count",
+      "underscore_count",
+      "path_slash_count",
+      "digit_count",
+      "at_count",
+      "question_count",
+      "equals_count",
+      "ampersand_count",
+      "percent_count"
+    ],
+    "feature_count": 27,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9770465702534165,
+      "recall": 0.8718576107975847,
+      "f1": 0.9214598540145985,
+      "roc_auc": 0.9836181557993828,
+      "pr_auc": 0.984081925696749,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.014682169226852245,
+      "false_negative_rate": 0.12814238920241525,
+      "confusion_matrix": [
+        [
+          34830,
+          519
+        ],
+        [
+          3247,
+          22092
+        ]
+      ],
+      "brier_score": 0.0430213200242317
+    },
+    "frontier": {
+      "feasible_medium_exists": true,
+      "feasible_point_count": 37,
+      "feasible_min_infimum": 0.1600949979386892,
+      "feasible_max_inclusive": 0.1634670681832622,
+      "selected_medium": {
+        "threshold": 0.1601,
+        "score_boundary": 0.160146574190308,
+        "interval_lower_open": 0.1600949979386892,
+        "interval_upper_closed": 0.160146574190308,
+        "source_rates": {
+          "phiusiil_phishing": 0.9674399946513338,
+          "phiusiil_benign": 0.04611304817561263,
+          "phishtank_phishing": 0.9506864667974222,
+          "tranco_benign_proxy": 0.09975977579073803
+        },
+        "min_phishing_recall": 0.9506864667974222,
+        "max_benign_proxy_escalation": 0.09975977579073803,
+        "benign_proxy_count": 2434,
+        "backend_count": 26790,
+        "backend_percentage": 44.14381755866069,
+        "pooled_recall": 0.9612060460160228,
+        "precision": 0.9091452034341172
+      },
+      "phishtank_95_recall_point": {
+        "threshold": 0.16346,
+        "score_boundary": 0.1634670681832622,
+        "interval_lower_open": 0.16345831224634644,
+        "interval_upper_closed": 0.1634670681832622,
+        "source_rates": {
+          "phiusiil_phishing": 0.9671057030153105,
+          "phiusiil_benign": 0.045229091980552964,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.09815828106232484
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.09815828106232484,
+        "benign_proxy_count": 2392,
+        "backend_count": 26736,
+        "backend_percentage": 44.054837859214345,
+        "pooled_recall": 0.9607324677374798,
+        "precision": 0.9105326152004788
+      },
+      "unique_operating_points": 21403
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.7303659130585619,
+        "accuracy": 0.6715038438282802,
+        "macro_f1": 0.6531661145518476,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9999151429398855,
+        "accuracy": 0.9985994397759104,
+        "macro_f1": 0.9985636590063678,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": true,
+      "benign": false
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": true
+  },
+  {
+    "name": "A6_MINUS_HOST_STRUCTURE_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "hostname_dot_count",
+      "hostname_hyphen_count",
+      "hostname_digit_count",
+      "subdomain_depth",
+      "has_ip_hostname",
+      "has_punycode",
+      "has_explicit_port"
+    ],
+    "feature_count": 30,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9765477185726229,
+      "recall": 0.8758830261651999,
+      "f1": 0.9234802147047809,
+      "roc_auc": 0.9837689587989097,
+      "pr_auc": 0.9842558290119185,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.015078220034512998,
+      "false_negative_rate": 0.12411697383480011,
+      "confusion_matrix": [
+        [
+          34816,
+          533
+        ],
+        [
+          3145,
+          22194
+        ]
+      ],
+      "brier_score": 0.04235755243717911
+    },
+    "frontier": {
+      "feasible_medium_exists": true,
+      "feasible_point_count": 68,
+      "feasible_min_infimum": 0.16541118066371796,
+      "feasible_max_inclusive": 0.17117494613716275,
+      "selected_medium": {
+        "threshold": 0.1665,
+        "score_boundary": 0.1665078360372909,
+        "interval_lower_open": 0.16645551580067866,
+        "interval_upper_closed": 0.1665078360372909,
+        "source_rates": {
+          "phiusiil_phishing": 0.9667045530520826,
+          "phiusiil_benign": 0.04513087462554633,
+          "phishtank_phishing": 0.9516204352292893,
+          "tranco_benign_proxy": 0.09942613105565194
+        },
+        "min_phishing_recall": 0.9516204352292893,
+        "max_benign_proxy_escalation": 0.09942613105565194,
+        "benign_proxy_count": 2409,
+        "backend_count": 26764,
+        "backend_percentage": 44.10097548114948,
+        "pooled_recall": 0.9611665811594775,
+        "precision": 0.9099910327305335
+      },
+      "phishtank_95_recall_point": {
+        "threshold": 0.171,
+        "score_boundary": 0.17117494613716275,
+        "interval_lower_open": 0.17096148574083034,
+        "interval_upper_closed": 0.17117494613716275,
+        "source_rates": {
+          "phiusiil_phishing": 0.9657016781440129,
+          "phiusiil_benign": 0.04346117959043363,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.09602295475777392
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.09602295475777392,
+        "benign_proxy_count": 2324,
+        "backend_count": 26647,
+        "backend_percentage": 43.908186132349066,
+        "pooled_recall": 0.9599037057500296,
+        "precision": 0.9127856794385859
+      },
+      "unique_operating_points": 21747
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.722902323085753,
+        "accuracy": 0.6569059341798393,
+        "macro_f1": 0.6375552031844806,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9999383441831866,
+        "accuracy": 0.9988149105796165,
+        "macro_f1": 0.9987847192569008,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": true,
+      "benign": false
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": true
+  },
+  {
+    "name": "A7_MINUS_PATH_QUERY_STRUCTURE_GROUP",
+    "stage": "group",
+    "removed_features": [
+      "path_depth",
+      "query_parameter_count",
+      "encoded_character_count"
+    ],
+    "feature_count": 34,
+    "C": 0.3,
+    "pooled": {
+      "threshold": 0.5,
+      "precision": 0.9773571554926588,
+      "recall": 0.8721733296499468,
+      "f1": 0.9217743112760943,
+      "roc_auc": 0.9835601469594938,
+      "pr_auc": 0.9840355181680576,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.014484143823021867,
+      "false_negative_rate": 0.12782667035005327,
+      "confusion_matrix": [
+        [
+          34837,
+          512
+        ],
+        [
+          3239,
+          22100
+        ]
+      ],
+      "brier_score": 0.04297680658502176
+    },
+    "frontier": {
+      "feasible_medium_exists": false,
+      "feasible_point_count": 0,
+      "feasible_min_infimum": null,
+      "feasible_max_inclusive": null,
+      "selected_medium": null,
+      "phishtank_95_recall_point": {
+        "threshold": 0.1627,
+        "score_boundary": 0.1627133739186254,
+        "interval_lower_open": 0.16269008021216078,
+        "interval_upper_closed": 0.1627133739186254,
+        "source_rates": {
+          "phiusiil_phishing": 0.9669051280336965,
+          "phiusiil_benign": 0.04459067917300987,
+          "phishtank_phishing": 0.9500326888951154,
+          "tranco_benign_proxy": 0.1008941678900307
+        },
+        "min_phishing_recall": 0.9500326888951154,
+        "max_benign_proxy_escalation": 0.1008941678900307,
+        "benign_proxy_count": 2420,
+        "backend_count": 26761,
+        "backend_percentage": 44.09603216451358,
+        "pooled_recall": 0.9606140731678441,
+        "precision": 0.9095698964911625
+      },
+      "unique_operating_points": 21498
+    },
+    "source_classifiers": {
+      "phishing": {
+        "roc_auc": 0.7489252934783998,
+        "accuracy": 0.6799689038611039,
+        "macro_f1": 0.6637041994016644,
+        "fit_count": 13437,
+        "decision_count": 11577,
+        "fit_source_counts": [
+          6823,
+          6614
+        ],
+        "decision_source_counts": [
+          7809,
+          3768
+        ],
+        "ambiguous_rows_excluded": 325,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      },
+      "benign": {
+        "roc_auc": 0.9999033876432796,
+        "accuracy": 0.9987071751777634,
+        "macro_f1": 0.998674192999619,
+        "fit_count": 16785,
+        "decision_count": 18564,
+        "fit_source_counts": [
+          9629,
+          7156
+        ],
+        "decision_source_counts": [
+          10734,
+          7830
+        ],
+        "ambiguous_rows_excluded": 0,
+        "domain_overlap": 0,
+        "target": "source_b_not_phishing"
+      }
+    },
+    "source_separability_improved": {
+      "phishing": true,
+      "benign": false
+    },
+    "invariance": {
+      "domain_count": 1000,
+      "fixture_count": 4000,
+      "canonical_disagreements": 0,
+      "feature_disagreements": 0,
+      "maximum_probability_delta": 0.0,
+      "routing_disagreements": 0,
+      "four_transformations": [
+        "root_trailing_slash",
+        "hostname_case",
+        "fragment",
+        "default_port"
+      ],
+      "fixtures_unlabelled_never_training_rows": true,
+      "pass": true
+    },
+    "acceptable_feature_set": false
+  }
+]

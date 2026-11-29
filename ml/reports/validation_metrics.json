@@ -1,0 +1,95 @@
+[
+  {
+    "name": "logistic_regression",
+    "validation_metrics": {
+      "threshold": 0.5,
+      "precision": 0.9994697070131248,
+      "recall": 0.9893700787401575,
+      "f1": 0.9943942491591373,
+      "roc_auc": 0.998114232564427,
+      "pr_auc": 0.9986052963006175,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.00039924144126160294,
+      "false_negative_rate": 0.01062992125984252,
+      "confusion_matrix": [
+        [
+          10015,
+          4
+        ],
+        [
+          81,
+          7539
+        ]
+      ],
+      "brier_score": 0.004038084022214641
+    },
+    "training_seconds": 0.5711415000041598,
+    "python_size_bytes": 2319,
+    "inference_latency_ms_per_url": 0.34604999746079557,
+    "onnx_compatible": true,
+    "onnx_size_bytes": 1465,
+    "onnx_error": null
+  },
+  {
+    "name": "random_forest",
+    "validation_metrics": {
+      "threshold": 0.5,
+      "precision": 0.9996044303797469,
+      "recall": 0.9948818897637796,
+      "f1": 0.9972375690607734,
+      "roc_auc": 0.9982287132139224,
+      "pr_auc": 0.9986874019757348,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.00029943108094620223,
+      "false_negative_rate": 0.005118110236220472,
+      "confusion_matrix": [
+        [
+          10016,
+          3
+        ],
+        [
+          39,
+          7581
+        ]
+      ],
+      "brier_score": 0.002308733432354394
+    },
+    "training_seconds": 3.9508301000023494,
+    "python_size_bytes": 14097402,
+    "inference_latency_ms_per_url": 17.89124999777414,
+    "onnx_compatible": false,
+    "onnx_size_bytes": null,
+    "onnx_error": "Unable to create node 'TreeEnsembleClassifier' with name='TreeEnsembleClassifier' and attributes={'class_ids': [0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n                ... [41653708 characters omitted; SHA256=0e18c305338fc84babf7e57bae4fbdb0f368d789c22ea33c4c283786ceac7458] ...      999,\n                       0,\n                       1001,\n                       1002,\n                       1003,\n                       0,\n                       0,\n                       0,\n                       0,\n                       0,\n                       0],\n 'nodes_values': array([0.5, 0.5, 2.5, ..., 0. , 0. , 0. ], shape=(175412,), dtype=float32),\n 'post_transform': 'NONE'}."
+  },
+  {
+    "name": "hist_gradient_boosting",
+    "validation_metrics": {
+      "threshold": 0.5,
+      "precision": 0.9994725738396625,
+      "recall": 0.994750656167979,
+      "f1": 0.9971060247303342,
+      "roc_auc": 0.9982434489954649,
+      "pr_auc": 0.9986851255711259,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.00039924144126160294,
+      "false_negative_rate": 0.005249343832020997,
+      "confusion_matrix": [
+        [
+          10015,
+          4
+        ],
+        [
+          40,
+          7580
+        ]
+      ],
+      "brier_score": 0.002336046858520615
+    },
+    "training_seconds": 2.744259900006,
+    "python_size_bytes": 732314,
+    "inference_latency_ms_per_url": 1.8210999987786636,
+    "onnx_compatible": false,
+    "onnx_size_bytes": null,
+    "onnx_error": "Unable to create node 'TreeEnsembleClassifier' with name='TreeEnsembleClassifier' and attributes={'base_values': array([-0.30245426], dtype=float32),\n 'class_ids': [0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0,\n               0 ... [2987668 characters omitted; SHA256=3e4edc23bc40211ed45703ffcaa0f6ac6791bee4ecddba4515a50dc23ae50895] ...                0,\n                       np.uint32(53),\n                       0,\n                       0,\n                       0,\n                       np.uint32(57),\n                       0,\n                       0,\n                       0,\n                       0],\n 'nodes_values': array([0.5, 0.5, 2.5, ..., 0. , 0. , 0. ], shape=(12004,), dtype=float32),\n 'post_transform': 'LOGISTIC'}."
+  }
+]

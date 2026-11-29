@@ -1,0 +1,78 @@
+{
+  "role": "INTERNAL_REFERENCE_TEST; V1 allocation previously observed",
+  "evaluation_count": 1,
+  "binary_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.996899015774572,
+    "recall": 0.9830485940304461,
+    "f1": 0.9899253606453124,
+    "roc_auc": 0.9948036945137958,
+    "pr_auc": 0.9964152282105938,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.0022833316787451603,
+    "false_negative_rate": 0.016951405969553947,
+    "confusion_matrix": [
+      [
+        20100,
+        46
+      ],
+      [
+        255,
+        14788
+      ]
+    ],
+    "brier_score": 0.007996397181549049
+  },
+  "medium_operating_point": {
+    "threshold": 0.009999999999999995,
+    "precision": 0.5630356337392873,
+    "recall": 0.9957455294821511,
+    "f1": 0.7193315244795544,
+    "roc_auc": 0.9948036945137958,
+    "pr_auc": 0.9964152282105938,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.5770376253350541,
+    "false_negative_rate": 0.004254470517848833,
+    "confusion_matrix": [
+      [
+        8521,
+        11625
+      ],
+      [
+        64,
+        14979
+      ]
+    ],
+    "brier_score": 0.007996397181549049,
+    "benign_escalated": 11625,
+    "phishing_missed": 64,
+    "escalated_count": 26604,
+    "total_escalation_percentage": 75.60317144562221
+  },
+  "high_operating_point": {
+    "threshold": 0.95,
+    "precision": 0.9999290931007587,
+    "recall": 0.9374459881672539,
+    "f1": 0.9676799560831675,
+    "roc_auc": 0.9948036945137958,
+    "pr_auc": 0.9964152282105938,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 4.963764519011218e-05,
+    "false_negative_rate": 0.06255401183274613,
+    "confusion_matrix": [
+      [
+        20145,
+        1
+      ],
+      [
+        941,
+        14102
+      ]
+    ],
+    "brier_score": 0.007996397181549049,
+    "benign_escalated": 1,
+    "phishing_missed": 941,
+    "escalated_count": 14103,
+    "total_escalation_percentage": 40.077865241979026
+  }
+}

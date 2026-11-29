@@ -1,0 +1,8 @@
+{
+  "tests_run": 9,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "executed_at_utc": "2026-10-03T12:35:41.839077+00:00",
+  "scope": "Representation/component features and isolated label-mapping/dedup/conflict fixtures; no model fitting"
+}

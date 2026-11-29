@@ -1,0 +1,261 @@
+{
+  "threshold_medium": 0.009999999999999995,
+  "threshold_high": 0.95,
+  "supported": true,
+  "minimum_gap": 0.001,
+  "medium_candidates": [
+    {
+      "target_recall": 0.99,
+      "threshold": 0.17524781722437568,
+      "precision": 0.9825802226588081,
+      "recall": 0.9901016233337733,
+      "f1": 0.986326584275572,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.013265509674845402,
+      "false_negative_rate": 0.009898376666226739,
+      "confusion_matrix": [
+        [
+          9893,
+          133
+        ],
+        [
+          75,
+          7502
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 133,
+      "phishing_missed": 75,
+      "escalated_count": 7635,
+      "total_escalation_percentage": 43.37328864398114
+    },
+    {
+      "target_recall": 0.995,
+      "threshold": 0.016091497143290986,
+      "precision": 0.717958484098267,
+      "recall": 0.9951168008446615,
+      "f1": 0.8341169312461972,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.2954318771194893,
+      "false_negative_rate": 0.0048831991553385246,
+      "confusion_matrix": [
+        [
+          7064,
+          2962
+        ],
+        [
+          37,
+          7540
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 2962,
+      "phishing_missed": 37,
+      "escalated_count": 10502,
+      "total_escalation_percentage": 59.66028517866273
+    },
+    {
+      "target_recall": 0.999,
+      "threshold": 0.007059391114344451,
+      "precision": 0.4724753463987018,
+      "recall": 0.9990761515111521,
+      "f1": 0.6415526081613627,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.8430081787352882,
+      "false_negative_rate": 0.000923848488847829,
+      "confusion_matrix": [
+        [
+          1574,
+          8452
+        ],
+        [
+          7,
+          7570
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 8452,
+      "phishing_missed": 7,
+      "escalated_count": 16022,
+      "total_escalation_percentage": 91.0185763790263
+    }
+  ],
+  "high_candidates": [
+    {
+      "target_precision": 0.95,
+      "attainable": true,
+      "threshold": 0.0628318619025573,
+      "precision": 0.950063211125158,
+      "recall": 0.9918173419559192,
+      "f1": 0.9704913798669852,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.03939756632754837,
+      "false_negative_rate": 0.008182658044080771,
+      "confusion_matrix": [
+        [
+          9631,
+          395
+        ],
+        [
+          62,
+          7515
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 395,
+      "phishing_missed": 62,
+      "escalated_count": 7910,
+      "total_escalation_percentage": 44.93552235414418
+    },
+    {
+      "target_precision": 0.975,
+      "attainable": true,
+      "threshold": 0.11175560593985635,
+      "precision": 0.9750649350649351,
+      "recall": 0.9908934934670715,
+      "f1": 0.9829154938796885,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.019150209455415918,
+      "false_negative_rate": 0.0091065065329286,
+      "confusion_matrix": [
+        [
+          9834,
+          192
+        ],
+        [
+          69,
+          7508
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 192,
+      "phishing_missed": 69,
+      "escalated_count": 7700,
+      "total_escalation_percentage": 43.74254388456513
+    },
+    {
+      "target_precision": 0.99,
+      "attainable": true,
+      "threshold": 0.35677388078800293,
+      "precision": 0.9900859220092532,
+      "recall": 0.988517883067177,
+      "f1": 0.9893012812045965,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.007480550568521843,
+      "false_negative_rate": 0.011482116932823017,
+      "confusion_matrix": [
+        [
+          9951,
+          75
+        ],
+        [
+          87,
+          7490
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 75,
+      "phishing_missed": 87,
+      "escalated_count": 7565,
+      "total_escalation_percentage": 42.97562915412146
+    },
+    {
+      "target_precision": 0.995,
+      "attainable": true,
+      "threshold": 0.4164841695074944,
+      "precision": 0.9953438871890382,
+      "recall": 0.9874620562227795,
+      "f1": 0.9913873062143899,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.0034909235986435266,
+      "false_negative_rate": 0.012537943777220536,
+      "confusion_matrix": [
+        [
+          9991,
+          35
+        ],
+        [
+          95,
+          7482
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 35,
+      "phishing_missed": 95,
+      "escalated_count": 7517,
+      "total_escalation_percentage": 42.70294836107482
+    }
+  ],
+  "medium_operating_point": {
+    "threshold": 0.009999999999999995,
+    "precision": 0.5630496348189,
+    "recall": 0.9970964761779069,
+    "f1": 0.719695165515599,
+    "roc_auc": 0.9963094173441253,
+    "pr_auc": 0.9972152267232703,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 0.5847795731099142,
+    "false_negative_rate": 0.002903523822093177,
+    "confusion_matrix": [
+      [
+        4163,
+        5863
+      ],
+      [
+        22,
+        7555
+      ]
+    ],
+    "brier_score": 0.0075805965335689115,
+    "benign_escalated": 5863,
+    "phishing_missed": 22,
+    "escalated_count": 13418,
+    "total_escalation_percentage": 76.2256433562461
+  },
+  "high_operating_point": {
+    "threshold": 0.95,
+    "precision": 0.9998586572438163,
+    "recall": 0.933614887158506,
+    "f1": 0.9656019656019657,
+    "roc_auc": 0.9963094173441253,
+    "pr_auc": 0.9972152267232703,
+    "pr_auc_definition": "average_precision (non-interpolated PR area)",
+    "false_positive_rate": 9.974067424695791e-05,
+    "false_negative_rate": 0.066385112841494,
+    "confusion_matrix": [
+      [
+        10025,
+        1
+      ],
+      [
+        503,
+        7074
+      ]
+    ],
+    "brier_score": 0.0075805965335689115,
+    "benign_escalated": 1,
+    "phishing_missed": 503,
+    "escalated_count": 7075,
+    "total_escalation_percentage": 40.19201272510367
+  },
+  "method": {
+    "medium": "99.5% empirical recall frontier, rounded down to .001 with validation numerical clearance. Report 99/99.5/99.9 tradeoffs. Workload is disclosed, not tuned to external results.",
+    "high": "Empirical precision >=99.5%, conservative score at least .95, rounded up .001, gap>=.001; fall back to attainable 99% only if 99.5% unavailable."
+  },
+  "validation_scope": "decision subset only; not external or reference test",
+  "reason": "Ordered rounded validation-supported pair"
+}

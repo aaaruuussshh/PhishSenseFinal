@@ -1,0 +1,633 @@
+{
+  "corpus_sha256": "756fab2a1efa81f8e1fd23a20a639d1bdf195136c745533d905a77ffc465816a",
+  "protocol_sha256": "bdb8bfc7a074fd56e86055c2501cfd4e95a7ae29d56159ad3e00f21772194369",
+  "v5_reference_train_sha256": "5917075a7bfe50977f757f2dd857b246e17b0f232a7a67709730350b56cead53",
+  "extra_input_shas": {
+    "phish360_trainval": "134ffca7a5b55c8d096bb1ca3049ff7ae66754c114f9dc4528c82b59d23185ff",
+    "phreshphish_extra": "e2622a7addd58eac9d1e15930e28a680a565ce422498fac46b698e1c4ba6e8f3",
+    "deepurlbench_extra": "f31b62cca0b83796bd16591886e9fa4ebd1ebb5a0c9aa5d79bd9ac90e918e0d7"
+  },
+  "prior_blind_domain_keys_excluded": 50768,
+  "overlap_between_roles": 0,
+  "counts": [
+    {
+      "role": "calibration",
+      "source": "deepurlbench_extra",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 1793
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 2072
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench_extra",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 550
+    },
+    {
+      "role": "calibration",
+      "source": "deepurlbench_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 618
+    },
+    {
+      "role": "calibration",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 381
+    },
+    {
+      "role": "calibration",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 158
+    },
+    {
+      "role": "calibration",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 32
+    },
+    {
+      "role": "calibration",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 20
+    },
+    {
+      "role": "calibration",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 249
+    },
+    {
+      "role": "calibration",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 52
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 335
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 1325
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 751
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 637
+    },
+    {
+      "role": "calibration",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 137
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench_extra",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 1699
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 2174
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench_extra",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 574
+    },
+    {
+      "role": "decision",
+      "source": "deepurlbench_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 687
+    },
+    {
+      "role": "decision",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 329
+    },
+    {
+      "role": "decision",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 159
+    },
+    {
+      "role": "decision",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 19
+    },
+    {
+      "role": "decision",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 28
+    },
+    {
+      "role": "decision",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 260
+    },
+    {
+      "role": "decision",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 71
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 285
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 1356
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 838
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 623
+    },
+    {
+      "role": "decision",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 125
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 23619
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 33379
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 4819
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 6591
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench_extra",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 9807
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 15795
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench_extra",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 3343
+    },
+    {
+      "role": "train",
+      "source": "deepurlbench_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 4731
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 2971
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 2327
+    },
+    {
+      "role": "train",
+      "source": "legacy_phishtank_phishing",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 641
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_benign",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 8711
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 7806
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 2018
+    },
+    {
+      "role": "train",
+      "source": "legacy_phiusiil_phishing",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 605
+    },
+    {
+      "role": "train",
+      "source": "legitphish_deep",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 16
+    },
+    {
+      "role": "train",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 2242
+    },
+    {
+      "role": "train",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 1266
+    },
+    {
+      "role": "train",
+      "source": "phish360_trainval",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 263
+    },
+    {
+      "role": "train",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 171
+    },
+    {
+      "role": "train",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 1327
+    },
+    {
+      "role": "train",
+      "source": "phish360_trainval",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 386
+    },
+    {
+      "role": "train",
+      "source": "phishvn_trusted",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 1160
+    },
+    {
+      "role": "train",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 1504
+    },
+    {
+      "role": "train",
+      "source": "phishvn_verified",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 4
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 4539
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 23384
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 5
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 15648
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 14253
+    },
+    {
+      "role": "train",
+      "source": "phreshphish",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 2374
+    },
+    {
+      "role": "train",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 0,
+      "query": 0,
+      "rows": 2410
+    },
+    {
+      "role": "train",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 0,
+      "rows": 25928
+    },
+    {
+      "role": "train",
+      "source": "phreshphish_extra",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 4
+    },
+    {
+      "role": "train",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 0,
+      "query": 0,
+      "rows": 6024
+    },
+    {
+      "role": "train",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 0,
+      "rows": 5636
+    },
+    {
+      "role": "train",
+      "source": "phreshphish_extra",
+      "label": 1,
+      "deep": 1,
+      "query": 1,
+      "rows": 1003
+    },
+    {
+      "role": "train",
+      "source": "uk_catalog_query",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 30
+    },
+    {
+      "role": "train",
+      "source": "us_catalog_query",
+      "label": 0,
+      "deep": 1,
+      "query": 1,
+      "rows": 4
+    }
+  ],
+  "filtered": [
+    {
+      "source": "deepurlbench_extra",
+      "reason": "domain_cap",
+      "rows": 21384
+    },
+    {
+      "source": "deepurlbench_extra",
+      "reason": "duplicate",
+      "rows": 85
+    },
+    {
+      "source": "deepurlbench_extra",
+      "reason": "invalid",
+      "rows": 28
+    },
+    {
+      "source": "deepurlbench_extra",
+      "reason": "prior_evaluation_domain",
+      "rows": 3275
+    },
+    {
+      "source": "phish360_trainval",
+      "reason": "domain_cap",
+      "rows": 214
+    },
+    {
+      "source": "phish360_trainval",
+      "reason": "duplicate",
+      "rows": 108
+    },
+    {
+      "source": "phish360_trainval",
+      "reason": "invalid",
+      "rows": 5
+    },
+    {
+      "source": "phish360_trainval",
+      "reason": "prior_evaluation_domain",
+      "rows": 237
+    },
+    {
+      "source": "phreshphish_extra",
+      "reason": "conflicting_labels",
+      "rows": 1
+    },
+    {
+      "source": "phreshphish_extra",
+      "reason": "domain_cap",
+      "rows": 15317
+    },
+    {
+      "source": "phreshphish_extra",
+      "reason": "duplicate",
+      "rows": 1272
+    },
+    {
+      "source": "phreshphish_extra",
+      "reason": "invalid",
+      "rows": 43
+    },
+    {
+      "source": "phreshphish_extra",
+      "reason": "prior_evaluation_domain",
+      "rows": 17574
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "model": "phishsense-url-v6",
+  "candidate": "window_75%_joint@10.0%",
+  "research_policy_sha256": "af7fb3c7237dd7a41d60e462e7ee6f3fbc7d419a11bd53e12c6647ddb20184ce",
+  "v6_checkpoint_sha256": "6240dd6be3ce3d57b7c85ad1b94e40d18b715bc8bee43aee5a1e1aff36d5b47a",
+  "v5_checkpoint_sha256": "dac332fdd92fd545450a52cdf62af6c82d28fb824d16a0a7eff52e0c6ccc451c",
+  "frozen_classical_sha256": "80c144cd1d7c92ebe451b7603bcaf79c9af99bbb7f5274ccc2fcac29a62b663e",
+  "file_sha256": {
+    "v5_neural.onnx": "d505b623d208f2da7413d3346620392a5bcc99ff0996c63de31f2e9b75a706bd",
+    "v6_path.onnx": "f771ea6efa2cb5b461c86573cffb7c0b309172bd41b64afa40ef9b5f97ccd729",
+    "parameters.bin": "0d4afd2ef119f3cc9e94cd2cc8b5be87d07c02e59146724de84aad0c69fa4647",
+    "public_suffixes.txt": "2439ae18843cda9564cad4ece210ff0d89cdaa05b1832ec7fde76f6fd65ad086"
+  },
+  "export_neural_parity_max_delta": 4.76837158203125e-07,
+  "decision": "On-device review signal. Does not issue a high-risk verdict by itself."
+}

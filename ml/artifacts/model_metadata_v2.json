@@ -1,0 +1,1056 @@
+{
+  "model_name": "logistic_regression",
+  "model_version": "phishsense-url-v2",
+  "schema_version": "url-v2",
+  "feature_count": 37,
+  "feature_schema_sha256": "b9a346c55b3309fe7a8aa7b34edbe48ea58e8e6e872fe34dce2ad4cf982ff90d",
+  "selected_C": 0.03,
+  "selection_policy": {
+    "C_grid": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "seed": 42,
+    "selection": "Within .002 of best decision PR-AUC, .005 of best Brier/FPR, and .005 of best recall; minimize saturation fraction then C. If no joint qualifier, best PR-AUC then smallest C.",
+    "saturation_definition": "p<=1e-6 or p>=1-1e-6",
+    "calibration": "Sigmoid fit on separate validation calibration subset; adopt positive slope only if decision Brier improves >=.0001 and >=1% relative, without increasing saturation >.01 absolute.",
+    "medium": "99.5% empirical recall frontier, rounded down to .001 with validation numerical clearance. Report 99/99.5/99.9 tradeoffs. Workload is disclosed, not tuned to external results.",
+    "high": "Empirical precision >=99.5%, conservative score at least .95, rounded up .001, gap>=.001; fall back to attainable 99% only if 99.5% unavailable.",
+    "threshold_gap_minimum": 0.001,
+    "validation_boundary_clearance": 1e-05,
+    "development_external_gate": "PhishTank escalation recall>=.95; Tranco escalation<=.05 for clean diagnostic pass (> .05 HOLD operational concern, > .10 serious concern); no near-universal alerts; invariance disagreements zero.",
+    "test_role": "INTERNAL_REFERENCE_TEST, observed V1 domains; not pristine external benchmark",
+    "external_role": "DEVELOPMENT_EXTERNAL_STRESS_SETS; previously observed in V1; never train/fit/calibrate/select C/thresholds using them"
+  },
+  "calibration_method": "none",
+  "calibration": {
+    "adopted_method": "none",
+    "raw_brier": 0.0075805965335689115,
+    "candidate_sigmoid_brier": 0.0070068272801081435,
+    "parameters": null,
+    "candidate_parameters": {
+      "method": "sigmoid_on_logit",
+      "slope": 1.3940632444620107,
+      "intercept": 0.5501736429258978,
+      "epsilon": 1e-07
+    },
+    "adopted": false,
+    "raw_saturation": {
+      "fraction": 0.16872124069760835,
+      "exact_zero": 0,
+      "exact_one": 905,
+      "score_percentiles": {
+        "min": 4.956847080148536e-25,
+        "p01": 0.005022309003880674,
+        "p05": 0.006203446485805063,
+        "p10": 0.007211413722773779,
+        "p25": 0.010270621414807252,
+        "p50": 0.02731738965659852,
+        "p75": 0.9994093513981085,
+        "p90": 0.9999999998878051,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      }
+    },
+    "candidate_saturation": {
+      "fraction": 0.21161165710390276,
+      "exact_zero": 0,
+      "exact_one": 0,
+      "score_percentiles": {
+        "min": 3.023393857406475e-10,
+        "p01": 0.0010874946796807722,
+        "p05": 0.0014617073495156012,
+        "p10": 0.0018050099596521256,
+        "p25": 0.0029644112115748966,
+        "p50": 0.011772284180147845,
+        "p75": 0.9999817844843233,
+        "p90": 0.9999999998993949,
+        "p95": 0.9999999998993949,
+        "p99": 0.9999999998993949,
+        "max": 0.9999999998993949
+      }
+    },
+    "raw_reliability_bins": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "count": 9881,
+        "mean_score": 0.015356253831352426,
+        "observed_phishing_fraction": 0.00698309887663192
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "count": 108,
+        "mean_score": 0.14304334966751042,
+        "observed_phishing_fraction": 0.1111111111111111
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "count": 41,
+        "mean_score": 0.2410809044562479,
+        "observed_phishing_fraction": 0.14634146341463414
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "count": 45,
+        "mean_score": 0.3609514038754818,
+        "observed_phishing_fraction": 0.08888888888888889
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "count": 53,
+        "mean_score": 0.44588763552687827,
+        "observed_phishing_fraction": 0.5471698113207547
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "count": 41,
+        "mean_score": 0.5496577461558245,
+        "observed_phishing_fraction": 0.8536585365853658
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "count": 44,
+        "mean_score": 0.6471659005046012,
+        "observed_phishing_fraction": 0.8636363636363636
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "count": 86,
+        "mean_score": 0.7523658828937729,
+        "observed_phishing_fraction": 0.9534883720930233
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "count": 100,
+        "mean_score": 0.8557841147881595,
+        "observed_phishing_fraction": 0.99
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "count": 7204,
+        "mean_score": 0.9970254244266986,
+        "observed_phishing_fraction": 0.9998611882287618
+      }
+    ],
+    "candidate_reliability_bins": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "count": 9916,
+        "mean_score": 0.006367572109561973,
+        "observed_phishing_fraction": 0.006958450988301734
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "count": 72,
+        "mean_score": 0.145878994348292,
+        "observed_phishing_fraction": 0.16666666666666666
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "count": 33,
+        "mean_score": 0.24083817666585808,
+        "observed_phishing_fraction": 0.15151515151515152
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "count": 17,
+        "mean_score": 0.34466926501608625,
+        "observed_phishing_fraction": 0.058823529411764705
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "count": 38,
+        "mean_score": 0.45492966881143626,
+        "observed_phishing_fraction": 0.13157894736842105
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "count": 44,
+        "mean_score": 0.5525714561169188,
+        "observed_phishing_fraction": 0.5
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "count": 32,
+        "mean_score": 0.658552535786336,
+        "observed_phishing_fraction": 0.8125
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "count": 41,
+        "mean_score": 0.7564695214223461,
+        "observed_phishing_fraction": 0.8536585365853658
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "count": 72,
+        "mean_score": 0.8623310289205125,
+        "observed_phishing_fraction": 0.9444444444444444
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "count": 7338,
+        "mean_score": 0.9984936810493453,
+        "observed_phishing_fraction": 0.9994548923412374
+      }
+    ],
+    "fit_count": 17602,
+    "assessment_count": 17603,
+    "policy": "Sigmoid fit on separate validation calibration subset; adopt positive slope only if decision Brier improves >=.0001 and >=1% relative, without increasing saturation >.01 absolute.",
+    "isotonic": "Not used: sigmoid comparison and portable compact parametric calibration suffice for this experiment"
+  },
+  "calibration_parameters": null,
+  "threshold_medium": 0.009999999999999995,
+  "threshold_high": 0.95,
+  "threshold_selection": {
+    "threshold_medium": 0.009999999999999995,
+    "threshold_high": 0.95,
+    "supported": true,
+    "minimum_gap": 0.001,
+    "medium_candidates": [
+      {
+        "target_recall": 0.99,
+        "threshold": 0.17524781722437568,
+        "precision": 0.9825802226588081,
+        "recall": 0.9901016233337733,
+        "f1": 0.986326584275572,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.013265509674845402,
+        "false_negative_rate": 0.009898376666226739,
+        "confusion_matrix": [
+          [
+            9893,
+            133
+          ],
+          [
+            75,
+            7502
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 133,
+        "phishing_missed": 75,
+        "escalated_count": 7635,
+        "total_escalation_percentage": 43.37328864398114
+      },
+      {
+        "target_recall": 0.995,
+        "threshold": 0.016091497143290986,
+        "precision": 0.717958484098267,
+        "recall": 0.9951168008446615,
+        "f1": 0.8341169312461972,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.2954318771194893,
+        "false_negative_rate": 0.0048831991553385246,
+        "confusion_matrix": [
+          [
+            7064,
+            2962
+          ],
+          [
+            37,
+            7540
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 2962,
+        "phishing_missed": 37,
+        "escalated_count": 10502,
+        "total_escalation_percentage": 59.66028517866273
+      },
+      {
+        "target_recall": 0.999,
+        "threshold": 0.007059391114344451,
+        "precision": 0.4724753463987018,
+        "recall": 0.9990761515111521,
+        "f1": 0.6415526081613627,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.8430081787352882,
+        "false_negative_rate": 0.000923848488847829,
+        "confusion_matrix": [
+          [
+            1574,
+            8452
+          ],
+          [
+            7,
+            7570
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 8452,
+        "phishing_missed": 7,
+        "escalated_count": 16022,
+        "total_escalation_percentage": 91.0185763790263
+      }
+    ],
+    "high_candidates": [
+      {
+        "target_precision": 0.95,
+        "attainable": true,
+        "threshold": 0.0628318619025573,
+        "precision": 0.950063211125158,
+        "recall": 0.9918173419559192,
+        "f1": 0.9704913798669852,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.03939756632754837,
+        "false_negative_rate": 0.008182658044080771,
+        "confusion_matrix": [
+          [
+            9631,
+            395
+          ],
+          [
+            62,
+            7515
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 395,
+        "phishing_missed": 62,
+        "escalated_count": 7910,
+        "total_escalation_percentage": 44.93552235414418
+      },
+      {
+        "target_precision": 0.975,
+        "attainable": true,
+        "threshold": 0.11175560593985635,
+        "precision": 0.9750649350649351,
+        "recall": 0.9908934934670715,
+        "f1": 0.9829154938796885,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.019150209455415918,
+        "false_negative_rate": 0.0091065065329286,
+        "confusion_matrix": [
+          [
+            9834,
+            192
+          ],
+          [
+            69,
+            7508
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 192,
+        "phishing_missed": 69,
+        "escalated_count": 7700,
+        "total_escalation_percentage": 43.74254388456513
+      },
+      {
+        "target_precision": 0.99,
+        "attainable": true,
+        "threshold": 0.35677388078800293,
+        "precision": 0.9900859220092532,
+        "recall": 0.988517883067177,
+        "f1": 0.9893012812045965,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.007480550568521843,
+        "false_negative_rate": 0.011482116932823017,
+        "confusion_matrix": [
+          [
+            9951,
+            75
+          ],
+          [
+            87,
+            7490
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 75,
+        "phishing_missed": 87,
+        "escalated_count": 7565,
+        "total_escalation_percentage": 42.97562915412146
+      },
+      {
+        "target_precision": 0.995,
+        "attainable": true,
+        "threshold": 0.4164841695074944,
+        "precision": 0.9953438871890382,
+        "recall": 0.9874620562227795,
+        "f1": 0.9913873062143899,
+        "roc_auc": 0.9963094173441253,
+        "pr_auc": 0.9972152267232703,
+        "pr_auc_definition": "average_precision (non-interpolated PR area)",
+        "false_positive_rate": 0.0034909235986435266,
+        "false_negative_rate": 0.012537943777220536,
+        "confusion_matrix": [
+          [
+            9991,
+            35
+          ],
+          [
+            95,
+            7482
+          ]
+        ],
+        "brier_score": 0.0075805965335689115,
+        "benign_escalated": 35,
+        "phishing_missed": 95,
+        "escalated_count": 7517,
+        "total_escalation_percentage": 42.70294836107482
+      }
+    ],
+    "medium_operating_point": {
+      "threshold": 0.009999999999999995,
+      "precision": 0.5630496348189,
+      "recall": 0.9970964761779069,
+      "f1": 0.719695165515599,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.5847795731099142,
+      "false_negative_rate": 0.002903523822093177,
+      "confusion_matrix": [
+        [
+          4163,
+          5863
+        ],
+        [
+          22,
+          7555
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 5863,
+      "phishing_missed": 22,
+      "escalated_count": 13418,
+      "total_escalation_percentage": 76.2256433562461
+    },
+    "high_operating_point": {
+      "threshold": 0.95,
+      "precision": 0.9998586572438163,
+      "recall": 0.933614887158506,
+      "f1": 0.9656019656019657,
+      "roc_auc": 0.9963094173441253,
+      "pr_auc": 0.9972152267232703,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 9.974067424695791e-05,
+      "false_negative_rate": 0.066385112841494,
+      "confusion_matrix": [
+        [
+          10025,
+          1
+        ],
+        [
+          503,
+          7074
+        ]
+      ],
+      "brier_score": 0.0075805965335689115,
+      "benign_escalated": 1,
+      "phishing_missed": 503,
+      "escalated_count": 7075,
+      "total_escalation_percentage": 40.19201272510367
+    },
+    "method": {
+      "medium": "99.5% empirical recall frontier, rounded down to .001 with validation numerical clearance. Report 99/99.5/99.9 tradeoffs. Workload is disclosed, not tuned to external results.",
+      "high": "Empirical precision >=99.5%, conservative score at least .95, rounded up .001, gap>=.001; fall back to attainable 99% only if 99.5% unavailable."
+    },
+    "validation_scope": "decision subset only; not external or reference test",
+    "reason": "Ordered rounded validation-supported pair"
+  },
+  "dataset_census": {
+    "raw_rows": 235795,
+    "invalid_rows": 0,
+    "valid_rows": 235795,
+    "duplicates_removed": 1106,
+    "conflicting_urls_removed": 1,
+    "conflicting_rows_removed": 2,
+    "source_label_counts": {
+      "0": 100945,
+      "1": 134850
+    },
+    "label_mapping": {
+      "0": 1,
+      "1": 0
+    },
+    "used_columns": [
+      "URL",
+      "label"
+    ],
+    "dataset_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+    "final_rows": 234687,
+    "phishing_count": 99838,
+    "benign_count": 134849,
+    "unique_domains": 196045
+  },
+  "split_census": {
+    "method": "exact inherited V1 registered-domain allocation",
+    "seed": 42,
+    "held_out_role": "INTERNAL_REFERENCE_TEST",
+    "overlap_checks": {
+      "train_validation_registered_domain_overlap": 0,
+      "train_test_registered_domain_overlap": 0,
+      "validation_test_registered_domain_overlap": 0
+    },
+    "splits": {
+      "train": {
+        "count": 164293,
+        "domains": 137775,
+        "phishing": 69637,
+        "benign": 94656,
+        "row_count_change_from_v1": -314
+      },
+      "validation": {
+        "count": 35205,
+        "domains": 29063,
+        "phishing": 15158,
+        "benign": 20047,
+        "row_count_change_from_v1": -72
+      },
+      "test": {
+        "count": 35189,
+        "domains": 29207,
+        "phishing": 15043,
+        "benign": 20146,
+        "row_count_change_from_v1": -79
+      }
+    },
+    "domains_reallocated": 0,
+    "membership_change_reason": "V2 canonicalization merges equivalent URLs before deduplication; domains retain their V1 split"
+  },
+  "validation_roles": {
+    "calibration_fit_count": 17602,
+    "decision_count": 17603,
+    "domain_overlap": 0
+  },
+  "invariance": {
+    "domain_count": 1000,
+    "results": {
+      "ROOT_TRAILING_SLASH_INVARIANCE": {
+        "domain_count": 1000,
+        "canonical_disagreements": 0,
+        "feature_disagreements": 0,
+        "maximum_probability_delta": 0.0,
+        "routing_disagreements": 0,
+        "pass": true
+      },
+      "HOST_CASE_INVARIANCE": {
+        "domain_count": 1000,
+        "canonical_disagreements": 0,
+        "feature_disagreements": 0,
+        "maximum_probability_delta": 0.0,
+        "routing_disagreements": 0,
+        "pass": true
+      },
+      "FRAGMENT_INVARIANCE": {
+        "domain_count": 1000,
+        "canonical_disagreements": 0,
+        "feature_disagreements": 0,
+        "maximum_probability_delta": 0.0,
+        "routing_disagreements": 0,
+        "pass": true
+      },
+      "DEFAULT_PORT_INVARIANCE": {
+        "domain_count": 1000,
+        "canonical_disagreements": 0,
+        "feature_disagreements": 0,
+        "maximum_probability_delta": 0.0,
+        "routing_disagreements": 0,
+        "pass": true
+      }
+    },
+    "routing_disagreements": 0,
+    "all_pass": true,
+    "fixtures_have_no_training_labels": true
+  },
+  "created_at_utc": "2026-10-03T12:30:34.356449+00:00",
+  "fresh_external_test_required": true,
+  "android_deployment": "HOLD",
+  "python": "3.11.9",
+  "internal_reference_metrics": {
+    "role": "INTERNAL_REFERENCE_TEST; V1 allocation previously observed",
+    "evaluation_count": 1,
+    "binary_at_0_5": {
+      "threshold": 0.5,
+      "precision": 0.996899015774572,
+      "recall": 0.9830485940304461,
+      "f1": 0.9899253606453124,
+      "roc_auc": 0.9948036945137958,
+      "pr_auc": 0.9964152282105938,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.0022833316787451603,
+      "false_negative_rate": 0.016951405969553947,
+      "confusion_matrix": [
+        [
+          20100,
+          46
+        ],
+        [
+          255,
+          14788
+        ]
+      ],
+      "brier_score": 0.007996397181549049
+    },
+    "medium_operating_point": {
+      "threshold": 0.009999999999999995,
+      "precision": 0.5630356337392873,
+      "recall": 0.9957455294821511,
+      "f1": 0.7193315244795544,
+      "roc_auc": 0.9948036945137958,
+      "pr_auc": 0.9964152282105938,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 0.5770376253350541,
+      "false_negative_rate": 0.004254470517848833,
+      "confusion_matrix": [
+        [
+          8521,
+          11625
+        ],
+        [
+          64,
+          14979
+        ]
+      ],
+      "brier_score": 0.007996397181549049,
+      "benign_escalated": 11625,
+      "phishing_missed": 64,
+      "escalated_count": 26604,
+      "total_escalation_percentage": 75.60317144562221
+    },
+    "high_operating_point": {
+      "threshold": 0.95,
+      "precision": 0.9999290931007587,
+      "recall": 0.9374459881672539,
+      "f1": 0.9676799560831675,
+      "roc_auc": 0.9948036945137958,
+      "pr_auc": 0.9964152282105938,
+      "pr_auc_definition": "average_precision (non-interpolated PR area)",
+      "false_positive_rate": 4.963764519011218e-05,
+      "false_negative_rate": 0.06255401183274613,
+      "confusion_matrix": [
+        [
+          20145,
+          1
+        ],
+        [
+          941,
+          14102
+        ]
+      ],
+      "brier_score": 0.007996397181549049,
+      "benign_escalated": 1,
+      "phishing_missed": 941,
+      "escalated_count": 14103,
+      "total_escalation_percentage": 40.077865241979026
+    }
+  },
+  "development_external_stress": {
+    "passed": false,
+    "sets": {
+      "phishtank": {
+        "role": "DEVELOPMENT_EXTERNAL_STRESS_SET",
+        "v1_cleaned_rows": 41312,
+        "v2_rows": 41039,
+        "v2_equivalence_duplicates_removed": 273,
+        "unique_domains": 24480,
+        "routing": {
+          "LOW": 119,
+          "MEDIUM": 3936,
+          "HIGH": 36984
+        },
+        "escalation_rate": 0.9971003192085577,
+        "high_rate": 0.9011915495016936,
+        "score_percentiles": {
+          "min": 2.291621990623757e-115,
+          "p01": 0.10170969770409548,
+          "p05": 0.7728860189897386,
+          "p10": 0.9531654106495779,
+          "p25": 0.9998013250854877,
+          "p50": 0.9999989254994103,
+          "p75": 0.9999999999279849,
+          "p90": 0.999999999999998,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "source_census_v1_exclusions": {
+          "raw_rows": 75055,
+          "verified_online_rows": 75055,
+          "status_rejected": 0,
+          "invalid_urls": 40,
+          "valid_rows": 75015,
+          "duplicates_removed": 76,
+          "status": "AVAILABLE",
+          "source_file": "data\\external\\phishtank\\online-valid.csv.gz",
+          "dataset_sha256": "6f147d8fa5c45849442b11c6a459861c0d23e3bc85173b49d21b63851a33ed59",
+          "unique_valid_rows": 74939,
+          "original_domain_overlap_removed": 33627,
+          "original_overlap_unique_domains": 2003,
+          "final_rows": 41312,
+          "unique_domains": 24480,
+          "sample_sufficient": true,
+          "independent_domain_count_at_least_1000": true,
+          "duplicate_time_policy": "first feed occurrence retained; timestamps never used in selection or scoring",
+          "submission_time": {
+            "scope": "retained unique external phishing URLs",
+            "valid_timestamps": 41312,
+            "missing_or_invalid_timestamps": 0,
+            "min_utc": "2011-02-18T10:50:32+00:00",
+            "max_utc": "2026-10-03T09:38:00+00:00",
+            "year_month_counts": {
+              "2011-02": 1,
+              "2012-06": 1,
+              "2016-06": 1,
+              "2017-07": 2,
+              "2018-01": 1,
+              "2018-10": 2,
+              "2019-07": 1,
+              "2019-09": 1,
+              "2020-04": 2,
+              "2020-06": 2,
+              "2020-08": 1,
+              "2020-09": 2,
+              "2020-11": 1,
+              "2021-01": 1,
+              "2021-03": 1,
+              "2021-05": 1,
+              "2021-08": 4,
+              "2021-09": 3,
+              "2021-11": 1,
+              "2021-12": 1,
+              "2022-01": 8,
+              "2022-02": 2,
+              "2022-03": 7,
+              "2022-04": 6,
+              "2022-05": 9,
+              "2022-06": 21,
+              "2022-07": 13,
+              "2022-08": 17,
+              "2022-09": 6,
+              "2022-10": 13,
+              "2022-11": 25,
+              "2022-12": 28,
+              "2023-01": 34,
+              "2023-02": 26,
+              "2023-03": 46,
+              "2023-04": 34,
+              "2023-05": 203,
+              "2023-06": 250,
+              "2023-07": 297,
+              "2023-08": 328,
+              "2023-09": 204,
+              "2023-10": 263,
+              "2023-11": 308,
+              "2023-12": 308,
+              "2024-01": 211,
+              "2024-02": 295,
+              "2024-03": 335,
+              "2024-04": 350,
+              "2024-05": 230,
+              "2024-06": 597,
+              "2024-07": 622,
+              "2024-08": 1302,
+              "2024-09": 762,
+              "2024-10": 469,
+              "2024-11": 448,
+              "2024-12": 210,
+              "2025-01": 237,
+              "2025-02": 104,
+              "2025-03": 99,
+              "2025-04": 125,
+              "2025-05": 252,
+              "2025-06": 179,
+              "2025-07": 513,
+              "2025-08": 1088,
+              "2025-09": 460,
+              "2025-10": 458,
+              "2025-11": 443,
+              "2025-12": 210,
+              "2026-01": 832,
+              "2026-02": 1264,
+              "2026-03": 866,
+              "2026-04": 2235,
+              "2026-05": 4562,
+              "2026-06": 5113,
+              "2026-07": 5975,
+              "2026-08": 4499,
+              "2026-09": 3253,
+              "2026-10": 228
+            },
+            "after_phiusiil_donation_date_2024_03_03": 38304,
+            "after_phiusiil_collection_period": "UNKNOWN: per-URL collection dates and exact collection cutoff unavailable; donation is not collection cutoff"
+          },
+          "verification_time": {
+            "scope": "retained unique external phishing URLs",
+            "valid_timestamps": 41312,
+            "missing_or_invalid_timestamps": 0,
+            "min_utc": "2011-02-19T00:05:43+00:00",
+            "max_utc": "2026-10-03T09:41:18+00:00",
+            "year_month_counts": {
+              "2011-02": 1,
+              "2012-06": 1,
+              "2017-09": 1,
+              "2018-01": 1,
+              "2018-07": 1,
+              "2018-10": 2,
+              "2019-07": 1,
+              "2019-11": 1,
+              "2020-04": 2,
+              "2020-06": 1,
+              "2020-08": 1,
+              "2020-09": 1,
+              "2020-11": 1,
+              "2020-12": 1,
+              "2021-01": 1,
+              "2021-03": 1,
+              "2021-07": 1,
+              "2021-08": 4,
+              "2021-09": 3,
+              "2021-11": 1,
+              "2021-12": 1,
+              "2022-01": 3,
+              "2022-02": 7,
+              "2022-03": 6,
+              "2022-04": 6,
+              "2022-05": 5,
+              "2022-06": 13,
+              "2022-07": 6,
+              "2022-08": 9,
+              "2022-09": 6,
+              "2022-10": 8,
+              "2022-11": 17,
+              "2022-12": 23,
+              "2023-01": 31,
+              "2023-02": 29,
+              "2023-03": 39,
+              "2023-04": 33,
+              "2023-05": 196,
+              "2023-06": 260,
+              "2023-07": 290,
+              "2023-08": 327,
+              "2023-09": 205,
+              "2023-10": 260,
+              "2023-11": 308,
+              "2023-12": 308,
+              "2024-01": 216,
+              "2024-02": 292,
+              "2024-03": 337,
+              "2024-04": 345,
+              "2024-05": 238,
+              "2024-06": 600,
+              "2024-07": 632,
+              "2024-08": 1305,
+              "2024-09": 762,
+              "2024-10": 468,
+              "2024-11": 451,
+              "2024-12": 210,
+              "2025-01": 239,
+              "2025-02": 102,
+              "2025-03": 98,
+              "2025-04": 123,
+              "2025-05": 257,
+              "2025-06": 169,
+              "2025-07": 520,
+              "2025-08": 1087,
+              "2025-09": 448,
+              "2025-10": 466,
+              "2025-11": 435,
+              "2025-12": 220,
+              "2026-01": 840,
+              "2026-02": 1273,
+              "2026-03": 861,
+              "2026-04": 2180,
+              "2026-05": 4609,
+              "2026-06": 5101,
+              "2026-07": 5960,
+              "2026-08": 4503,
+              "2026-09": 3310,
+              "2026-10": 232
+            },
+            "after_phiusiil_donation_date_2024_03_03": 38364,
+            "after_phiusiil_collection_period": "UNKNOWN: per-URL collection dates and exact collection cutoff unavailable; donation is not collection cutoff"
+          }
+        }
+      },
+      "tranco": {
+        "role": "DEVELOPMENT_EXTERNAL_STRESS_SET",
+        "v1_cleaned_rows": 88153,
+        "v2_rows": 88153,
+        "v2_equivalence_duplicates_removed": 0,
+        "unique_domains": 88153,
+        "routing": {
+          "LOW": 298,
+          "MEDIUM": 16773,
+          "HIGH": 71082
+        },
+        "escalation_rate": 0.9966195137998707,
+        "high_rate": 0.8063480539516522,
+        "score_percentiles": {
+          "min": 2.2132997811618988e-107,
+          "p01": 0.3217735902927356,
+          "p05": 0.43673615199418947,
+          "p10": 0.5237348081041658,
+          "p25": 0.9817777721843015,
+          "p50": 0.987818336530257,
+          "p75": 0.9921815825220109,
+          "p90": 0.9960058932924704,
+          "p95": 0.9980821182013748,
+          "p99": 0.9997085972655775,
+          "max": 1.0
+        },
+        "source_census_v1_exclusions": {
+          "raw_rows": 100000,
+          "valid_rows": 99998,
+          "invalid_rows": 2,
+          "duplicates_removed": 0,
+          "additional_registered_domain_duplicates_removed": 3,
+          "status": "AVAILABLE",
+          "source_file": "data\\external\\tranco\\top-1m.csv.zip",
+          "dataset_sha256": "ce1b6ebf87676d9fa65bcc3fa45eaa47d83dcdf877834fb2fc88d258eeab4733",
+          "uncompressed_csv_sha256": "c5a05417a5a7a816e55b4527e29fa95bce35e31b79664aacaa1c5a632d44167b",
+          "original_domain_overlap_removed": 11534,
+          "original_overlap_unique_domains": 11534,
+          "phishtank_domain_overlap_removed": 308,
+          "final_rows": 88153,
+          "unique_domains": 88153,
+          "rank_limit": 100000,
+          "label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY; not verified benign ground truth"
+        },
+        "root_slash_canonical_disagreements": 0,
+        "root_slash_feature_disagreements": 0,
+        "root_slash_routing_disagreements": 0,
+        "maximum_equivalent_root_probability_delta": 0.0,
+        "label_semantics": "POPULAR_DOMAIN_BENIGN_PROXY, not verified benign ground truth",
+        "flag": "SERIOUS_CONCERN"
+      }
+    },
+    "no_external_training_or_tuning": true
+  },
+  "source_score_distributions": {
+    "PhiUSIIL_validation_benign": {
+      "min": 6.687974343956709e-05,
+      "p01": 0.004794182001387356,
+      "p05": 0.0056972260995331505,
+      "p10": 0.006342591427902741,
+      "p25": 0.007904751251164136,
+      "p50": 0.011165385817139776,
+      "p75": 0.017973914391139864,
+      "p90": 0.03164734161090737,
+      "p95": 0.04994024341059981,
+      "p99": 0.21019655750886632,
+      "max": 0.9518841913982887
+    },
+    "PhiUSIIL_validation_phishing": {
+      "min": 4.956847080148536e-25,
+      "p01": 0.2668576170207722,
+      "p05": 0.9066154688758885,
+      "p10": 0.9907471814198788,
+      "p25": 0.9979931746993428,
+      "p50": 0.9997894914793812,
+      "p75": 0.9999999984245741,
+      "p90": 0.9999999999999987,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 1.0
+    },
+    "Tranco_proxy": {
+      "min": 2.2132997811618988e-107,
+      "p01": 0.3217735902927356,
+      "p05": 0.43673615199418947,
+      "p10": 0.5237348081041658,
+      "p25": 0.9817777721843015,
+      "p50": 0.987818336530257,
+      "p75": 0.9921815825220109,
+      "p90": 0.9960058932924704,
+      "p95": 0.9980821182013748,
+      "p99": 0.9997085972655775,
+      "max": 1.0
+    },
+    "PhishTank_phishing": {
+      "min": 2.291621990623757e-115,
+      "p01": 0.10170969770409548,
+      "p05": 0.7728860189897386,
+      "p10": 0.9531654106495779,
+      "p25": 0.9998013250854877,
+      "p50": 0.9999989254994103,
+      "p75": 0.9999999999279849,
+      "p90": 0.999999999999998,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 1.0
+    }
+  },
+  "onnx_export": "NOT_EXPORTED_DEVELOPMENT_HOLD",
+  "onnx_parity": null,
+  "verdict": "V2_HOLD"
+}
