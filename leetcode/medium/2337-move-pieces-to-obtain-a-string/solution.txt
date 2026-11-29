@@ -1,0 +1,29 @@
+
+            }
+            if(j==target.size()){
+                return false;
+            }
+            if(start[i] !=target[j]){
+                return false;
+            }
+            if( start[i]=='L'&& i<j ){
+                return false;
+                
+            }
+             if(start[i]=='R'&& i>j ){
+                return false;
+                
+            }
+            j++;
+            
+
+        }
+            while(j < n && target[j] == '_'){
+        j++;
+    }
+
+    return j == n;
+        return true;
+        
+    }
+};
