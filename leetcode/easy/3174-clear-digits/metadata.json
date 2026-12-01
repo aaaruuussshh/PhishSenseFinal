@@ -1,0 +1,24 @@
+{
+  "title": "Clear Digits",
+  "titleSlug": "clear-digits",
+  "frontendQuestionId": "3174",
+  "leetcodeUrl": "https://leetcode.com/problems/clear-digits/",
+  "difficulty": "Easy",
+  "topics": [
+    "String",
+    "Stack",
+    "Simulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-01T12:52:28.798Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-01T12:52:30.716Z"
+}
