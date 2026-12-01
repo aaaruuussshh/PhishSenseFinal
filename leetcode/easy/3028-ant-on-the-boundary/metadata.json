@@ -1,0 +1,24 @@
+{
+  "title": "Ant on the Boundary",
+  "titleSlug": "ant-on-the-boundary",
+  "frontendQuestionId": "3028",
+  "leetcodeUrl": "https://leetcode.com/problems/ant-on-the-boundary/",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Simulation",
+    "Prefix Sum"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-01T13:05:23.979Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-01T13:05:25.744Z"
+}
