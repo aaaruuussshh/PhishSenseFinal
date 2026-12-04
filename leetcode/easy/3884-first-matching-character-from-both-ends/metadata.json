@@ -1,0 +1,23 @@
+{
+  "title": "First Matching Character From Both Ends",
+  "titleSlug": "first-matching-character-from-both-ends",
+  "frontendQuestionId": "3884",
+  "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+  "difficulty": "Easy",
+  "topics": [
+    "Two Pointers",
+    "String"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-04T09:48:04.611Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-04T09:48:06.397Z"
+}
