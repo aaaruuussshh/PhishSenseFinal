@@ -1,0 +1,24 @@
+{
+  "title": "Resulting String After Adjacent Removals",
+  "titleSlug": "resulting-string-after-adjacent-removals",
+  "frontendQuestionId": "3561",
+  "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Stack",
+    "Simulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-05T05:10:31.327Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-05T05:10:33.318Z"
+}
