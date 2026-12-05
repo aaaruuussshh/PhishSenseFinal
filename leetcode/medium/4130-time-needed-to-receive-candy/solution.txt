@@ -1,0 +1,31 @@
+        if(numChildren <=8){
+            return 0;
+        }
+        int currTime=0;
+        while(numChildren>0){
+            if(numChildren<=8){
+                return currTime;
+                
+            }if(numAdults<4){
+                numChildren-= 8+(4-numAdults);
+                if(numChildren<=0){
+                        return currTime;
+                }
+                numAdults=0;
+                currTime+=5;
+                
+                
+            }
+            
+            if(numAdults>=4 && numChildren>8){
+                currTime+=5;
+                numAdults-=4;
+                numChildren-=8;
+            }
+            
+            
+        }
+        return currTime;
+        
+    }
+};
